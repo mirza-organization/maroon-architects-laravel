@@ -1,48 +1,61 @@
 # Laravel Application
 
-This repository contains a Laravel application. Complete the following setup before working on the user's request.
+This repository contains a Laravel application that runs in Docker. Run PHP, Composer, and Artisan inside the `app` container, not on the host machine. Where the Boost guidelines below show a bare `php`, `composer`, or `vendor/bin/...` command, add the container prefix from [Running Commands](#running-commands).
+
+## Environment
+
+- `docker-compose.yml` defines one service, `app` (container name `docsandbizuae`), built from `Dockerfile` on PHP 8.5.
+- The app is served by `php artisan serve` at http://localhost:8000.
+- The project root is mounted at `/var/www/docsandbizuae.com`, so code changes apply without a rebuild. `vendor` and `.env` also come from the host, not the image.
+- The database is SQLite, stored in `database/database.sqlite`. There is no database container.
+- Node is not installed in the container. Run `npm` commands on the host.
 
 ## Prerequisites
 
-Verify that PHP and Composer are available:
+Verify that Docker and Compose are available, and that the `app` service is running:
 
 ```sh
-php -v
-composer -V
+docker compose version
+docker compose ps
 ```
 
-If either command is unavailable, detect the user's operating system and install the prerequisites with the appropriate command:
+If Docker is unavailable, ask the user to install or start it. Do not install PHP or Composer on the host instead.
 
-macOS:
+## Setup
+
+For a fresh clone, run these once from the project root. Dependencies must be installed before the container starts, because the mount hides the image's own `vendor` directory:
 
 ```sh
-/bin/bash -c "$(curl -fsSL https://php.new/install/mac/8.5)"
+docker compose build
+cp -n .env.example .env
+touch database/database.sqlite
+docker compose run --rm -u "$(id -u):$(id -g)" app composer install
+docker compose run --rm -u "$(id -u):$(id -g)" app php artisan key:generate
+docker compose run --rm -u "$(id -u):$(id -g)" app php artisan migrate
+npm install
+npm run build
+docker compose up -d
 ```
 
-Windows PowerShell:
+If the project is already set up, `docker compose up -d` is enough. Skip `key:generate` when `.env` already has an `APP_KEY`.
 
-```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://php.new/install/windows/8.5'))
-```
+## Running Commands
 
-Linux:
+Prefix commands with `docker compose exec`. The container runs as root by default, so pass `-u` to keep generated files owned by the host user:
 
 ```sh
-/bin/bash -c "$(curl -fsSL https://php.new/install/linux/8.5)"
+docker compose exec -u "$(id -u):$(id -g)" app php artisan migrate
+docker compose exec -u "$(id -u):$(id -g)" app php artisan test --compact
+docker compose exec -u "$(id -u):$(id -g)" app composer install
+docker compose exec -u "$(id -u):$(id -g)" app vendor/bin/pint --format agent
 ```
 
-After installation, ask the user to restart their terminal. If the agent needs the restarted shell to continue, ask the user to reopen their terminal and rerun their original prompt.
+- Add `-T` when no TTY is available, such as in agent shells and scripts.
+- Run `git` on the host, as it is not installed in the container. This includes `pint --dirty`, which needs Git: in the container, pass the changed file paths to Pint instead.
+- View application output with `docker compose logs -f app`.
+- Rebuild with `docker compose up -d --build` after changing `Dockerfile`.
 
-## Agent Setup
-
-Install Laravel Boost from the application root before making application changes:
-
-```sh
-composer require laravel/boost --dev
-php artisan boost:install
-```
-
-Boost replaces these bootstrap instructions with guidelines tailored to the application. After installation, read `AGENTS.md` again and continue with the user's original request using the generated guidelines.
+Laravel Boost is already installed as a dev dependency. Its guidelines are in the block below, which `php artisan boost:update` regenerates, so keep project-specific instructions outside that block.
 
 <laravel-boost-guidelines>
 === foundation rules ===

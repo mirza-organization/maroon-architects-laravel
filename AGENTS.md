@@ -32,8 +32,6 @@ touch database/database.sqlite
 docker compose run --rm -u "$(id -u):$(id -g)" app composer install
 docker compose run --rm -u "$(id -u):$(id -g)" app php artisan key:generate
 docker compose run --rm -u "$(id -u):$(id -g)" app php artisan migrate
-npm install
-npm run build
 docker compose up -d
 ```
 

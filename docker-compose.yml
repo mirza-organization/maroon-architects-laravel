@@ -1,11 +1,11 @@
 services:
   app:
-    image: abbasappshub:latest
-    container_name: abbasappshub
+    image: docsandbizuae:latest
+    container_name: docsandbizuae
     build:
       context: .
       dockerfile: Dockerfile
     ports:
       - "8000:8000"
     volumes:
-      - ./:/var/www/abbasappshub.com
+      - ./:/var/www/docsandbizuae.com

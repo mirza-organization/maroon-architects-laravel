@@ -1,0 +1,36 @@
+<?php
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+
+class SitePagesTest extends TestCase
+{
+    public function test_the_home_page_shows_an_enquiry_link_for_each_service(): void
+    {
+        $response = $this->get(route('home'));
+
+        $response->assertOk()
+            ->assertSee('Secure your long-term residency with our specialized Golden Visa processing services.')
+            ->assertSee('?text='.rawurlencode("I'm interested in Golden Visa"), false);
+
+        $this->assertSame(16, substr_count($response->getContent(), '?text='.rawurlencode("I'm interested in ")));
+    }
+
+    public function test_the_navigation_links_to_the_contact_page(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('href="'.route('contact').'"', false);
+    }
+
+    public function test_the_contact_page_shows_the_business_details(): void
+    {
+        $this->get('/contact-us')
+            ->assertOk()
+            ->assertSee(config('sitedetails.address'))
+            ->assertSee(config('sitedetails.mobile'))
+            ->assertSee(config('sitedetails.landline'))
+            ->assertSee('mailto:'.config('sitedetails.email'), false);
+    }
+}

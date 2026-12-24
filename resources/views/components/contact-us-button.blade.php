@@ -1,0 +1,6 @@
+<a {{ $attributes->merge(['class' => 'group/start inline-flex items-center gap-3.5 rounded-full border border-black/10 bg-white py-[7px] pr-[7px] pl-5 text-[15px] leading-none font-medium tracking-[-.01em] whitespace-nowrap text-(--standard-text-color) shadow-[0_8px_24px_rgba(0,0,0,.12)] transition-shadow duration-300 ease-[ease] hover:shadow-[0_14px_36px_rgba(0,0,0,.2)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-(--standard-royal-purple) motion-reduce:transition-none']) }}>
+    <span>{{ $slot }}</span>
+    <span class="grid size-8 shrink-0 place-items-center rounded-full bg-(--standard-royal-purple) text-(--standard-light-text-color) transition-colors duration-250 ease-[ease] group-hover/start:bg-(--standard-teal-blue) group-focus-visible/start:bg-(--standard-teal-blue)" aria-hidden="true">
+        <svg class="size-[15px] transition-transform duration-300 ease-[ease] motion-safe:group-hover/start:translate-x-0.5 motion-safe:group-hover/start:-translate-y-0.5 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+</a>

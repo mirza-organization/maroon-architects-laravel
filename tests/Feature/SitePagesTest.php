@@ -24,6 +24,18 @@ class SitePagesTest extends TestCase
             ->assertSee('href="'.route('contact').'"', false);
     }
 
+    public function test_the_about_page_opens_from_the_navigation(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('href="'.route('about').'"', false);
+
+        $this->get(route('about'))
+            ->assertOk()
+            ->assertSee('Our Story')
+            ->assertSee('Muslih Khan');
+    }
+
     public function test_the_contact_page_shows_the_business_details(): void
     {
         $this->get('/contact-us')

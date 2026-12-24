@@ -166,475 +166,319 @@
 
 <x-layout title="Docs&Biz - Typing Services in UAE, UAE | Business Setup & PRO Services"
     description="Docs&Biz is a typing service provider in UAE, UAE. Business setup, PRO services, Golden Visa, family and visit visas, attestation, legal translation and insurance.">
-    <div id="landingPage">
-
-        <main>
-            <!-- ============ HERO ============ -->
-            <section id="home" class="relative isolate flex min-h-svh items-end overflow-hidden bg-white">
-                <img src="{{ asset('images/hero.webp') }}" alt="Modern corporate towers seen from street level"
-                    class="absolute inset-0 size-full object-cover" fetchpriority="high">
-                <div class="absolute inset-0 bg-linear-to-t from-white via-white/85 to-white/40 lg:bg-linear-to-r lg:via-white/90 lg:via-60% lg:to-white/50 xl:to-white/10"
-                    aria-hidden="true"></div>
-                <div
-                    class="relative mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] pt-28 pb-[max(48px,calc(env(safe-area-inset-bottom,0px)_+_16px))] text-left md:pt-32 md:pb-[max(64px,calc(env(safe-area-inset-bottom,0px)_+_16px))] lg:pt-36 lg:pb-[max(80px,calc(env(safe-area-inset-bottom,0px)_+_16px))]">
-                    <p
-                        class="mb-4 text-[11px] leading-[1.7] font-bold tracking-[.28em] md:leading-normal md:tracking-[.38em]">
-                        TRUSTED BUSINESS PARTNER
-                    </p>
-                    <h1
-                        class="max-w-[54rem] font-(family-name:--standard-heading-fonts) text-[length:clamp(2.35rem,11vw,3rem)] leading-[1.05] font-medium tracking-[-.02em] text-(--standard-royal-purple) text-pretty md:text-[56px] lg:text-[68px]">
-                        <x-two-tone text="Expert Typing Services for Business & Documentation in UAE, UAE" />
-                    </h1>
-                    <p
-                        class="mt-4 max-w-[21rem] text-base leading-relaxed sm:leading-7 md:mt-6 md:max-w-xl md:text-lg md:leading-7">
-                        We simplify complex government processes, ensuring your business journey is smooth, compliant,
-                        and efficient.
-                    </p>
-                    <div class="mt-6 flex flex-col items-start justify-start gap-4 md:flex-row md:items-center">
-                        <x-contact-us-button href="{{ route('contact') }}">Contact Us</x-contact-us-button>
-                        <a href="#services"
-                            class="hidden py-3 text-sm font-semibold underline decoration-black/40 underline-offset-8 hover:text-(--standard-royal-purple) hover:decoration-(--standard-royal-purple) md:inline-block">
-                            Explore Services
-                        </a>
-                    </div>
+    <main>
+        <!-- ============ HERO ============ -->
+        <section id="home" class="relative isolate flex min-h-svh items-end overflow-hidden bg-white">
+            <img src="{{ asset('images/hero.webp') }}" alt="Modern corporate towers seen from street level"
+                class="absolute inset-0 size-full object-cover" fetchpriority="high">
+            <div class="absolute inset-0 bg-linear-to-t from-white via-white/85 to-white/40 lg:bg-linear-to-r lg:via-white/90 lg:via-60% lg:to-white/50 xl:to-white/10"
+                aria-hidden="true"></div>
+            <div
+                class="relative mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] pt-28 pb-[max(48px,calc(env(safe-area-inset-bottom,0px)+16px))] text-left md:pt-32 md:pb-[max(64px,calc(env(safe-area-inset-bottom,0px)+16px))] lg:pt-36 lg:pb-[max(80px,calc(env(safe-area-inset-bottom,0px)+16px))]">
+                <p
+                    class="mb-4 text-[11px] leading-[1.7] font-bold tracking-[.28em] md:leading-normal md:tracking-[.38em]">
+                    TRUSTED BUSINESS PARTNER
+                </p>
+                <h1
+                    class="max-w-216 font-(family-name:--standard-heading-fonts) text-[clamp(2.35rem,11vw,3rem)] leading-[1.05] font-medium tracking-[-.02em] text-(--standard-royal-purple) text-pretty md:text-[56px] lg:text-[68px]">
+                    <x-two-tone text="Expert Typing Services for Business & Documentation in UAE" />
+                </h1>
+                <p
+                    class="mt-4 max-w-84 text-base leading-relaxed sm:leading-7 md:mt-6 md:max-w-xl md:text-lg md:leading-7">
+                    We simplify complex government processes, ensuring your business journey is smooth, compliant,
+                    and efficient.
+                </p>
+                <div class="mt-6 flex flex-col items-start justify-start gap-4 md:flex-row md:items-center">
+                    <x-contact-us-button href="{{ route('contact') }}">Contact Us</x-contact-us-button>
+                    <a href="#services"
+                        class="hidden py-3 text-sm font-semibold underline decoration-black/40 underline-offset-8 hover:text-(--standard-royal-purple) hover:decoration-(--standard-royal-purple) md:inline-block">
+                        Explore Services
+                    </a>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- ============ STATS ============ -->
-            <section aria-label="{{ config('sitedetails.name') }} in numbers" class="border-b border-black/10">
-                <div
-                    class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] grid grid-cols-2 lg:grid-cols-4">
-                    <div data-reveal
-                        class="min-w-0 border-r border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:px-4 lg:py-10">
-                        <p
-                            class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue) sm:text-6xl">
-                            <span data-target="10">10</span>+
-                        </p>
-                        <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">YEARS OF EXCELLENCE</p>
-                    </div>
-                    <div data-reveal
-                        class="min-w-0 lg:border-r lg:border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:px-4 lg:py-10">
-                        <p
-                            class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-royal-purple) sm:text-6xl">
-                            <span data-target="5000">5000</span>+
-                        </p>
-                        <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">HAPPY CLIENTS</p>
-                    </div>
-                    <div data-reveal
-                        class="min-w-0 border-t border-r border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:border-t-0 lg:px-4 lg:py-10">
-                        <p
-                            class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue) sm:text-6xl">
-                            <span data-target="100">100</span>%
-                        </p>
-                        <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">COMPLIANCE RATE</p>
-                    </div>
-                    <div data-reveal
-                        class="min-w-0 border-t border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:border-t-0 lg:px-4 lg:py-10">
-                        <p
-                            class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-royal-purple) sm:text-6xl">
-                            <span data-target="16">16</span>+
-                        </p>
-                        <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">SERVICES OFFERED</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ============ WHY CLIENTS TRUST US ============ -->
-            <section aria-label="Why clients trust us">
-                <div class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] pt-30 md:pb-10 ">
-                    <p data-reveal
-                        class="text-center text-[11px] font-bold tracking-[.38em] translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                        WHY CLIENTS TRUST US
+        <!-- ============ STATS ============ -->
+        <section aria-label="{{ config('sitedetails.name') }} in numbers" class="border-b border-black/10">
+            <div class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] grid grid-cols-2 lg:grid-cols-4">
+                <div data-reveal
+                    class="min-w-0 border-r border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:px-4 lg:py-10">
+                    <p
+                        class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue) sm:text-6xl">
+                        <span data-target="10">10</span>+
                     </p>
-                    <div data-reveal
-                        class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                        @foreach ($whyClientsTrustUsPoints as $clientsTrustUsPoint)
-                            <div
-                                class="flex min-w-0 flex-col items-center justify-center gap-4 rounded-2xl px-4 py-8 text-center">
-                                <svg class="shrink-0 {{ $loop->odd ? 'text-(--standard-teal-blue)' : 'text-(--standard-royal-purple)' }}"
-                                    width="40" height="40" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" aria-hidden="true">{!! $clientsTrustUsPoint['icon'] !!}</svg>
-                                <span class="text-lg font-bold wrap-break-word">
-                                    {{ $clientsTrustUsPoint['name'] }}
-                                </span>
+                    <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">YEARS OF EXCELLENCE</p>
+                </div>
+                <div data-reveal
+                    class="min-w-0 lg:border-r lg:border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:px-4 lg:py-10">
+                    <p
+                        class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-royal-purple) sm:text-6xl">
+                        <span data-target="5000">5000</span>+
+                    </p>
+                    <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">HAPPY CLIENTS</p>
+                </div>
+                <div data-reveal
+                    class="min-w-0 border-t border-r border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:border-t-0 lg:px-4 lg:py-10">
+                    <p
+                        class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue) sm:text-6xl">
+                        <span data-target="100">100</span>%
+                    </p>
+                    <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">COMPLIANCE RATE</p>
+                </div>
+                <div data-reveal
+                    class="min-w-0 border-t border-black/10 px-2 py-8 text-center translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:border-t-0 lg:px-4 lg:py-10">
+                    <p
+                        class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-royal-purple) sm:text-6xl">
+                        <span data-target="16">16</span>
+                    </p>
+                    <p class="mt-2 text-[11px] font-bold tracking-[.12em] wrap-break-word">SERVICES OFFERED</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WHY CLIENTS TRUST US ============ -->
+        <section aria-label="Why clients trust us">
+            <div class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] pt-30 md:pb-10 ">
+                <p data-reveal
+                    class="text-center text-[11px] font-bold tracking-[.38em] translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
+                    WHY CLIENTS TRUST US
+                </p>
+                <div data-reveal
+                    class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
+                    @foreach ($whyClientsTrustUsPoints as $clientsTrustUsPoint)
+                        <div
+                            class="flex min-w-0 flex-col items-center justify-center gap-4 rounded-2xl px-4 py-8 text-center">
+                            <svg class="shrink-0 {{ $loop->odd ? 'text-(--standard-teal-blue)' : 'text-(--standard-royal-purple)' }}"
+                                width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">{!! $clientsTrustUsPoint['icon'] !!}</svg>
+                            <span class="text-lg font-bold wrap-break-word">
+                                {{ $clientsTrustUsPoint['name'] }}
+                            </span>
+                        </div>
+                    @endforeach
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROJECTS ============ -->
+        <section id="projects"
+            class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] scroll-mt-21 py-16 md:py-18 lg:py-24 lg:scroll-mt-20">
+            <div data-reveal
+                class="grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-4 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-y-6 lg:grid-cols-2 lg:items-end">
+                <div class="min-w-0">
+                    <h2 class="text-[11px] font-bold tracking-[.38em]">RECENT PROJECTS</h2>
+                    <h3
+                        class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
+                        <x-two-tone text="Success Stories" />
+                    </h3>
+                </div>
+                <div class="min-w-0">
+                    <p class="leading-relaxed">Our team of experts navigates the complexities of government
+                        regulations so you can focus on what matters most: growing your business.</p>
+                </div>
+            </div>
+
+            <div data-reveal
+                class="mt-8 flex flex-wrap gap-2 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:mt-10 lg:mt-12"
+                role="group" aria-label="Filter projects by type">
+                <button type="button"
+                    class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
+                    data-filter="all" data-active>
+                    All
+                </button>
+                <button type="button"
+                    class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
+                    data-filter="Business Setup">
+                    Business Setup
+                </button>
+                <button type="button"
+                    class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
+                    data-filter="Visa Services">
+                    Visa Services
+                </button>
+                <button type="button"
+                    class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
+                    data-filter="Consulting">
+                    Consulting
+                </button>
+            </div>
+
+            <div id="projectGrid"
+                class="mt-6 grid grid-cols-1 items-stretch gap-x-[clamp(16px,2.5vw,32px)] gap-y-10 md:grid-cols-2 md:gap-y-12 lg:mt-8 lg:grid-cols-3">
+                @foreach ($recentProjects as $project)
+                    <article data-reveal
+                        class="group flex min-w-0 flex-col translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none"
+                        data-type="{{ $project['type'] }}">
+                        <div class="mb-4 flex items-baseline justify-between gap-2">
+                            <h4
+                                class="min-w-0 font-(family-name:--standard-subheading-fonts) text-2xl leading-snug wrap-break-word text-(--standard-royal-purple)">
+                                <x-two-tone :text="$project['name']" />
+                            </h4>
+                        </div>
+                        <div class="w-full shrink-0 overflow-hidden rounded-2xl bg-neutral-100">
+                            <img src="{{ asset($project['image']) }}" alt="{{ $project['name'] }}"
+                                class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <p class="mt-4 max-w-xl leading-relaxed">{{ $project['description'] }}</p>
+                        <dl class="grid gap-y-2 pt-6 md:mt-auto">
+                            <div class="flex items-baseline justify-between gap-4">
+                                <dt class="text-sm font-bold">Type of work:</dt>
+                                <dd class="text-right text-sm wrap-anywhere sm:text-base">{{ $project['type'] }}
+                                </dd>
                             </div>
-                        @endforeach
-                    </div>
-                </div>
-            </section>
+                        </dl>
+                    </article>
+                @endforeach
+            </div>
+            <p id="noProjects" class="hidden py-10 text-center">No projects in this category yet.</p>
+        </section>
 
-            <!-- ============ PROJECTS ============ -->
-            <section id="projects"
-                class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] scroll-mt-21 py-16 md:py-18 lg:py-24 lg:scroll-mt-20">
+        <!-- ============ SERVICES ============ -->
+        <section id="services" class="scroll-mt-21 bg-(--standard-light-background) lg:scroll-mt-20">
+            <div class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] py-16 md:py-18 lg:py-24">
                 <div data-reveal
                     class="grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-4 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-y-6 lg:grid-cols-2 lg:items-end">
                     <div class="min-w-0">
-                        <h2 class="text-[11px] font-bold tracking-[.38em]">RECENT PROJECTS</h2>
+                        <h2 class="text-[11px] font-bold tracking-[.38em]">OUR SERVICES</h2>
                         <h3
                             class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
-                            <x-two-tone text="Success Stories" />
+                            <x-two-tone text="Comprehensive Solutions" />
                         </h3>
                     </div>
-                    <div class="min-w-0">
-                        <p class="leading-relaxed">Our team of experts navigates the complexities of government
-                            regulations so you can focus on what matters most: growing your business.</p>
-                    </div>
+                    <p class="min-w-0 leading-relaxed">Everything you need to start, run, and grow your business in
+                        UAE, all under one roof.</p>
                 </div>
-
-                <div data-reveal
-                    class="mt-8 flex flex-wrap gap-2 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:mt-10 lg:mt-12"
-                    role="group" aria-label="Filter projects by type">
-                    <button type="button"
-                        class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
-                        data-filter="all" data-active>
-                        All
-                    </button>
-                    <button type="button"
-                        class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
-                        data-filter="Business Setup">
-                        Business Setup
-                    </button>
-                    <button type="button"
-                        class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
-                        data-filter="Visa Services">
-                        Visa Services
-                    </button>
-                    <button type="button"
-                        class="min-h-11 cursor-pointer rounded-full border border-black/25 px-4 py-2 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) data-active:border-(--standard-royal-purple) data-active:bg-(--standard-royal-purple) data-active:text-(--standard-light-text-color)"
-                        data-filter="Consulting">
-                        Consulting
-                    </button>
-                </div>
-
-                <div id="projectGrid"
-                    class="mt-6 grid grid-cols-1 items-stretch gap-x-[clamp(16px,2.5vw,32px)] gap-y-10 md:grid-cols-2 md:gap-y-12 lg:mt-8 lg:grid-cols-3">
-                    @foreach ($recentProjects as $project)
-                        <article data-reveal
-                            class="group flex min-w-0 flex-col translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none"
-                            data-type="{{ $project['type'] }}">
-                            <div class="mb-4 flex items-baseline justify-between gap-2">
-                                <h4
-                                    class="min-w-0 font-(family-name:--standard-subheading-fonts) text-2xl leading-snug wrap-break-word text-(--standard-royal-purple)">
-                                    <x-two-tone :text="$project['name']" />
-                                </h4>
-                            </div>
-                            <div class="w-full shrink-0 overflow-hidden rounded-2xl bg-neutral-100">
-                                <img src="{{ asset($project['image']) }}" alt="{{ $project['name'] }}"
-                                    class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                                    loading="lazy">
-                            </div>
-                            <p class="mt-4 max-w-xl leading-relaxed">{{ $project['description'] }}</p>
-                            <dl class="grid gap-y-2 pt-6 md:mt-auto">
-                                <div class="flex items-baseline justify-between gap-4">
-                                    <dt class="text-sm font-bold">Type of work:</dt>
-                                    <dd class="text-right text-sm wrap-anywhere sm:text-base">{{ $project['type'] }}
-                                    </dd>
-                                </div>
-                            </dl>
-                        </article>
+                <div class="mt-8 border-t border-black/15 md:mt-10 lg:mt-12">
+                    @foreach ($services as $service)
+                        <div
+                            class="group/service -mx-2 grid grid-cols-1 gap-2 rounded-[18px] border-b border-black/15 px-[1.35rem] py-7 transition-[background-color,color] duration-300 ease-[ease] last:border-black/15 hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) max-md:active:bg-(--standard-royal-purple) max-md:active:text-(--standard-light-text-color) md:mx-0 md:grid-cols-[48px_minmax(0,1fr)_minmax(0,1.25fr)] md:items-baseline md:gap-x-[clamp(16px,2.5vw,32px)] md:rounded-none md:px-4 md:py-6 lg:grid-cols-[56px_minmax(0,1fr)_minmax(0,1.25fr)_auto] lg:py-7">
+                            <span
+                                class="min-w-0 text-sm font-bold">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                            <h3
+                                class="min-w-0 font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple) group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color) sm:text-3xl">
+                                <x-two-tone :text="$service['name']"
+                                    class="group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color)" />
+                                @if ($service['is_popular'] ?? false)
+                                    <span
+                                        class="mt-2 block w-fit rounded-full bg-(--standard-teal-blue) px-3 py-1 font-(family-name:--standard-para-fonts) text-[11px] leading-normal font-bold text-(--standard-light-text-color)">
+                                        Popular Choice
+                                    </span>
+                                @endif
+                            </h3>
+                            <p class="min-w-0 leading-relaxed">{{ $service['description'] }}</p>
+                            <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode("I'm interested in {$service['name']}") }}"
+                                target="_blank" rel="noopener" aria-label="Enquire now about {{ $service['name'] }}"
+                                class="justify-self-start text-sm font-bold whitespace-nowrap underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current text-(--standard-royal-purple) group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color) md:col-start-3 lg:col-start-4">
+                                Enquire Now <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
                     @endforeach
                 </div>
-                <p id="noProjects" class="hidden py-10 text-center">No projects in this category yet.</p>
-            </section>
 
-            <!-- ============ SERVICES ============ -->
-            <section id="services" class="scroll-mt-21 bg-(--standard-light-background) lg:scroll-mt-20">
-                <div class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] py-16 md:py-18 lg:py-24">
-                    <div data-reveal
-                        class="grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-4 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-y-6 lg:grid-cols-2 lg:items-end">
-                        <div class="min-w-0">
-                            <h2 class="text-[11px] font-bold tracking-[.38em]">OUR SERVICES</h2>
-                            <h3
-                                class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
-                                <x-two-tone text="Comprehensive Solutions" />
-                            </h3>
-                        </div>
-                        <p class="min-w-0 leading-relaxed">Everything you need to start, run, and grow your business in
-                            UAE, all under one roof.</p>
-                    </div>
-                    <div class="mt-8 border-t border-black/15 md:mt-10 lg:mt-12">
-                        @foreach ($services as $service)
-                            <div
-                                class="group/service -mx-2 grid grid-cols-1 gap-2 rounded-[18px] border-b border-black/15 px-[1.35rem] py-7 transition-[background-color,color] duration-300 ease-[ease] last:border-black/15 hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) max-md:active:bg-(--standard-royal-purple) max-md:active:text-(--standard-light-text-color) md:mx-0 md:grid-cols-[48px_minmax(0,1fr)_minmax(0,1.25fr)] md:items-baseline md:gap-x-[clamp(16px,2.5vw,32px)] md:rounded-none md:px-4 md:py-6 lg:grid-cols-[56px_minmax(0,1fr)_minmax(0,1.25fr)_auto] lg:py-7">
-                                <span
-                                    class="min-w-0 text-sm font-bold">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
-                                <h3
-                                    class="min-w-0 font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple) group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color) sm:text-3xl">
-                                    <x-two-tone :text="$service['name']"
-                                        class="group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color)" />
-                                    @if ($service['is_popular'] ?? false)
-                                        <span
-                                            class="mt-2 block w-fit rounded-full bg-(--standard-teal-blue) px-3 py-1 font-(family-name:--standard-para-fonts) text-[11px] leading-normal font-bold text-(--standard-light-text-color)">
-                                            Popular Choice
-                                        </span>
-                                    @endif
-                                </h3>
-                                <p class="min-w-0 leading-relaxed">{{ $service['description'] }}</p>
-                                <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode("I'm interested in {$service['name']}") }}"
-                                    target="_blank" rel="noopener"
-                                    aria-label="Enquire now about {{ $service['name'] }}"
-                                    class="justify-self-start text-sm font-bold whitespace-nowrap underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current text-(--standard-royal-purple) group-hover/service:text-(--standard-light-text-color) max-md:group-active/service:text-(--standard-light-text-color) md:col-start-3 lg:col-start-4">
-                                    Enquire Now <span aria-hidden="true">&rarr;</span>
-                                </a>
-                            </div>
-                        @endforeach
-                    </div>
-
-                    <div data-reveal
-                        class="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-black/10 bg-white p-6 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none sm:flex-row sm:items-center md:mt-10 lg:mt-12 lg:gap-6 lg:p-8">
-                        <div>
-                            <h3
-                                class="font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple) sm:text-3xl">
-                                <x-two-tone text="Ready to Get Started?" />
-                            </h3>
-                            <p class="mt-2">Contact us today and let our experts help you with all your business and
-                                documentation needs.</p>
-                        </div>
-                        <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode("Hello, I'm interested in your services") }}"
-                            target="_blank" rel="noopener"
-                            class="shrink-0 rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple) max-sm:max-w-full max-sm:text-center">
-                            Chat on WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ============ PROCESS ============ -->
-            <section id="process" class="scroll-mt-21 bg-white lg:scroll-mt-20">
-                <div class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] py-16 md:py-18 lg:py-24">
-                    <div data-reveal
-                        class="grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-4 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-y-6 lg:grid-cols-2 lg:items-end">
-                        <div class="min-w-0">
-                            <h2 class="text-[11px] font-bold tracking-[.38em]">HOW IT WORKS</h2>
-                            <h3
-                                class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
-                                <x-two-tone text="Simple 4-Step Journey" />
-                            </h3>
-                        </div>
-                        <p class="min-w-0 leading-relaxed">We handle the complexity, you enjoy the results.</p>
-                    </div>
-
-                    <ol
-                        class="mt-8 grid grid-cols-1 gap-x-[clamp(16px,2.5vw,32px)] gap-y-8 sm:grid-cols-2 md:mt-10 lg:mt-12 lg:grid-cols-4">
-                        @foreach ($processSteps as $processStep)
-                            <li data-reveal
-                                class="min-w-0 border-t border-black/15 pt-6 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                                <p class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue)"
-                                    aria-hidden="true">{{ $loop->iteration }}</p>
-                                <h3
-                                    class="mt-4 font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple)">
-                                    {{ $processStep['name'] }}
-                                </h3>
-                                <p class="mt-2 leading-relaxed">{{ $processStep['description'] }}</p>
-                            </li>
-                        @endforeach
-                    </ol>
-                </div>
-            </section>
-
-            <!-- ============ FAQ ============ -->
-            <section id="faqs"
-                class="scroll-mt-21 border-t border-black/10 bg-(--standard-light-background) lg:scroll-mt-0">
-                <div
-                    class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-8 py-16 md:py-18 lg:py-24 text-left md:gap-y-10 lg:grid-cols-2 lg:gap-y-12">
-                    <div data-reveal
-                        class="min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                        <h2 class="text-[11px] font-bold tracking-[.38em]">FAQs</h2>
-                        <h3
-                            class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none">
-                            <x-two-tone text="Questions, answered." />
-                        </h3>
-                        <p class="mt-5 max-w-sm leading-relaxed">Do you have another question? Send us a message on
-                            WhatsApp for a quick response.</p>
-                        <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode('Hello, I have a question about your services') }}"
-                            target="_blank" rel="noopener"
-                            class="mt-7 inline-flex items-center gap-2 rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple)">
-                            Ask on WhatsApp
-                        </a>
-                    </div>
-                    <div data-reveal
-                        class="w-full min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none"
-                        id="faqList">
-                        @foreach ($faqs as $faq)
-                            <div class="border-b border-black/15 ">
-                                <button type="button"
-                                    class="peer group/faq flex w-full cursor-pointer items-center justify-between gap-4 py-4 text-left transition-colors duration-250 ease-[ease] hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) px-4 lg:py-6"
-                                    aria-expanded="false">
-                                    <span class="font-(family-name:--standard-subheading-fonts) text-lg sm:text-xl">
-                                        {{ $faq['question'] }}
-                                    </span>
-                                    <span
-                                        class="shrink-0 text-2xl leading-none font-light transition-transform duration-350 ease-[ease] group-aria-expanded/faq:rotate-45"
-                                        aria-hidden="true">
-                                        +
-                                    </span>
-                                </button>
-                                <div
-                                    class="grid grid-rows-[0fr] transition-[grid-template-rows,padding] duration-450 ease-[ease] peer-aria-expanded:grid-rows-[1fr] peer-aria-expanded:pb-6">
-                                    <p class="max-w-2xl overflow-hidden px-4 leading-relaxed">{{ $faq['answer'] }}</p>
-                                </div>
-                            </div>
-                        @endforeach
-                    </div>
-                </div>
-            </section>
-
-            <!-- ============ FINAL CTA ============ -->
-            <section class="relative overflow-hidden border-t border-black/10 bg-white">
-                <img src="{{ asset('images/meeting.webp') }}" alt="" aria-hidden="true"
-                    class="absolute inset-0 size-full object-cover" loading="lazy">
-                <div class="absolute inset-0 bg-linear-to-r from-white via-white/90 to-white/60 lg:to-white/20"
-                    aria-hidden="true"></div>
                 <div data-reveal
-                    class="relative mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] py-16 md:py-18 lg:py-24 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                    <h2
-                        class="max-w-2xl font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
-                        <x-two-tone text="Ready to Start?" />
-                    </h2>
-                    <p class="mt-5 max-w-lg leading-relaxed">Visit our office or send us a message. We are ready to
-                        assist you with all your business needs.</p>
-                    <x-contact-us-button href="{{ route('contact') }}" class="mt-6 lg:mt-8">Contact Us</x-contact-us-button>
-                </div>
-            </section>
-        </main>
-
-    </div>
-
-    <!-- ============ ABOUT PAGE ============ -->
-    <main id="aboutPage" hidden>
-        <section class="bg-white pt-28 pb-16 md:pt-32 md:pb-18 lg:pt-36 lg:pb-24">
-            <div class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)]">
-                <div
-                    class="grid grid-cols-1 items-start gap-8 md:gap-10 lg:grid-cols-2 lg:items-center lg:gap-x-[clamp(24px,4.4444vw,64px)] lg:gap-y-12">
-                    <div data-reveal
-                        class="min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                        <p class="mb-4 text-[.75rem] font-extrabold tracking-[.12em] uppercase">Who We Are</p>
-                        <h1
-                            class="max-w-[24ch] font-(family-name:--standard-heading-fonts) text-[length:clamp(2rem,8.2vw,2.6rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple) text-pretty md:text-[length:clamp(2.35rem,3.75vw,3.4rem)] lg:max-w-[21ch]">
-                            <x-two-tone text="Bridging the Gap Between Business & Government" />
-                        </h1>
-                        <p class="mt-4 max-w-[49ch] text-base leading-[1.75] wrap-break-word md:mt-6">
-                            At {{ config('sitedetails.name') }}, we don&rsquo;t just process documents; we ensure your
-                            business foundation is solid.
-                        </p>
-                        <a class="mt-6 inline-flex min-h-13 items-center justify-center rounded-full border border-black px-8 py-4 text-[.9rem] font-bold transition-colors duration-300 ease-[ease] hover:border-(--standard-royal-purple) hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) focus-visible:border-(--standard-royal-purple) focus-visible:bg-(--standard-royal-purple) focus-visible:text-(--standard-light-text-color)"
-                            href="{{ route('contact') }}">
-                            Get in Touch
-                        </a>
+                    class="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-black/10 bg-white p-6 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none sm:flex-row sm:items-center md:mt-10 lg:mt-12 lg:gap-6 lg:p-8">
+                    <div>
+                        <h3
+                            class="font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple) sm:text-3xl">
+                            <x-two-tone text="Ready to Get Started?" />
+                        </h3>
+                        <p class="mt-2">Contact us today and let our experts help you with all your business and
+                            documentation needs.</p>
                     </div>
-                    <div data-reveal
-                        class="isolate grid aspect-[1.15] max-w-[620px] min-w-0 grid-cols-12 grid-rows-12 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                        <img class="size-full min-h-0 min-w-0 rounded-2xl object-cover [grid-area:1/1/13/9] md:rounded-[20px]"
-                            src="{{ asset('images/office.webp') }}" alt="Modern office interior">
-                        <img class="z-1 size-full min-h-0 min-w-0 rounded-2xl border-[6px] border-white object-cover [grid-area:4/7/11/13] md:rounded-[20px]"
-                            src="{{ asset('images/documents.webp') }}"
-                            alt="Two people reviewing documents at a desk">
-                    </div>
+                    <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode("Hello, I'm interested in your services") }}"
+                        target="_blank" rel="noopener"
+                        class="shrink-0 rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple) max-sm:max-w-full max-sm:text-center">
+                        Chat on WhatsApp
+                    </a>
                 </div>
             </div>
         </section>
 
-        <section class="bg-(--standard-light-background) py-16 md:py-18 lg:py-24" aria-label="Our story">
+        <!-- ============ PROCESS ============ -->
+        <section id="process" class="scroll-mt-21 bg-white lg:scroll-mt-20">
+            <div class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] py-16 md:py-18 lg:py-24">
+                <div data-reveal
+                    class="grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-4 text-left translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-y-6 lg:grid-cols-2 lg:items-end">
+                    <div class="min-w-0">
+                        <h2 class="text-[11px] font-bold tracking-[.38em]">HOW IT WORKS</h2>
+                        <h3
+                            class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none lg:text-6xl">
+                            <x-two-tone text="Simple 4-Step Journey" />
+                        </h3>
+                    </div>
+                    <p class="min-w-0 leading-relaxed">We handle the complexity, you enjoy the results.</p>
+                </div>
+
+                <ol
+                    class="mt-8 grid grid-cols-1 gap-x-[clamp(16px,2.5vw,32px)] gap-y-8 sm:grid-cols-2 md:mt-10 lg:mt-12 lg:grid-cols-4">
+                    @foreach ($processSteps as $processStep)
+                        <li data-reveal
+                            class="min-w-0 border-t border-black/15 pt-6 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
+                            <p class="font-(family-name:--standard-subheading-fonts) text-5xl text-(--standard-teal-blue)"
+                                aria-hidden="true">{{ $loop->iteration }}</p>
+                            <h3
+                                class="mt-4 font-(family-name:--standard-subheading-fonts) text-2xl text-(--standard-royal-purple)">
+                                {{ $processStep['name'] }}
+                            </h3>
+                            <p class="mt-2 leading-relaxed">{{ $processStep['description'] }}</p>
+                        </li>
+                    @endforeach
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section id="faqs"
+            class="scroll-mt-21 border-t border-black/10 bg-(--standard-light-background) lg:scroll-mt-0">
             <div
-                class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] grid grid-cols-1 items-start gap-8 md:gap-10 lg:grid-cols-2 lg:gap-x-[clamp(24px,4.4444vw,64px)] lg:gap-y-12">
-                <figure data-reveal
-                    class="w-full max-w-[320px] min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none lg:max-w-[400px]">
-                    <img class="aspect-4/5 w-full rounded-2xl object-cover object-[25%_center] md:rounded-[20px]"
-                        src="{{ asset('images/team.webp') }}" alt="Team planning work at a whiteboard"
-                        loading="lazy">
-                    <figcaption class="mt-4">
-                        <p
-                            class="font-(family-name:--standard-subheading-fonts) text-[1.3rem] leading-[1.35] text-(--standard-royal-purple)">
-                            <x-two-tone text="10+ Years of Excellence" />
-                        </p>
-                        <p class="mt-2 text-[.76rem] leading-normal font-semibold">Trusted by 5000+ happy clients</p>
-                    </figcaption>
-                </figure>
+                class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] grid grid-cols-1 items-start justify-items-start gap-x-[clamp(24px,4.4444vw,64px)] gap-y-8 py-16 md:py-18 lg:py-24 text-left md:gap-y-10 lg:grid-cols-2 lg:gap-y-12">
                 <div data-reveal
                     class="min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                    <p class="mb-4 text-[.75rem] font-extrabold tracking-[.12em] uppercase">Our Story</p>
-                    <h2
-                        class="mb-4 font-(family-name:--standard-heading-fonts) text-[length:clamp(2.1rem,3.25vw,3rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple) text-balance md:mb-6">
-                        <x-two-tone text="Your Trusted Partners in UAE" />
-                    </h2>
-                    <p
-                        class="mb-6 font-(family-name:--standard-subheading-fonts) text-[length:clamp(1.25rem,1.8vw,1.55rem)] leading-normal">
-                        From setup to compliance, we ensure your business foundation is solid.</p>
-                    <p class="max-w-[62ch] text-base leading-[1.75] wrap-break-word">Our team of experts navigates the
-                        complexities of government regulations so you can focus on what matters most: growing your
-                        business.</p>
-                    <p class="mt-4 max-w-[62ch] text-base leading-[1.75] wrap-break-word">We pride ourselves on
-                        accuracy, speed, and 100% data privacy.</p>
-                    <!-- Founders -->
-                    <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-                        <div>
-                            <p class="font-(family-name:--standard-subheading-fonts) text-[1.3rem] leading-[1.35]">
-                                Muslih Khan</p>
-                            <p class="mt-2 text-[.76rem] leading-normal font-semibold">Founder &amp; Chairman</p>
+                    <h2 class="text-[11px] font-bold tracking-[.38em]">FAQs</h2>
+                    <h3
+                        class="mt-4 font-(family-name:--standard-heading-fonts) text-4xl leading-tight font-medium tracking-[-.015em] text-(--standard-royal-purple) sm:text-5xl sm:leading-none">
+                        <x-two-tone text="Questions, answered." />
+                    </h3>
+                    <p class="mt-5 max-w-sm leading-relaxed">Do you have another question? Send us a message on
+                        WhatsApp for a quick response.</p>
+                    <a href="{{ config('sitedetails.whatsapp_url') }}?text={{ rawurlencode('Hello, I have a question about your services') }}"
+                        target="_blank" rel="noopener"
+                        class="mt-7 inline-flex items-center gap-2 rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple)">
+                        Ask on WhatsApp
+                    </a>
+                </div>
+                <div data-reveal
+                    class="w-full min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none"
+                    id="faqList">
+                    @foreach ($faqs as $faq)
+                        <div class="border-b border-black/15 ">
+                            <button type="button"
+                                class="peer group/faq flex w-full cursor-pointer items-center justify-between gap-4 py-4 text-left transition-colors duration-250 ease-[ease] hover:bg-(--standard-royal-purple) hover:text-(--standard-light-text-color) px-4 lg:py-6"
+                                aria-expanded="false">
+                                <span class="font-(family-name:--standard-subheading-fonts) text-lg sm:text-xl">
+                                    {{ $faq['question'] }}
+                                </span>
+                                <span
+                                    class="shrink-0 text-2xl leading-none font-light transition-transform duration-350 ease-[ease] group-aria-expanded/faq:rotate-45"
+                                    aria-hidden="true">
+                                    +
+                                </span>
+                            </button>
+                            <div
+                                class="grid grid-rows-[0fr] transition-[grid-template-rows,padding] duration-450 ease-[ease] peer-aria-expanded:grid-rows-[1fr] peer-aria-expanded:pb-6">
+                                <p class="max-w-2xl overflow-hidden px-4 leading-relaxed">{{ $faq['answer'] }}</p>
+                            </div>
                         </div>
-                        <div>
-                            <p class="font-(family-name:--standard-subheading-fonts) text-[1.3rem] leading-[1.35]">
-                                Shafeeq Vellan</p>
-                            <p class="mt-2 text-[.76rem] leading-normal font-semibold">Founder &amp; CEO</p>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
             </div>
         </section>
 
-        <section class="bg-white py-16 md:py-18 lg:py-24" aria-label="Vision and mission">
-            <div class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)]">
-                <div class="grid grid-cols-1 gap-8 md:gap-10 lg:gap-16">
-                    <article data-reveal
-                        class="grid min-w-0 grid-cols-1 items-start gap-4 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-6 lg:grid-cols-2 lg:gap-x-[clamp(24px,4.4444vw,64px)]">
-                        <div class="min-w-0 lg:col-start-1 lg:row-start-1">
-                            <h2
-                                class="font-(family-name:--standard-heading-fonts) text-[length:clamp(2.1rem,3.25vw,3rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple)">
-                                <x-two-tone text="Our Vision" />
-                            </h2>
-                        </div>
-                        <p
-                            class="w-full min-w-0 max-w-[62ch] text-base leading-[1.75] wrap-break-word lg:col-start-2 lg:row-start-2">
-                            To become the most trusted and preferred typing service provider in UAE, recognized for
-                            excellence and innovation. We envision a future where businesses can focus on growth while
-                            we handle all their documentation and compliance needs seamlessly.
-                        </p>
-                    </article>
-                    <article data-reveal
-                        class="grid min-w-0 grid-cols-1 items-start gap-4 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-6 lg:grid-cols-2 lg:gap-x-[clamp(24px,4.4444vw,64px)]">
-                        <div class="min-w-0 lg:col-start-2 lg:row-start-1">
-                            <h2
-                                class="font-(family-name:--standard-heading-fonts) text-[length:clamp(2.1rem,3.25vw,3rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple)">
-                                <x-two-tone text="Our Mission" />
-                            </h2>
-                        </div>
-                        <p
-                            class="w-full min-w-0 max-w-[62ch] text-base leading-[1.75] wrap-break-word lg:col-start-1 lg:row-start-2">
-                            To simplify complex government processes and provide exceptional typing services that help
-                            businesses and individuals thrive in UAE. We are committed to delivering accurate, fast, and
-                            reliable solutions while maintaining the highest standards of data privacy and customer
-                            service.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="bg-(--standard-light-background) py-16 md:py-18 lg:py-24">
-            <div data-reveal
-                class="mx-auto w-full max-w-[1384px] px-[clamp(24px,5.5556vw,80px)] grid grid-cols-1 items-center gap-8 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none md:gap-10 lg:grid-cols-2 lg:gap-x-[clamp(24px,4.4444vw,64px)] lg:gap-y-12">
-                <h2
-                    class="font-(family-name:--standard-heading-fonts) text-[length:clamp(2.2rem,4.2vw,3.75rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple)">
-                    <x-two-tone text="Ready to Work With Us?" />
-                </h2>
-                <div>
-                    <p class="mb-6 max-w-[48ch] text-base leading-[1.75]">Let&rsquo;s discuss how we can help you with
-                        your business and documentation needs.</p>
-                    <x-contact-us-button href="{{ route('contact') }}">Contact Us Today</x-contact-us-button>
-                </div>
-            </div>
-        </section>
+        <!-- ============ FINAL CTA ============ -->
+        <x-ready-to-start-section />
+        
     </main>
 
     @push('scripts')
@@ -727,50 +571,6 @@
                     toggleFaq(button);
                 });
             });
-
-            /*
-             * About page view: the About menu item opens the separate About page
-             * in place of the landing sections, keeping the same navigation.
-             */
-            const landingPage = document.getElementById('landingPage');
-            const aboutPage = document.getElementById('aboutPage');
-            const landingTitle = document.title;
-
-            const showAboutPage = (isOpen) => {
-                landingPage.hidden = isOpen;
-                aboutPage.hidden = !isOpen;
-                document.body.toggleAttribute('data-about-open', isOpen);
-
-                if (isOpen) {
-                    document.title = 'About Us - Docs&Biz | Typing Services in UAE, UAE';
-                    setActiveNav('about');
-                    window.scrollTo(0, 0);
-                    requestAnimationFrame(resetNavIndicator);
-                } else {
-                    document.title = landingTitle;
-                    onScroll();
-                }
-            };
-
-            const syncAboutPage = () => {
-                showAboutPage(window.location.hash === '#about');
-            };
-
-            navLinks.forEach((link) => {
-                link.addEventListener('click', (event) => {
-                    if (link.dataset.nav === 'about') {
-                        event.preventDefault();
-                        history.pushState(null, '', '#about');
-                        showAboutPage(true);
-                    } else if (document.body.hasAttribute('data-about-open')) {
-                        showAboutPage(false);
-                    }
-                });
-            });
-
-            window.addEventListener('hashchange', syncAboutPage);
-
-            syncAboutPage();
         </script>
     @endpush
 </x-layout>

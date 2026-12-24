@@ -28,7 +28,7 @@
         <section class="bg-white pt-28 pb-16 md:pt-32 md:pb-18 lg:pt-36 lg:pb-24">
             <div data-reveal class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
                 <p class="mb-4 text-[.75rem] font-extrabold tracking-[.12em] uppercase">Get in Touch</p>
-                <h1 class="max-w-[24ch] font-(family-name:--standard-heading-fonts) text-[length:clamp(2rem,8.2vw,2.6rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple) text-pretty md:text-[length:clamp(2.35rem,3.75vw,3.4rem)] lg:max-w-[21ch]">
+                <h1 class="max-w-[24ch] font-(family-name:--standard-heading-fonts) text-[clamp(2rem,8.2vw,2.6rem)] leading-[1.12] font-medium tracking-tight text-(--standard-royal-purple) text-pretty md:text-[clamp(2.35rem,3.75vw,3.4rem)] lg:max-w-[21ch]">
                     <x-two-tone text="Ready to Start?" />
                 </h1>
                 <p class="mt-4 max-w-[49ch] text-base leading-[1.75] wrap-break-word md:mt-6">
@@ -41,7 +41,7 @@
         <section class="border-t border-black/10 bg-(--standard-light-background) py-16 md:py-18 lg:py-24" aria-label="Contact details">
             <div class="mx-auto w-full max-w-346 px-[clamp(24px,5.5556vw,80px)] grid grid-cols-1 items-start gap-8 md:gap-10 lg:grid-cols-2 lg:gap-x-[clamp(24px,4.4444vw,64px)]">
                 <div data-reveal class="min-w-0 translate-y-2.5 transition-transform duration-700 ease-[ease] data-revealed:translate-none motion-reduce:translate-none motion-reduce:transition-none">
-                    <h2 class="font-(family-name:--standard-heading-fonts) text-[length:clamp(2.1rem,3.25vw,3rem)] leading-[1.12] font-medium tracking-[-.025em] text-(--standard-royal-purple)">
+                    <h2 class="font-(family-name:--standard-heading-fonts) text-[clamp(2.1rem,3.25vw,3rem)] leading-[1.12] font-medium tracking-tight text-(--standard-royal-purple)">
                         <x-two-tone text="Let's Connect" />
                     </h2>
                     <p class="mt-4 max-w-[62ch] text-base leading-[1.75] wrap-break-word md:mt-6">
@@ -103,7 +103,7 @@
                         Message *
                         <textarea name="message" rows="5" required class="w-full rounded-xl border border-black/25 bg-white px-4 py-3 text-base font-normal focus:border-(--standard-royal-purple) focus:outline-2 focus:outline-(--standard-royal-purple)/30"></textarea>
                     </label>
-                    <button type="submit" class="cursor-pointer justify-self-start rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple)">
+                    <button type="submit" class="cursor-pointer justify rounded-full bg-(--standard-royal-purple) px-7 py-3.5 text-sm font-bold text-(--standard-light-text-color) transition hover:bg-(--standard-teal-blue) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--standard-royal-purple)">
                         Send on WhatsApp
                     </button>
                 </form>

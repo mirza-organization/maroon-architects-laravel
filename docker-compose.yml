@@ -1,11 +1,11 @@
 services:
   app:
-    image: docsandbizuae:latest
-    container_name: docsandbizuae
+    image: maroon-architects-laravel:latest
+    container_name: maroon-architects-laravel
     build:
       context: .
       dockerfile: Dockerfile
     ports:
       - "8000:8000"
     volumes:
-      - ./:/var/www/docsandbizuae.com
+      - ./:/var/www/maroon-architects-laravel

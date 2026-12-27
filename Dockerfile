@@ -1,7 +1,6 @@
-# PHP runtime (the official image ships with pdo_sqlite)
 FROM php:8.5-cli
 
-WORKDIR /var/www/docsandbizuae.com
+WORKDIR /var/www/maroon-architects-laravel
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends unzip \

@@ -4,11 +4,10 @@ This repository contains a Laravel application that runs in Docker. Run PHP, Com
 
 ## Environment
 
-- `docker-compose.yml` defines one service, `app` (container name `docsandbizuae`), built from `Dockerfile` on PHP 8.5.
+- `docker-compose.yml` defines one service, `app` service, built from `Dockerfile` on PHP 8.5.
 - The app is served by `php artisan serve` at http://localhost:8000.
-- The project root is mounted at `/var/www/docsandbizuae.com`, so code changes apply without a rebuild. `vendor` and `.env` also come from the host, not the image.
 - The database is SQLite, stored in `database/database.sqlite`. There is no database container.
-- Node is not installed in the container. Run `npm` commands on the host.
+- Node is not installed in the container. No need to run `npm` commands yet.
 
 ## Prerequisites
 

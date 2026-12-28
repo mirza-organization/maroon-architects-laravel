@@ -1,0 +1,71 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      SESSION_DRIVER: array
+      CACHE_STORE: array
+      # Pages to publish. Add a route path here when you add a page.
+      PAGES: about
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.5"
+          coverage: none
+
+      - name: Install Laravel and Packages
+        run: |
+          cp .env.example .env
+          composer install --no-dev --no-interaction --prefer-dist
+          php artisan key:generate --force
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      # GitHub Pages cannot run PHP, so save each page as plain HTML.
+      - name: Export static site
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          cp -r public _site
+          rm _site/index.php _site/.htaccess
+
+          php artisan serve --port=8000 --no-reload &
+          fetch() { curl -fsS --retry 10 --retry-connrefused --retry-delay 1 "http://localhost:8000/$1" -o "_site/$2"; }
+
+          fetch "" index.html
+          for page in $PAGES; do
+            fetch "$page" "$page.html"
+          done
+
+          # Point links at the live site. Home links get a trailing slash so #section links do not reload the page.
+          sed -i -E -e "s|http://localhost:8000([\"#])|$BASE_URL/\1|g" -e "s|http://localhost:8000|$BASE_URL|g" _site/*.html
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -7,53 +7,57 @@
 |
 */
 :root {
-    /* Logo colors */
-    --standard-maroon: #307B9F;
-    --standard-black: #6C00B1;
+    /* Standard colors */
+    --standard-maroon: #4d0e12;
+    --standard-black: #000000;
+    --standard-cerulean-blue: #a5bcd6;
+    --standard-gray: #646464;
+    --standard-dark-gray: #333333;
+    --standard-light-gray: #a7a7a7;
 
     /* Text colors */
-    --standard-text-color: #000000;
-    --standard-light-text-color: #FFFFFF;
+    --standard-text-color: var(--standard-black);
+    --standard-light-text-color: #ffffff;
 
     /* Section background color */
-    --standard-light-background: #F3F7FA;
+    --standard-light-background: #f0efeb;
 
     /* Font families */
-    --standard-heading-fonts: 'Cabinet Grotesk', Manrope, system-ui, sans-serif;
-    --standard-subheading-fonts: 'Libre Caslon Text', Georgia, serif;
+    --standard-heading-fonts: "Cabinet Grotesk", Manrope, system-ui, sans-serif;
+    --standard-subheading-fonts: "Libre Caslon Text", Georgia, serif;
     --standard-para-fonts: Manrope, system-ui, sans-serif;
 
     /* Navbar over the hero: white text on clear, glassy pills */
-  --nav-text: #fff;
-  --nav-bg: rgba(255, 255, 255, 0.14);
-  --nav-border: rgba(255, 255, 255, 0.36);
-  --nav-panel: rgba(15, 15, 15, 0.58);
-  --nav-pill: rgba(255, 255, 255, 0.22);
-  --nav-pill-border: rgba(255, 255, 255, 0.46);
-  --nav-shadow: 0 16px 44px rgba(0, 0, 0, 0.22);
+    --nav-text: #fff;
+    --nav-bg: rgba(255, 255, 255, 0.14);
+    --nav-border: rgba(255, 255, 255, 0.36);
+    --nav-panel: rgba(15, 15, 15, 0.58);
+    --nav-pill: rgba(255, 255, 255, 0.22);
+    --nav-pill-border: rgba(255, 255, 255, 0.46);
+    --nav-shadow: 0 16px 44px rgba(0, 0, 0, 0.22);
 
-  /* Client logos: default height (each logo sets its own) and size multiplier */
-  --logo-height: 36px;
-  --logo-scale: 1;
+    /* Client logos: default height (each logo sets its own) and size multiplier */
+    --logo-height: 36px;
+    --logo-scale: 1;
 
-  /* Floating WhatsApp button: extra space kept clear at the bottom */
-  --bottom-padding: 0px;
+    /* Floating WhatsApp button: extra space kept clear at the bottom */
+    --bottom-padding: 0px;
 }
 
 /* Navbar once the page has scrolled past the hero: dark text on white pills */
 #nav.scrolled {
-  --nav-text: #111;
-  --nav-bg: rgba(255, 255, 255, 0.72);
-  --nav-border: rgba(0, 0, 0, 0.09);
-  --nav-panel: rgba(255, 255, 255, 0.88);
-  --nav-pill: rgba(0, 0, 0, 0.065);
-  --nav-pill-border: rgba(0, 0, 0, 0.08);
-  --nav-shadow: 0 14px 40px rgba(0, 0, 0, 0.14);
+    --nav-text: #111;
+    --nav-bg: rgba(255, 255, 255, 0.72);
+    --nav-border: rgba(0, 0, 0, 0.09);
+    --nav-panel: rgba(255, 255, 255, 0.88);
+    --nav-pill: rgba(0, 0, 0, 0.065);
+    --nav-pill-border: rgba(0, 0, 0, 0.08);
+    --nav-shadow: 0 14px 40px rgba(0, 0, 0, 0.14);
 }
 
 /* Client logos are a little larger from 640px up */
 @media (min-width: 640px) {
-  :root {
-    --logo-scale: 1.15;
-  }
+    :root {
+        --logo-scale: 1.15;
+    }
 }

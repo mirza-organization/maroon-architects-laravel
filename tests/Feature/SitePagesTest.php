@@ -32,8 +32,27 @@ class SitePagesTest extends TestCase
 
         $this->get(route('about'))
             ->assertOk()
-            ->assertSee('Our Story')
-            ->assertSee('Muslih Khan');
+            ->assertSee('A message from our founder')
+            ->assertSee('Haroon Sultan Khan')
+            ->assertDontSee('Our vision and mission');
+    }
+
+    public function test_the_landing_and_about_pages_share_the_closing_call_to_action(): void
+    {
+        foreach (['home', 'about'] as $page) {
+            $this->get(route($page))
+                ->assertOk()
+                ->assertSee('Start Your Project')
+                ->assertSee('One message is all it takes.');
+        }
+    }
+
+    public function test_the_about_page_navigation_links_back_to_the_landing_sections(): void
+    {
+        $this->get(route('about'))
+            ->assertOk()
+            ->assertSee('href="'.route('home').'#projects"', false)
+            ->assertSee('href="'.route('home').'#services"', false);
     }
 
     public function test_the_contact_page_shows_the_business_details(): void

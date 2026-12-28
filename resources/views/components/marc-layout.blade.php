@@ -4,7 +4,7 @@
 <html lang="en" class="scroll-smooth overflow-x-clip overscroll-y-none motion-reduce:scroll-auto">
 
 <head>
-    <title>Maroon ArchitectsLayout - {{ $pageTitle }}</title>
+    <title>Maroon Architects - {{ $pageTitle }}</title>
 
     <meta name="description" content="{{ $description }}" />
     <meta charset="utf-8" />
@@ -88,13 +88,14 @@
     @stack('head')
 </head>
 
-<body class="overflow-x-clip overscroll-y-none bg-white text-black antialiased selection:bg-black selection:text-white">
+<body
+    class="overflow-x-clip overscroll-y-none bg-white text-black antialiased selection:bg-black selection:text-white {{ request()->routeIs('about') ? 'about-open' : '' }}">
     <!-- ============ NAV ============ -->
     <header id="nav"
         class="group/nav pointer-events-none fixed inset-x-0 top-0 z-50 text-[color:var(--nav-text)] max-md:[transition:background-color_.35s_ease,box-shadow_.35s_ease] max-md:[&.scrolled]:pointer-events-auto max-md:[&.scrolled]:bg-white max-md:[&.scrolled]:[box-shadow:0_1px_0_rgba(0,0,0,.08)] max-md:[.about-open_&]:pointer-events-auto max-md:[.about-open_&]:bg-white max-md:[.about-open_&]:[box-shadow:0_1px_0_rgba(0,0,0,.08)] max-md:motion-reduce:[transition:none]">
         <div
             class="relative mx-auto flex max-w-[1400px] flex-wrap items-center justify-between px-4 pt-3 max-md:pb-3 md:block md:px-8 md:pt-[18px] lg:px-12">
-            <a href="#home"
+            <a href="{{ route('home') }}#home"
                 class="pointer-events-auto relative isolate flex min-h-[44px] w-[172px] max-w-[calc(100%-72px)] shrink-0 items-center before:pointer-events-none before:absolute before:left-[calc(20.6%-24px)] before:right-[calc(20.6%-24px)] before:top-1/2 before:z-[-1] before:hidden before:h-12 before:-translate-y-1/2 before:rounded-full before:bg-white before:opacity-0 before:[transition:opacity_200ms_ease-out] group-[.scrolled]/nav:before:opacity-100 motion-reduce:before:[transition:none] md:before:block [.about-open_&]:before:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-reduce:transition-none md:absolute md:left-8 md:top-[23px] md:w-[150px] lg:left-12 lg:w-[190px]"
                 aria-label="Maroon Architects - home">
                 <span class="relative block aspect-[760/136] w-full" aria-hidden="true">
@@ -126,25 +127,27 @@
                 <span
                     class="nav-indicator pointer-events-none absolute left-0 top-0 z-0 h-0 w-0 rounded-2xl border border-[color:var(--nav-pill-border)] bg-[color:var(--nav-pill)] opacity-0 [transition:transform_.5s_cubic-bezier(.22,1.25,.36,1),width_.5s_cubic-bezier(.22,1.25,.36,1),height_.35s_ease,opacity_.25s_ease,background-color_.25s_ease,border-color_.25s_ease] group-has-[.nav-link:hover]/pill:border-[#4d0e12] group-has-[.nav-link:hover]/pill:bg-[#4d0e12] group-has-[.nav-link:focus-visible]/pill:border-[#4d0e12] group-has-[.nav-link:focus-visible]/pill:bg-[#4d0e12] motion-reduce:[transition:none] md:rounded-full"
                     aria-hidden="true"></span>
-                <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6 active"
-                    data-nav="home" aria-current="true" href="#home"><span
+                <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6 {{ request()->routeIs('home') ? 'active' : '' }}"
+                    data-nav="home" @if (request()->routeIs('home')) aria-current="true" @endif
+                    href="{{ route('home') }}#home"><span
                         class="block h-[1.3em] overflow-hidden"><span
                             class="flex flex-col [transition:transform_.38s_cubic-bezier(.22,1,.36,1)] group-hover/link:-translate-y-[1.3em] group-focus-visible/link:-translate-y-[1.3em] motion-reduce:[transition:none] motion-reduce:group-hover/link:transform-none motion-reduce:group-focus-visible/link:transform-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Home</span><span
                                 aria-hidden="true">Home</span></span></span></a>
                 <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6"
-                    data-nav="projects" href="#projects"><span class="block h-[1.3em] overflow-hidden"><span
+                    data-nav="projects" href="{{ route('home') }}#projects"><span class="block h-[1.3em] overflow-hidden"><span
                             class="flex flex-col [transition:transform_.38s_cubic-bezier(.22,1,.36,1)] group-hover/link:-translate-y-[1.3em] group-focus-visible/link:-translate-y-[1.3em] motion-reduce:[transition:none] motion-reduce:group-hover/link:transform-none motion-reduce:group-focus-visible/link:transform-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Projects</span><span
                                 aria-hidden="true">Projects</span></span></span></a>
                 <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6"
-                    data-nav="services" href="#services"><span class="block h-[1.3em] overflow-hidden"><span
+                    data-nav="services" href="{{ route('home') }}#services"><span class="block h-[1.3em] overflow-hidden"><span
                             class="flex flex-col [transition:transform_.38s_cubic-bezier(.22,1,.36,1)] group-hover/link:-translate-y-[1.3em] group-focus-visible/link:-translate-y-[1.3em] motion-reduce:[transition:none] motion-reduce:group-hover/link:transform-none motion-reduce:group-focus-visible/link:transform-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Services</span><span
                                 aria-hidden="true">Services</span></span></span></a>
-                <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6"
-                    data-nav="about" href="#about"><span class="block h-[1.3em] overflow-hidden"><span
+                <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6 {{ request()->routeIs('about') ? 'active' : '' }}"
+                    data-nav="about" @if (request()->routeIs('about')) aria-current="true" @endif
+                    href="{{ route('about') }}"><span class="block h-[1.3em] overflow-hidden"><span
                             class="flex flex-col [transition:transform_.38s_cubic-bezier(.22,1,.36,1)] group-hover/link:-translate-y-[1.3em] group-focus-visible/link:-translate-y-[1.3em] motion-reduce:[transition:none] motion-reduce:group-hover/link:transform-none motion-reduce:group-focus-visible/link:transform-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>About</span><span
                                 aria-hidden="true">About</span></span></span></a>
                 <a class="nav-link group/link pointer-events-auto relative z-[1] inline-flex min-h-[52px] w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-[18px] py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:[transition-delay:0s,0s,.08s,0s] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:[transition-delay:0s,0s,.08s,0s] [&.active]:border-[color:var(--nav-pill-border)] [&.active]:bg-[color:var(--nav-pill)] [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:[&:not(:hover)]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:[&:not(:focus-visible)]:opacity-50 motion-reduce:[transition:none] md:min-h-[44px] md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[1200px]:px-6"
-                    data-nav="blogs" href="#blogs"><span class="block h-[1.3em] overflow-hidden"><span
+                    data-nav="blogs" href="{{ route('home') }}#blogs"><span class="block h-[1.3em] overflow-hidden"><span
                             class="flex flex-col [transition:transform_.38s_cubic-bezier(.22,1,.36,1)] group-hover/link:-translate-y-[1.3em] group-focus-visible/link:-translate-y-[1.3em] motion-reduce:[transition:none] motion-reduce:group-hover/link:transform-none motion-reduce:group-focus-visible/link:transform-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Blogs</span><span
                                 aria-hidden="true">Blogs</span></span></span></a>
             </nav>
@@ -171,9 +174,9 @@
         <div class="mx-auto flex max-w-[1384px] flex-wrap items-center justify-between gap-3 px-6 py-5 md:px-16 xl:px-20"
             style="padding-top: 1rem; padding-bottom: 1rem">
             <div class="inline-flex flex-wrap items-center gap-2.5">
-                <img class="w-16 shrink-0" src="assets/logos/marc-mark-only-maroon.webp" alt=""
-                    width="2824" height="860" decoding="async" />
-                <p class="text-sm font-semibold">Maroon Architects @ 2026</p>
+                <img class="w-36 shrink-0" src="{{ asset('logos/marc-logo-maroon.webp') }}" alt="Maroon Architects"
+                    width="4426" height="860" decoding="async" />
+                <p class="text-sm font-semibold">@ 2026</p>
             </div>
             <!-- Replace href="#" with real social profile URLs before going live. -->
             <nav class="flex items-center gap-1" aria-label="Social media">
@@ -244,7 +247,7 @@
                 el: document.getElementById(id)
             };
         });
-        var activeNavId = "home";
+        var activeNavId = document.body.classList.contains("about-open") ? "about" : "home";
         var navMenu = document.getElementById("primary-menu");
         var navIndicator = navMenu.querySelector(".nav-indicator");
         var navHoverLink = null;
@@ -338,7 +341,8 @@
         });
         navLinks.forEach(function(link) {
             link.addEventListener("click", function() {
-                setActiveNav(link.dataset.nav);
+                // Links to another page keep the current pill; that page sets its own.
+                if (link.pathname === window.location.pathname) setActiveNav(link.dataset.nav);
                 closeMenu();
             });
         });
@@ -369,6 +373,23 @@
         });
         onScroll();
         resetNavIndicator();
+
+        // Scroll reveal
+        var io = new IntersectionObserver(
+            function(entries) {
+                entries.forEach(function(e) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add("in");
+                        io.unobserve(e.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            },
+        );
+        document.querySelectorAll(".reveal").forEach(function(el) {
+            io.observe(el);
+        });
     </script>
     @stack('scripts')
 </body>

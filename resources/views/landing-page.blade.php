@@ -1,42 +1,5 @@
-<x-marc-layout title="Maroon Architects - Architecture & Interior Design Studio in Islamabad"
-    description="Maroon Architects is an architecture and interior design studio in Islamabad with 7 years in practice and 100+ projects delivered across 6 cities. Homes, commercial buildings, hospitality and interiors — every detail, as you dreamt it.">
-<!--
-  MAROON ARCHITECTS — WEBSITE REDESIGN (HTML + Tailwind, single file)
-  ===================================================================
-  BEFORE GOING LIVE, REPLACE:
-  1. Dummy WhatsApp number 923000000000 (search & replace) with the real number.
-  2. Client logos in "Our Leading Clients" supplied by the website owner —
-     gray by default, original colour on hover.
-  3. Project images (*.jpg are placeholders) with real project photography.
-  4. Social media href="#" links in the footer with real LinkedIn / YouTube /
-     Instagram / Facebook URLs.
-
-  CLIENT UPDATE (22 Dec 2026):
-  - Navigation: Home / Projects / Services / About / Blogs. "Team" was
-    replaced by "Blogs" in the navigation, and the Team section was
-    removed from the page as well.
-  - About (after Services) and Blogs are in the menu bar only for now;
-    there are no About/Blogs sections on the page yet.
-  - Main headings (hero, Selected works, What we do, Questions and the
-    final CTA) use Cabinet Grotesk in normal sentence case, not full
-    capitals; the first line is bold and the second line is italic.
-  - Practice duration updated from 10 to 7 years everywhere.
-  - All buttons hover maroon (#4d0e12), including Contact Now in the nav.
-    Exception: Start Your Project stays white on hover; only its arrow
-    circle turns maroon.
-  - Navigation hover is animated: one maroon pill glides between menu
-    items with a spring ease and returns to the active item, labels roll
-    upward, other items dim slightly, and Contact Now fills upward.
-  - Projects grid follows the reference mockup: building name above the
-    picture, larger square picture container, short description, then
-    Location / Type of work rows with no borders. The staggered
-    one-up-one-down grid alignment is unchanged. Project descriptions
-    are drafted from each project's name, type and location and should
-    be replaced with the client's exact wording when available. The
-    year beside each name (no dot before it) is a dummy 2022 on every project until the
-    client supplies the real years. Project names use the old serif
-    font (Libre Caslon Text).
--->
+<x-marc-layout pageTitle="Architecture & Interior Design Studio in Islamabad"
+    description="Maroon Architects is an architecture and interior design studio in Islamabad with 7+ years in practice and 100+ projects delivered across 6 cities. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
 
     <div id="landingPage" class="[&[hidden]]:!hidden">
         <main>
@@ -47,8 +10,7 @@
              Architects project). Replace with real project photography. -->
                 <img src="images/hero-modern-glass-building.webp"
                     alt="Modern building with a sloping glass facade and white tiled, cantilevered volumes against a pale sky"
-                    class="absolute inset-0 h-full w-full object-cover max-md:object-[center_56%]"
-                    fetchpriority="high" />
+                    class="absolute inset-0 h-full w-full object-cover max-md:object-[center_56%]" fetchpriority="high" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/45"
                     aria-hidden="true"></div>
                 <div
@@ -148,8 +110,8 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 42px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="images/clients/house-of-chicken.webp" alt="House of Chicken"
-                                        width="420" height="192" decoding="async" loading="lazy" />
+                                        src="images/clients/house-of-chicken.webp" alt="House of Chicken" width="420"
+                                        height="192" decoding="async" loading="lazy" />
                                 </span>
                             </div>
                         </div>
@@ -161,8 +123,8 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 38px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="images/clients/rehaish.webp" alt="Rehaish" width="209"
-                                        height="200" decoding="async" loading="lazy" />
+                                        src="images/clients/rehaish.webp" alt="Rehaish" width="209" height="200"
+                                        decoding="async" loading="lazy" />
                                 </span>
                             </div>
                         </div>
@@ -175,8 +137,8 @@
                                     style="--logo-height: 42px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
                                         src="images/clients/ppmc.webp"
-                                        alt="Power Planning and Monitoring Company (PPMC)" width="228"
-                                        height="200" decoding="async" loading="lazy" />
+                                        alt="Power Planning and Monitoring Company (PPMC)" width="228" height="200"
+                                        decoding="async" loading="lazy" />
                                 </span>
                             </div>
                         </div>
@@ -906,193 +868,193 @@
     </main>
 
     @push('scripts')
-    <script>
-        // Scroll reveal
-        var io = new IntersectionObserver(
-            function(entries) {
-                entries.forEach(function(e) {
-                    if (e.isIntersecting) {
-                        e.target.classList.add("in");
-                        io.unobserve(e.target);
-                    }
-                });
-            }, {
-                threshold: 0.12
-            },
-        );
-        document.querySelectorAll(".reveal").forEach(function(el) {
-            io.observe(el);
-        });
-
-        // Animated stat counters
-        var cio = new IntersectionObserver(
-            function(entries) {
-                entries.forEach(function(e) {
-                    if (!e.isIntersecting) return;
-                    cio.unobserve(e.target);
-                    var target = +e.target.dataset.target,
-                        start = null;
-
-                    function step(ts) {
-                        if (!start) start = ts;
-                        var p = Math.min((ts - start) / 1400, 1);
-                        e.target.textContent = Math.round(
-                            target * (1 - Math.pow(1 - p, 3)),
-                        );
-                        if (p < 1) requestAnimationFrame(step);
-                    }
-                    requestAnimationFrame(step);
-                });
-            }, {
-                threshold: 0.5
-            },
-        );
-        document.querySelectorAll(".counter").forEach(function(el) {
-            cio.observe(el);
-        });
-
-        // Project filter
-        var filterBtns = document.querySelectorAll(".filter-btn");
-        var cards = document.querySelectorAll(".project-card");
-        filterBtns.forEach(function(btn) {
-            btn.addEventListener("click", function() {
-                filterBtns.forEach(function(b) {
-                    b.classList.remove("active");
-                });
-                btn.classList.add("active");
-                var f = btn.dataset.filter,
-                    visible = 0;
-                cards.forEach(function(card) {
-                    var show = f === "all" || card.dataset.type === f;
-                    card.style.display = show ? "" : "none";
-                    if (show) visible++;
-                });
-                document
-                    .getElementById("noProjects")
-                    .classList.toggle("hidden", visible > 0);
-            });
-        });
-
-        // FAQ accordion (one open at a time)
-        document.querySelectorAll(".faq-item").forEach(function(item) {
-            var btn = item.querySelector(".faq-btn"),
-                body = item.querySelector(".faq-body");
-            btn.addEventListener("click", function() {
-                var wasOpen = item.classList.contains("open");
-                document.querySelectorAll(".faq-item.open").forEach(function(o) {
-                    o.classList.remove("open");
-                    o.querySelector(".faq-body").style.maxHeight = "0px";
-                    o.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
-                });
-                if (!wasOpen) {
-                    item.classList.add("open");
-                    body.style.maxHeight = body.scrollHeight + "px";
-                    btn.setAttribute("aria-expanded", "true");
-                }
-            });
-        });
-    </script>
-
-    <script>
-        // About page view: the About menu item opens the separate About page
-        // (founder picture, his message, vision & mission) in place of the
-        // landing sections, keeping the same navigation, colours and fonts.
-        (function() {
-            var landing = document.getElementById("landingPage");
-            var about = document.getElementById("aboutPage");
-
-            function syncView(force) {
-                var open =
-                    typeof force === "boolean" ?
-                    force :
-                    window.location.hash === "#about";
-                landing.hidden = open;
-                about.hidden = !open;
-                document.body.classList.toggle("about-open", open);
-                document.title = open ?
-                    "About - Maroon Architects" :
-                    "Maroon Architects - Architecture & Interior Design Studio in Islamabad";
-                if (open) {
-                    setActiveNav("about");
-                    window.scrollTo(0, 0);
-                    requestAnimationFrame(resetNavIndicator);
-                } else {
-                    onScroll();
-                }
-            }
-            window.addEventListener("hashchange", function() {
-                syncView();
-            });
-            document.querySelectorAll("[data-nav]").forEach(function(link) {
-                link.addEventListener("click", function(e) {
-                    if (link.dataset.nav === "about") {
-                        e.preventDefault();
-                        try {
-                            history.pushState(null, "", "#about");
-                        } catch (err) {}
-                        syncView(true);
-                    } else if (document.body.classList.contains("about-open")) {
-                        syncView(false);
-                    }
-                });
-            });
-            syncView();
-        })();
-    </script>
-
-    <script>
-        // Rotate additional client logos if supplied; otherwise retain the visible unique logos.
-        (() => {
-            const motionPreference = window.matchMedia(
-                "(prefers-reduced-motion: reduce)",
-            );
-            const slots = document.querySelectorAll(".client-logo-grid .logo-slot");
-            const timers = new Set();
-            const schedule = (callback, delay) => {
-                const timer = setTimeout(() => {
-                    timers.delete(timer);
-                    callback();
-                }, delay);
-                timers.add(timer);
-            };
-            const stopRotation = () => {
-                timers.forEach((timer) => clearTimeout(timer));
-                timers.clear();
-            };
-            const startRotation = () => {
-                stopRotation();
-                slots.forEach((slot, slotIndex) => {
-                    const logos = Array.from(slot.querySelectorAll(".client-logo"));
-                    if (!logos.length) return;
-                    let currentIndex = 0;
-                    logos.forEach((logo, logoIndex) => {
-                        logo.classList.remove("active", "leaving", "resetting");
-                        logo.classList.toggle("active", logoIndex === 0);
-                        logo.setAttribute("aria-hidden", String(logoIndex !== 0));
+        <script>
+            // Scroll reveal
+            var io = new IntersectionObserver(
+                function(entries) {
+                    entries.forEach(function(e) {
+                        if (e.isIntersecting) {
+                            e.target.classList.add("in");
+                            io.unobserve(e.target);
+                        }
                     });
-                    if (motionPreference.matches || logos.length < 2) return;
-                    const advanceLogo = () => {
-                        const outgoing = logos[currentIndex];
-                        currentIndex = (currentIndex + 1) % logos.length;
-                        const incoming = logos[currentIndex];
-                        outgoing.classList.remove("active");
-                        outgoing.classList.add("leaving");
-                        outgoing.setAttribute("aria-hidden", "true");
-                        incoming.classList.remove("leaving", "resetting");
-                        incoming.classList.add("active");
-                        incoming.setAttribute("aria-hidden", "false");
-                        schedule(() => {
-                            outgoing.classList.add("resetting");
-                            outgoing.classList.remove("leaving");
-                        }, 600);
-                        schedule(advanceLogo, 4000);
-                    };
-                    schedule(advanceLogo, 4000 + slotIndex * 350);
+                }, {
+                    threshold: 0.12
+                },
+            );
+            document.querySelectorAll(".reveal").forEach(function(el) {
+                io.observe(el);
+            });
+
+            // Animated stat counters
+            var cio = new IntersectionObserver(
+                function(entries) {
+                    entries.forEach(function(e) {
+                        if (!e.isIntersecting) return;
+                        cio.unobserve(e.target);
+                        var target = +e.target.dataset.target,
+                            start = null;
+
+                        function step(ts) {
+                            if (!start) start = ts;
+                            var p = Math.min((ts - start) / 1400, 1);
+                            e.target.textContent = Math.round(
+                                target * (1 - Math.pow(1 - p, 3)),
+                            );
+                            if (p < 1) requestAnimationFrame(step);
+                        }
+                        requestAnimationFrame(step);
+                    });
+                }, {
+                    threshold: 0.5
+                },
+            );
+            document.querySelectorAll(".counter").forEach(function(el) {
+                cio.observe(el);
+            });
+
+            // Project filter
+            var filterBtns = document.querySelectorAll(".filter-btn");
+            var cards = document.querySelectorAll(".project-card");
+            filterBtns.forEach(function(btn) {
+                btn.addEventListener("click", function() {
+                    filterBtns.forEach(function(b) {
+                        b.classList.remove("active");
+                    });
+                    btn.classList.add("active");
+                    var f = btn.dataset.filter,
+                        visible = 0;
+                    cards.forEach(function(card) {
+                        var show = f === "all" || card.dataset.type === f;
+                        card.style.display = show ? "" : "none";
+                        if (show) visible++;
+                    });
+                    document
+                        .getElementById("noProjects")
+                        .classList.toggle("hidden", visible > 0);
                 });
-            };
-            startRotation();
-            motionPreference.addEventListener("change", startRotation);
-        })();
-    </script>
+            });
+
+            // FAQ accordion (one open at a time)
+            document.querySelectorAll(".faq-item").forEach(function(item) {
+                var btn = item.querySelector(".faq-btn"),
+                    body = item.querySelector(".faq-body");
+                btn.addEventListener("click", function() {
+                    var wasOpen = item.classList.contains("open");
+                    document.querySelectorAll(".faq-item.open").forEach(function(o) {
+                        o.classList.remove("open");
+                        o.querySelector(".faq-body").style.maxHeight = "0px";
+                        o.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
+                    });
+                    if (!wasOpen) {
+                        item.classList.add("open");
+                        body.style.maxHeight = body.scrollHeight + "px";
+                        btn.setAttribute("aria-expanded", "true");
+                    }
+                });
+            });
+        </script>
+
+        <script>
+            // About page view: the About menu item opens the separate About page
+            // (founder picture, his message, vision & mission) in place of the
+            // landing sections, keeping the same navigation, colours and fonts.
+            (function() {
+                var landing = document.getElementById("landingPage");
+                var about = document.getElementById("aboutPage");
+
+                function syncView(force) {
+                    var open =
+                        typeof force === "boolean" ?
+                        force :
+                        window.location.hash === "#about";
+                    landing.hidden = open;
+                    about.hidden = !open;
+                    document.body.classList.toggle("about-open", open);
+                    document.title = open ?
+                        "About - Maroon Architects" :
+                        "Maroon Architects - Architecture & Interior Design Studio in Islamabad";
+                    if (open) {
+                        setActiveNav("about");
+                        window.scrollTo(0, 0);
+                        requestAnimationFrame(resetNavIndicator);
+                    } else {
+                        onScroll();
+                    }
+                }
+                window.addEventListener("hashchange", function() {
+                    syncView();
+                });
+                document.querySelectorAll("[data-nav]").forEach(function(link) {
+                    link.addEventListener("click", function(e) {
+                        if (link.dataset.nav === "about") {
+                            e.preventDefault();
+                            try {
+                                history.pushState(null, "", "#about");
+                            } catch (err) {}
+                            syncView(true);
+                        } else if (document.body.classList.contains("about-open")) {
+                            syncView(false);
+                        }
+                    });
+                });
+                syncView();
+            })();
+        </script>
+
+        <script>
+            // Rotate additional client logos if supplied; otherwise retain the visible unique logos.
+            (() => {
+                const motionPreference = window.matchMedia(
+                    "(prefers-reduced-motion: reduce)",
+                );
+                const slots = document.querySelectorAll(".client-logo-grid .logo-slot");
+                const timers = new Set();
+                const schedule = (callback, delay) => {
+                    const timer = setTimeout(() => {
+                        timers.delete(timer);
+                        callback();
+                    }, delay);
+                    timers.add(timer);
+                };
+                const stopRotation = () => {
+                    timers.forEach((timer) => clearTimeout(timer));
+                    timers.clear();
+                };
+                const startRotation = () => {
+                    stopRotation();
+                    slots.forEach((slot, slotIndex) => {
+                        const logos = Array.from(slot.querySelectorAll(".client-logo"));
+                        if (!logos.length) return;
+                        let currentIndex = 0;
+                        logos.forEach((logo, logoIndex) => {
+                            logo.classList.remove("active", "leaving", "resetting");
+                            logo.classList.toggle("active", logoIndex === 0);
+                            logo.setAttribute("aria-hidden", String(logoIndex !== 0));
+                        });
+                        if (motionPreference.matches || logos.length < 2) return;
+                        const advanceLogo = () => {
+                            const outgoing = logos[currentIndex];
+                            currentIndex = (currentIndex + 1) % logos.length;
+                            const incoming = logos[currentIndex];
+                            outgoing.classList.remove("active");
+                            outgoing.classList.add("leaving");
+                            outgoing.setAttribute("aria-hidden", "true");
+                            incoming.classList.remove("leaving", "resetting");
+                            incoming.classList.add("active");
+                            incoming.setAttribute("aria-hidden", "false");
+                            schedule(() => {
+                                outgoing.classList.add("resetting");
+                                outgoing.classList.remove("leaving");
+                            }, 600);
+                            schedule(advanceLogo, 4000);
+                        };
+                        schedule(advanceLogo, 4000 + slotIndex * 350);
+                    });
+                };
+                startRotation();
+                motionPreference.addEventListener("change", startRotation);
+            })();
+        </script>
     @endpush
 </x-marc-layout>

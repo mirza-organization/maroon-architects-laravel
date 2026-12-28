@@ -1,10 +1,10 @@
-@props(['title', 'description'])
+@props(['pageTitle', 'description'])
 
 <!doctype html>
 <html lang="en" class="scroll-smooth overflow-x-clip overscroll-y-none motion-reduce:scroll-auto">
 
 <head>
-    <title>{{ $title }}</title>
+    <title>Maroon ArchitectsLayout - {{ $pageTitle }}</title>
 
     <meta name="description" content="{{ $description }}" />
     <meta charset="utf-8" />
@@ -13,15 +13,13 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Maroon Architects" />
-    <meta property="og:title" content="Maroon Architects - Every detail, as you dreamt it." />
-    <meta property="og:description"
-        content="Architecture & interiors, detailed for homeowners and the builders who bring them to life. 100+ projects delivered across 6 cities." />
+    <meta property="og:title" content="Maroon Architects - {{ $pageTitle }}" />
+    <meta property="og:description" content="{{ $description }}" />
     <meta property="og:url" content="{{ url()->current() }}" />
-    <meta property="og:image" content="https://maroon-architects.com/assets/hero.jpg" />
+    <meta property="og:image" content="{{ asset('logos/marc-logo-white.webp') }}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Maroon Architects - Architecture & Interior Design, Islamabad" />
-    <meta name="twitter:description"
-        content="Architecture & interiors, detailed for homeowners and the builders who bring them to life." />
+    <meta name="twitter:title" content="Maroon Architects - {{ $pageTitle }}" />
+    <meta name="twitter:description" content="{{ $description }}" />
 
     <link rel="canonical" href="{{ url()->current() }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />

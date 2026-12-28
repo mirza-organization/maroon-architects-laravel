@@ -7,7 +7,7 @@
   1. Dummy WhatsApp number 923000000000 (search & replace) with the real number.
   2. Client logos in "Our Leading Clients" supplied by the website owner —
      gray by default, original colour on hover.
-  3. Project images (assets/*.jpg are placeholders) with real project photography.
+  3. Project images (*.jpg are placeholders) with real project photography.
   4. Social media href="#" links in the footer with real LinkedIn / YouTube /
      Instagram / Facebook URLs.
 
@@ -45,7 +45,7 @@
                 class="relative flex min-h-[100svh] items-end overflow-hidden bg-black text-white max-md:scroll-mt-[84px] max-md:items-center">
                 <!-- Hero image: stock photo used as a placeholder (not a Maroon
              Architects project). Replace with real project photography. -->
-                <img src="assets/images/hero-modern-glass-building.webp"
+                <img src="images/hero-modern-glass-building.webp"
                     alt="Modern building with a sloping glass facade and white tiled, cantilevered volumes against a pale sky"
                     class="absolute inset-0 h-full w-full object-cover max-md:object-[center_56%]"
                     fetchpriority="high" />
@@ -148,7 +148,7 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 42px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="assets/images/clients/house-of-chicken.webp" alt="House of Chicken"
+                                        src="images/clients/house-of-chicken.webp" alt="House of Chicken"
                                         width="420" height="192" decoding="async" loading="lazy" />
                                 </span>
                             </div>
@@ -161,7 +161,7 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 38px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="assets/images/clients/rehaish.webp" alt="Rehaish" width="209"
+                                        src="images/clients/rehaish.webp" alt="Rehaish" width="209"
                                         height="200" decoding="async" loading="lazy" />
                                 </span>
                             </div>
@@ -174,7 +174,7 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 42px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="assets/images/clients/ppmc.webp"
+                                        src="images/clients/ppmc.webp"
                                         alt="Power Planning and Monitoring Company (PPMC)" width="228"
                                         height="200" decoding="async" loading="lazy" />
                                 </span>
@@ -188,7 +188,7 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 25px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="assets/images/clients/nucleus.webp"
+                                        src="images/clients/nucleus.webp"
                                         alt="Nucleus — Real Estate Consultancy & Investment" width="420"
                                         height="84" decoding="async" loading="lazy" />
                                 </span>
@@ -202,7 +202,7 @@
                                     class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] [filter:grayscale(1)] [transition:filter_200ms_ease-out,opacity_200ms_ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:[filter:grayscale(0)] motion-reduce:[transition:none]"
                                     style="--logo-height: 38px">
                                     <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                        src="assets/images/clients/black-gold-brand-mark.webp"
+                                        src="images/clients/black-gold-brand-mark.webp"
                                         alt="Black and gold client brand mark" width="218" height="200"
                                         decoding="async" loading="lazy" />
                                 </span>
@@ -270,7 +270,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/folds.webp"
+                            <img src="images/projects/folds.webp"
                                 alt="Folds — commercial building by Maroon Architects in DHA 2, Islamabad"
                                 class="aspect-[1/1] w-full object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -300,7 +300,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/yad-38.webp" style="object-position: 70% 20%"
+                            <img src="images/projects/yad-38.webp" style="object-position: 70% 20%"
                                 alt="Yad 38 — commercial project by Maroon Architects in Gulberg Greens, Islamabad"
                                 class="aspect-[1/1] w-full scale-110 object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -331,7 +331,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/sanctuary.webp"
+                            <img src="images/projects/sanctuary.webp"
                                 alt="Sanctuary — residential home by Maroon Architects in Naval Farms, Islamabad"
                                 class="aspect-[1/1] w-full object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -361,7 +361,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/curve.webp" style="object-position: 30% 60%"
+                            <img src="images/projects/curve.webp" style="object-position: 30% 60%"
                                 alt="Curve — residential home by Maroon Architects in Garden City, Islamabad"
                                 class="aspect-[1/1] w-full object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -393,7 +393,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/mahars-manzil.webp"
+                            <img src="images/projects/mahars-manzil.webp"
                                 alt="Mahar's Manzil — residential interior by Maroon Architects in Garden City, Islamabad"
                                 class="aspect-[1/1] w-full object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -425,7 +425,7 @@
                             <p class="shrink-0 text-sm text-neutral-500">2022</p>
                         </div>
                         <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                            <img src="assets/images/projects/qb-head-office.webp" style="object-position: 20% 80%"
+                            <img src="images/projects/qb-head-office.webp" style="object-position: 20% 80%"
                                 alt="Q and B Head Office — industrial project by Maroon Architects in Rashakai, KPK"
                                 class="aspect-[1/1] w-full scale-125 object-cover [transition:transform_.8s_cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
                                 loading="lazy" />
@@ -711,7 +711,7 @@
 
             <!-- ============ FINAL CTA ============ -->
             <section class="relative overflow-hidden bg-black text-white">
-                <img src="assets/images/cta-background.webp" alt="" aria-hidden="true"
+                <img src="images/cta-background.webp" alt="" aria-hidden="true"
                     class="absolute inset-0 h-full w-full object-cover opacity-35" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/30" aria-hidden="true"></div>
                 <div
@@ -798,9 +798,9 @@
                 <div class="reveal [transition:transform_.7s_ease] motion-reduce:[transition:none] relative pb-20"
                     aria-hidden="true">
                     <img class="block aspect-[3/4] w-[68%] rounded-[1.25rem] object-cover"
-                        src="assets/images/about/founder-message-large.webp" alt="" />
+                        src="images/about/founder-message-large.webp" alt="" />
                     <img class="absolute bottom-0 left-[calc(68%-56px)] block aspect-[4/3] w-[48%] rounded-[1.25rem] border-8 border-white object-cover"
-                        src="assets/images/about/founder-message-small.webp" alt="" />
+                        src="images/about/founder-message-small.webp" alt="" />
                 </div>
                 <div
                     class="reveal [transition:transform_.7s_ease] motion-reduce:[transition:none] max-w-[46rem] lg:pt-16">

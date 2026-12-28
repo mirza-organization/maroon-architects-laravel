@@ -5,7 +5,16 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    user: "1000:1000"
+    environment:
+      HOME: /tmp
     ports:
       - "8000:8000"
     volumes:
       - ./:/var/www/maroon-architects-laravel
+    command: >
+      sh -c "composer install --no-interaction --prefer-dist --optimize-autoloader
+      && (test -f .env || (cp .env.example .env && php artisan key:generate))
+      && php artisan migrate --force
+      && php artisan optimize
+      && php artisan serve --host=0.0.0.0 --port=8000"

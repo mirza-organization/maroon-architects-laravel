@@ -28,42 +28,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://api.fontshare.com" />
     <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
-    <link rel="icon" type="image/png" href="assets/logos/favicon.png" />
+    <link rel="icon" type="image/png" href="logos/favicon.png" />
     <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700&display=swap" rel="stylesheet" />
     <link
         href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
-    <!-- Theme: all CSS variables used by this page -->
-    <link rel="stylesheet" href="assets/css/app.css" />
 
-    <script type="application/ld+json">
-      {
-        "@@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Maroon Architects",
-        "url": "https://maroon-architects.com/",
-        "description": "Architecture and interior design studio in Islamabad. Ground-up residential and commercial design, interiors, hospitality concepts, master planning, adaptive reuse and advisory.",
-        "slogan": "Every detail, as you dreamt it.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Islamabad",
-          "addressCountry": "PK"
-        },
-        "areaServed": "Pakistan",
-        "knowsAbout": [
-          "Architecture",
-          "Interior Design",
-          "Hospitality Concepts",
-          "Master Planning",
-          "Adaptive Reuse"
-        ]
-      }
-    </script>
+    <!-- Theme: all CSS variables -->
+    <style>
+        {!! file_get_contents(resource_path('css/app.css')) !!}
+    </style>
 
-    <!-- Tailwind CSS v3.4.17 via the Play CDN: all styling is Tailwind utilities in the markup;
-         the CSS variables they use live in assets/css/app.css -->
+    <!-- Tailwind CSS v3.4.17 via the Play CDN: all styling is Tailwind utilities in the markup -->
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-
     <script>
         // Tailwind theme: site fonts, plus the menu and WhatsApp button animations.
         tailwind.config = {
@@ -124,10 +101,10 @@
                 aria-label="Maroon Architects - home">
                 <span class="relative block aspect-[760/136] w-full" aria-hidden="true">
                     <img class="absolute inset-0 block h-full w-full object-contain max-md:object-left [transition:opacity_200ms_ease-out] group-[.scrolled]/nav:opacity-0 motion-reduce:[transition:none] [.about-open_&]:opacity-0"
-                        src="assets/logos/marc-mark-only-white.webp" alt="Maroon Architects logo" width="760"
+                        src="logos/marc-mark-only-white.webp" alt="Maroon Architects logo" width="760"
                         height="136" />
                     <img class="absolute inset-0 block h-full w-full object-contain max-md:object-left opacity-0 [transition:opacity_200ms_ease-out] group-[.scrolled]/nav:opacity-100 motion-reduce:[transition:none] [.about-open_&]:opacity-100"
-                        src="assets/logos/marc-mark-only-maroon.webp" alt="Maroon Architects logo" width="760"
+                        src="logos/marc-mark-only-maroon.webp" alt="Maroon Architects logo" width="760"
                         height="136" />
                 </span>
             </a>

@@ -8,16 +8,7 @@ RUN apt-get update \
     
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
-COPY composer.json composer.lock ./
-RUN composer install --no-dev --no-scripts --no-interaction --prefer-dist --optimize-autoloader
 COPY . .
-
-RUN cp -n .env.example .env \
-    && php artisan key:generate --force \
-    && php artisan optimize \
-    && touch database/database.sqlite \
-    && php artisan migrate --force
 
 EXPOSE 8000
 
-CMD ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8000"]

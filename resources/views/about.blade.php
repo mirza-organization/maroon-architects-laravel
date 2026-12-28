@@ -63,16 +63,16 @@
         </section>
 
         <!-- ============ OUR STORY ============ -->
-        <section class="bg-(--standard-light-gray) py-28 max-md:py-16" aria-label="Our story">
+        <section class="bg-(--standard-light-background) py-28 max-md:py-16" aria-label="Our story">
             <div
                 class="mx-auto w-[calc(100%-48px)] max-w-306 md:w-[calc(100%-128px)] xl:w-[calc(100%-160px)] grid items-start gap-12 lg:grid-cols-[1.08fr_.92fr] lg:gap-28">
                 <figure
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none min-w-0">
                     <div class="relative pb-20" aria-hidden="true">
                         <img class="block aspect-3/4 w-[68%] rounded-[1.25rem] object-cover"
-                            src="images/about/founder-message-large.webp" alt="" loading="lazy" />
+                            src="images/projects/sanctuary.webp" alt="" loading="lazy" />
                         <img class="absolute bottom-0 left-[calc(68%-56px)] block aspect-4/3 w-[48%] rounded-[1.25rem] border-8 border-(--standard-light-background) object-cover"
-                            src="images/about/founder-message-small.webp" alt="" loading="lazy" />
+                            src="images/projects/folds.webp" alt="" loading="lazy" />
                     </div>
                     <figcaption class="mt-6">
                         <p class="font-serif text-[1.3rem] leading-[1.35]">

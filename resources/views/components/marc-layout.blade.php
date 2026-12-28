@@ -222,160 +222,225 @@
     </a>
 
     <script>
-        // Floating glass nav: frosted over the hero, light glass after scrolling
-        // past it (dark text for readability). Floating WhatsApp likewise appears
-        // only after the hero, never over it. The active menu pill follows scroll.
-        var nav = document.getElementById("nav");
-        var waFloat = document.querySelector(".wa-float");
-        var navLinks = document.querySelectorAll("[data-nav]");
-        var navSections = ["home", "projects", "services"].map(function(id) {
+        /*
+         * Floating glass nav: frosted over the hero, light glass after scrolling
+         * past it (dark text for readability). Floating WhatsApp likewise appears
+         * only after the hero, never over it. The active menu pill follows scroll.
+         */
+        const nav = document.getElementById("nav");
+        const waFloat = document.querySelector(".wa-float");
+        const navLinks = document.querySelectorAll("[data-nav]");
+        const navMenu = document.getElementById("primary-menu");
+        const navIndicator = navMenu.querySelector(".nav-indicator");
+        const isAboutPage = document.body.classList.contains("about-open");
+        let activeNavId = isAboutPage ? "about" : "home";
+        let navHoverLink = null;
+
+        const navSections = ["home", "projects", "services"].map((id) => {
             return {
                 id: id,
-                el: document.getElementById(id)
+                element: document.getElementById(id)
             };
         });
-        var activeNavId = document.body.classList.contains("about-open") ? "about" : "home";
-        var navMenu = document.getElementById("primary-menu");
-        var navIndicator = navMenu.querySelector(".nav-indicator");
-        var navHoverLink = null;
 
-        function moveNavIndicator(link) {
-            if (!link || !navIndicator) return;
-            navIndicator.style.width = link.offsetWidth + "px";
-            navIndicator.style.height = link.offsetHeight + "px";
-            navIndicator.style.transform =
-                "translate(" + link.offsetLeft + "px," + link.offsetTop + "px)";
+        const getActiveNavLink = () => {
+            return nav.querySelector("[data-nav].active");
+        };
+
+        const moveNavIndicator = (link) => {
+            if (!link || !navIndicator) {
+                return;
+            }
+
+            navIndicator.style.width = `${link.offsetWidth}px`;
+            navIndicator.style.height = `${link.offsetHeight}px`;
+            navIndicator.style.transform = `translate(${link.offsetLeft}px, ${link.offsetTop}px)`;
             navIndicator.style.opacity = link.offsetWidth ? "1" : "0";
-        }
+        };
 
-        function resetNavIndicator() {
+        const resetNavIndicator = () => {
             navHoverLink = null;
-            moveNavIndicator(nav.querySelector("[data-nav].active"));
-        }
+            moveNavIndicator(getActiveNavLink());
+        };
+
+        const highlightNavLink = (link) => {
+            navHoverLink = link;
+            moveNavIndicator(link);
+        };
+
+        const setActiveNav = (id) => {
+            if (id === activeNavId && getActiveNavLink()) {
+                return;
+            }
+
+            activeNavId = id;
+
+            navLinks.forEach((link) => {
+                const isActive = link.dataset.nav === id;
+                link.classList.toggle("active", isActive);
+
+                if (isActive) {
+                    link.setAttribute("aria-current", "true");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+
+            if (!navHoverLink) {
+                resetNavIndicator();
+            }
+        };
+
         nav.classList.add("nav-enhanced");
 
-        function setActiveNav(id) {
-            if (id === activeNavId && nav.querySelector("[data-nav].active"))
-                return;
-            activeNavId = id;
-            navLinks.forEach(function(link) {
-                var isActive = link.dataset.nav === id;
-                link.classList.toggle("active", isActive);
-                if (isActive) link.setAttribute("aria-current", "true");
-                else link.removeAttribute("aria-current");
-            });
-            if (!navHoverLink) resetNavIndicator();
-        }
-        navLinks.forEach(function(link) {
-            link.addEventListener("mouseenter", function() {
-                navHoverLink = link;
-                moveNavIndicator(link);
-            });
-            link.addEventListener("focus", function() {
-                navHoverLink = link;
-                moveNavIndicator(link);
-            });
+        navLinks.forEach((link) => {
+            link.addEventListener("mouseenter", () => highlightNavLink(link));
+            link.addEventListener("focus", () => highlightNavLink(link));
         });
-        navMenu.addEventListener("mouseover", function(e) {
-            if (!e.target.closest(".nav-link")) resetNavIndicator();
-        });
-        navMenu.addEventListener("mouseleave", resetNavIndicator);
-        navMenu.addEventListener("focusout", function(e) {
-            if (!navMenu.contains(e.relatedTarget)) resetNavIndicator();
-        });
-        // Mobile hamburger menu: tap the three-bar icon to open the glass dropdown
-        // (bars morph into an X), tap again / tap a link / tap outside / Escape
-        // to close it. Desktop never shows the hamburger, so this is inert there.
-        var hamburger = document.getElementById("menuToggle");
 
-        function closeMenu() {
-            if (!nav.classList.contains("menu-open")) return;
+        navMenu.addEventListener("mouseover", (event) => {
+            if (!event.target.closest(".nav-link")) {
+                resetNavIndicator();
+            }
+        });
+
+        navMenu.addEventListener("mouseleave", resetNavIndicator);
+
+        navMenu.addEventListener("focusout", (event) => {
+            if (!navMenu.contains(event.relatedTarget)) {
+                resetNavIndicator();
+            }
+        });
+
+        /*
+         * Mobile hamburger menu: tap the three-bar icon to open the glass dropdown
+         * (bars morph into an X), tap again / tap a link / tap outside / Escape
+         * to close it. Desktop never shows the hamburger, so this is inert there.
+         */
+        const hamburger = document.getElementById("menuToggle");
+
+        const isMenuOpen = () => {
+            return nav.classList.contains("menu-open");
+        };
+
+        const closeMenu = () => {
+            if (!isMenuOpen()) {
+                return;
+            }
+
             nav.classList.remove("menu-open");
             hamburger.setAttribute("aria-expanded", "false");
             hamburger.setAttribute("aria-label", "Open menu");
-        }
-        hamburger.addEventListener("click", function() {
-            var open = nav.classList.toggle("menu-open");
-            hamburger.setAttribute("aria-expanded", open ? "true" : "false");
-            hamburger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-            if (open) requestAnimationFrame(resetNavIndicator);
-        });
-        document.addEventListener("click", function(e) {
-            if (nav.classList.contains("menu-open") && !nav.contains(e.target))
+        };
+
+        const toggleMenu = () => {
+            if (isMenuOpen()) {
                 closeMenu();
+                return;
+            }
+
+            nav.classList.add("menu-open");
+            hamburger.setAttribute("aria-expanded", "true");
+            hamburger.setAttribute("aria-label", "Close menu");
+            requestAnimationFrame(resetNavIndicator);
+        };
+
+        const updateNavOnScroll = () => {
+            if (isAboutPage) {
+                nav.classList.add("scrolled");
+                waFloat.classList.toggle("show", window.scrollY > 240);
+                return;
+            }
+
+            /* On mobile the nav turns white as soon as the page scrolls a little. */
+            const isMobile = window.matchMedia("(max-width: 767px)").matches;
+            const isPastHero = window.scrollY > window.innerHeight * 0.72;
+            const isScrolled = isMobile ? window.scrollY > 16 : isPastHero;
+            let currentSectionId = "home";
+
+            nav.classList.toggle("scrolled", isScrolled);
+            waFloat.classList.toggle("show", isPastHero);
+
+            navSections.forEach((section) => {
+                if (!section.element) {
+                    return;
+                }
+
+                const sectionTop = section.element.getBoundingClientRect().top;
+
+                if (sectionTop <= window.innerHeight * 0.4) {
+                    currentSectionId = section.id;
+                }
+            });
+
+            setActiveNav(currentSectionId);
+        };
+
+        hamburger.addEventListener("click", toggleMenu);
+
+        document.addEventListener("click", (event) => {
+            if (!nav.contains(event.target)) {
+                closeMenu();
+            }
         });
-        document.addEventListener("keydown", function(e) {
-            if (e.key === "Escape" && nav.classList.contains("menu-open")) {
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && isMenuOpen()) {
                 closeMenu();
                 hamburger.focus();
             }
         });
-        window.addEventListener("resize", function() {
-            if (window.innerWidth >= 768) closeMenu();
-            onScroll();
-            requestAnimationFrame(function() {
-                moveNavIndicator(
-                    navHoverLink || nav.querySelector("[data-nav].active"),
-                );
-            });
+
+        window.addEventListener("resize", () => {
+            if (window.innerWidth >= 768) {
+                closeMenu();
+            }
+
+            updateNavOnScroll();
+            requestAnimationFrame(() => moveNavIndicator(navHoverLink || getActiveNavLink()));
         });
-        if (document.fonts && document.fonts.ready)
-            document.fonts.ready.then(function() {
-                if (!navHoverLink) resetNavIndicator();
-            });
-        window.addEventListener("load", function() {
-            if (!navHoverLink) resetNavIndicator();
-        });
-        navLinks.forEach(function(link) {
-            link.addEventListener("click", function() {
-                // Links to another page keep the current pill; that page sets its own.
-                if (link.pathname === window.location.pathname) setActiveNav(link.dataset.nav);
+
+        const refreshNavIndicator = () => {
+            if (!navHoverLink) {
+                resetNavIndicator();
+            }
+        };
+
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(refreshNavIndicator);
+        }
+
+        window.addEventListener("load", refreshNavIndicator);
+
+        navLinks.forEach((link) => {
+            link.addEventListener("click", () => {
+                /* Links to another page keep the current pill; that page sets its own. */
+                if (link.pathname === window.location.pathname) {
+                    setActiveNav(link.dataset.nav);
+                }
+
                 closeMenu();
             });
         });
 
-        function onScroll() {
-            if (document.body.classList.contains("about-open")) {
-                nav.classList.add("scrolled");
-                if (waFloat) waFloat.classList.toggle("show", window.scrollY > 240);
-                return;
-            }
-            var pastHero = window.scrollY > window.innerHeight * 0.72;
-            // On mobile the nav turns white as soon as the page scrolls a little.
-            var isMobile = window.matchMedia("(max-width: 767px)").matches;
-            nav.classList.toggle("scrolled", isMobile ? window.scrollY > 16 : pastHero);
-            if (waFloat) waFloat.classList.toggle("show", pastHero);
-            var current = "home";
-            navSections.forEach(function(section) {
-                if (
-                    section.el &&
-                    section.el.getBoundingClientRect().top <= window.innerHeight * 0.4
-                )
-                    current = section.id;
-            });
-            setActiveNav(current);
-        }
-        window.addEventListener("scroll", onScroll, {
-            passive: true
-        });
-        onScroll();
+        window.addEventListener("scroll", updateNavOnScroll, { passive: true });
+        updateNavOnScroll();
         resetNavIndicator();
 
-        // Scroll reveal
-        var io = new IntersectionObserver(
-            function(entries) {
-                entries.forEach(function(e) {
-                    if (e.isIntersecting) {
-                        e.target.classList.add("in");
-                        io.unobserve(e.target);
-                    }
-                });
-            }, {
-                threshold: 0.12
-            },
-        );
-        document.querySelectorAll(".reveal").forEach(function(el) {
-            io.observe(el);
+        /* Scroll reveal */
+        const revealOnScroll = (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("in");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        };
+
+        const revealObserver = new IntersectionObserver(revealOnScroll, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach((element) => {
+            revealObserver.observe(element);
         });
     </script>
     @stack('scripts')

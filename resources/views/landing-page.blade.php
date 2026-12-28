@@ -10,8 +10,7 @@
             <img src="images/hero-modern-glass-building.webp"
                 alt="Modern building with a sloping glass facade and white tiled, cantilevered volumes against a pale sky"
                 class="absolute inset-0 size-full object-cover max-md:object-[center_56%]" fetchpriority="high" />
-            <div class="absolute inset-0 bg-linear-to-t from-black/85 via-black/35 to-black/45"
-                aria-hidden="true"></div>
+            <div class="absolute inset-0 bg-linear-to-t from-black/85 via-black/35 to-black/45" aria-hidden="true"></div>
             <div
                 class="relative mx-auto w-full max-w-346 px-6 pb-[max(40px,calc(env(safe-area-inset-bottom,0px)+24px))] pt-[max(88px,calc(env(safe-area-inset-top,0px)+72px))] text-left max-md:[@media(max-height:440px)]:pb-7 max-md:[@media(max-height:440px)]:pt-20 md:px-16 md:pb-20 md:pt-36 xl:px-20">
                 <p
@@ -22,8 +21,7 @@
                     class="max-w-232 font-display text-[clamp(36px,11.2vw,52px)] font-medium leading-[1.1] tracking-tight md:text-[3.75rem] md:leading-[1.05] md:tracking-[-.02em] lg:text-[84px]">
                     Every detail,<br />as you dreamt it.
                 </h1>
-                <p
-                    class="mt-5 max-w-[34ch] text-[17px] leading-[1.55] text-white/85 md:mt-6 md:max-w-xl md:text-lg/7">
+                <p class="mt-5 max-w-[34ch] text-[17px] leading-[1.55] text-white/85 md:mt-6 md:max-w-xl md:text-lg/7">
                     Architecture & interiors, detailed for homeowners and the builders
                     who bring them to life.
                 </p>
@@ -101,8 +99,7 @@
      only when more verified assets are available for rotation. -->
                 <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:grid-cols-6 sm:gap-x-4 sm:py-6 sm:max-lg:[&>.logo-slot:nth-child(4):nth-last-child(2)]:col-[2/span_2] lg:max-w-270 lg:grid-cols-5 lg:gap-x-3 lg:gap-y-0 lg:py-8"
                     style="margin-top: 1.5rem">
-                    <div
-                        class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
                             class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
                             <span
@@ -114,8 +111,7 @@
                             </span>
                         </div>
                     </div>
-                    <div
-                        class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
                             class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
                             <span
@@ -127,22 +123,19 @@
                             </span>
                         </div>
                     </div>
-                    <div
-                        class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
                             class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
                             <span
                                 class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
                                 style="--logo-height: 42px">
                                 <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/ppmc.webp"
-                                    alt="Power Planning and Monitoring Company (PPMC)" width="228" height="200"
-                                    decoding="async" loading="lazy" />
+                                    src="images/clients/ppmc.webp" alt="Power Planning and Monitoring Company (PPMC)"
+                                    width="228" height="200" decoding="async" loading="lazy" />
                             </span>
                         </div>
                     </div>
-                    <div
-                        class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
                             class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
                             <span
@@ -155,8 +148,7 @@
                             </span>
                         </div>
                     </div>
-                    <div
-                        class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
                             class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
                             <span
@@ -676,128 +668,174 @@
 
     @push('scripts')
         <script>
-            // Animated stat counters
-            var cio = new IntersectionObserver(
-                function(entries) {
-                    entries.forEach(function(e) {
-                        if (!e.isIntersecting) return;
-                        cio.unobserve(e.target);
-                        var target = +e.target.dataset.target,
-                            start = null;
+            /* Animated stat counters */
+            const counterDuration = 1400;
 
-                        function step(ts) {
-                            if (!start) start = ts;
-                            var p = Math.min((ts - start) / 1400, 1);
-                            e.target.textContent = Math.round(
-                                target * (1 - Math.pow(1 - p, 3)),
-                            );
-                            if (p < 1) requestAnimationFrame(step);
-                        }
-                        requestAnimationFrame(step);
-                    });
-                }, {
-                    threshold: 0.5
-                },
-            );
-            document.querySelectorAll(".counter").forEach(function(el) {
-                cio.observe(el);
-            });
+            const animateCounter = (counter) => {
+                const target = Number(counter.dataset.target);
+                let startTime = null;
 
-            // Project filter
-            var filterBtns = document.querySelectorAll(".filter-btn");
-            var cards = document.querySelectorAll(".project-card");
-            filterBtns.forEach(function(btn) {
-                btn.addEventListener("click", function() {
-                    filterBtns.forEach(function(b) {
-                        b.classList.remove("active");
-                    });
-                    btn.classList.add("active");
-                    var f = btn.dataset.filter,
-                        visible = 0;
-                    cards.forEach(function(card) {
-                        var show = f === "all" || card.dataset.type === f;
-                        card.style.display = show ? "" : "none";
-                        if (show) visible++;
-                    });
-                    document
-                        .getElementById("noProjects")
-                        .classList.toggle("hidden", visible > 0);
-                });
-            });
+                const updateCounter = (currentTime) => {
+                    if (startTime === null) {
+                        startTime = currentTime;
+                    }
 
-            // FAQ accordion (one open at a time)
-            document.querySelectorAll(".faq-item").forEach(function(item) {
-                var btn = item.querySelector(".faq-btn"),
-                    body = item.querySelector(".faq-body");
-                btn.addEventListener("click", function() {
-                    var wasOpen = item.classList.contains("open");
-                    document.querySelectorAll(".faq-item.open").forEach(function(o) {
-                        o.classList.remove("open");
-                        o.querySelector(".faq-body").style.maxHeight = "0px";
-                        o.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
-                    });
-                    if (!wasOpen) {
-                        item.classList.add("open");
-                        body.style.maxHeight = body.scrollHeight + "px";
-                        btn.setAttribute("aria-expanded", "true");
+                    const progress = Math.min((currentTime - startTime) / counterDuration, 1);
+                    const easedProgress = 1 - Math.pow(1 - progress, 3);
+                    counter.textContent = Math.round(target * easedProgress);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCounter);
+                    }
+                };
+
+                requestAnimationFrame(updateCounter);
+            };
+
+            const startVisibleCounters = (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        counterObserver.unobserve(entry.target);
+                        animateCounter(entry.target);
                     }
                 });
-            });
-        </script>
+            };
 
-        <script>
-            // Rotate additional client logos if supplied; otherwise retain the visible unique logos.
-            (() => {
-                const motionPreference = window.matchMedia(
-                    "(prefers-reduced-motion: reduce)",
-                );
-                const slots = document.querySelectorAll(".client-logo-grid .logo-slot");
-                const timers = new Set();
-                const schedule = (callback, delay) => {
-                    const timer = setTimeout(() => {
-                        timers.delete(timer);
-                        callback();
-                    }, delay);
-                    timers.add(timer);
+            const counterObserver = new IntersectionObserver(startVisibleCounters, {
+                threshold: 0.5
+            });
+
+            document.querySelectorAll(".counter").forEach((counter) => {
+                counterObserver.observe(counter);
+            });
+
+            /* Project filter */
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const projectCards = document.querySelectorAll(".project-card");
+            const noProjectsMessage = document.getElementById("noProjects");
+
+            const filterProjects = (selectedButton) => {
+                const selectedType = selectedButton.dataset.filter;
+                let visibleCount = 0;
+
+                filterButtons.forEach((button) => {
+                    button.classList.toggle("active", button === selectedButton);
+                });
+
+                projectCards.forEach((card) => {
+                    const isVisible = selectedType === "all" || card.dataset.type === selectedType;
+                    card.style.display = isVisible ? "" : "none";
+
+                    if (isVisible) {
+                        visibleCount++;
+                    }
+                });
+
+                noProjectsMessage.classList.toggle("hidden", visibleCount > 0);
+            };
+
+            filterButtons.forEach((button) => {
+                button.addEventListener("click", () => filterProjects(button));
+            });
+
+            /* FAQ accordion (one open at a time) */
+            const faqItems = document.querySelectorAll(".faq-item");
+
+            const closeFaq = (item) => {
+                item.classList.remove("open");
+                item.querySelector(".faq-body").style.maxHeight = "0px";
+                item.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
+            };
+
+            const openFaq = (item) => {
+                const body = item.querySelector(".faq-body");
+                item.classList.add("open");
+                body.style.maxHeight = `${body.scrollHeight}px`;
+                item.querySelector(".faq-btn").setAttribute("aria-expanded", "true");
+            };
+
+            const toggleFaq = (item) => {
+                const wasOpen = item.classList.contains("open");
+                document.querySelectorAll(".faq-item.open").forEach(closeFaq);
+
+                if (!wasOpen) {
+                    openFaq(item);
+                }
+            };
+
+            faqItems.forEach((item) => {
+                item.querySelector(".faq-btn").addEventListener("click", () => toggleFaq(item));
+            });
+
+            /* Rotate additional client logos if supplied; otherwise retain the visible unique logos. */
+            const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const logoSlots = document.querySelectorAll(".client-logo-grid .logo-slot");
+            const logoTimers = new Set();
+
+            const scheduleLogoChange = (callback, delay) => {
+                const timer = setTimeout(() => {
+                    logoTimers.delete(timer);
+                    callback();
+                }, delay);
+
+                logoTimers.add(timer);
+            };
+
+            const stopLogoRotation = () => {
+                logoTimers.forEach((timer) => clearTimeout(timer));
+                logoTimers.clear();
+            };
+
+            const showFirstLogo = (logos) => {
+                logos.forEach((logo, logoIndex) => {
+                    logo.classList.remove("leaving", "resetting");
+                    logo.classList.toggle("active", logoIndex === 0);
+                    logo.setAttribute("aria-hidden", String(logoIndex !== 0));
+                });
+            };
+
+            const rotateSlotLogos = (logos, slotIndex) => {
+                let currentIndex = 0;
+
+                const showNextLogo = () => {
+                    const outgoingLogo = logos[currentIndex];
+                    currentIndex = (currentIndex + 1) % logos.length;
+                    const incomingLogo = logos[currentIndex];
+
+                    outgoingLogo.classList.remove("active");
+                    outgoingLogo.classList.add("leaving");
+                    outgoingLogo.setAttribute("aria-hidden", "true");
+
+                    incomingLogo.classList.remove("leaving", "resetting");
+                    incomingLogo.classList.add("active");
+                    incomingLogo.setAttribute("aria-hidden", "false");
+
+                    scheduleLogoChange(() => {
+                        outgoingLogo.classList.add("resetting");
+                        outgoingLogo.classList.remove("leaving");
+                    }, 600);
+
+                    scheduleLogoChange(showNextLogo, 4000);
                 };
-                const stopRotation = () => {
-                    timers.forEach((timer) => clearTimeout(timer));
-                    timers.clear();
-                };
-                const startRotation = () => {
-                    stopRotation();
-                    slots.forEach((slot, slotIndex) => {
-                        const logos = Array.from(slot.querySelectorAll(".client-logo"));
-                        if (!logos.length) return;
-                        let currentIndex = 0;
-                        logos.forEach((logo, logoIndex) => {
-                            logo.classList.remove("active", "leaving", "resetting");
-                            logo.classList.toggle("active", logoIndex === 0);
-                            logo.setAttribute("aria-hidden", String(logoIndex !== 0));
-                        });
-                        if (motionPreference.matches || logos.length < 2) return;
-                        const advanceLogo = () => {
-                            const outgoing = logos[currentIndex];
-                            currentIndex = (currentIndex + 1) % logos.length;
-                            const incoming = logos[currentIndex];
-                            outgoing.classList.remove("active");
-                            outgoing.classList.add("leaving");
-                            outgoing.setAttribute("aria-hidden", "true");
-                            incoming.classList.remove("leaving", "resetting");
-                            incoming.classList.add("active");
-                            incoming.setAttribute("aria-hidden", "false");
-                            schedule(() => {
-                                outgoing.classList.add("resetting");
-                                outgoing.classList.remove("leaving");
-                            }, 600);
-                            schedule(advanceLogo, 4000);
-                        };
-                        schedule(advanceLogo, 4000 + slotIndex * 350);
-                    });
-                };
-                startRotation();
-                motionPreference.addEventListener("change", startRotation);
-            })();
+
+                scheduleLogoChange(showNextLogo, 4000 + slotIndex * 350);
+            };
+
+            const startLogoRotation = () => {
+                stopLogoRotation();
+
+                logoSlots.forEach((slot, slotIndex) => {
+                    const logos = slot.querySelectorAll(".client-logo");
+                    showFirstLogo(logos);
+
+                    if (!motionPreference.matches && logos.length > 1) {
+                        rotateSlotLogos(logos, slotIndex);
+                    }
+                });
+            };
+
+            startLogoRotation();
+            motionPreference.addEventListener("change", startLogoRotation);
         </script>
     @endpush
 </x-marc-layout>

@@ -430,37 +430,46 @@
                 <div
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-14 border-t border-black/15">
                     <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
+                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
                         <span
                             class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">01</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Architecture</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Houses and commercial buildings, shaped by their site, their
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl">Architecture</h3>
+                            <p
+                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
+                                Houses and commercial buildings, shaped by their site, their
                             light and the people who use them.
-                        </p>
+                            </p>
+                        </div>
+                        <img src="{{ asset('images/services/architecture.gif') }}" alt="Architecture sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
                     </div>
                     <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
+                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
                         <span
                             class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">02</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Interiors</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Homes, offices and restaurants, designed down to the light,
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl">Interiors</h3>
+                            <p
+                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
+                                Homes, offices and restaurants, designed down to the light,
                             the joinery and the last material.
-                        </p>
+                            </p>
+                        </div>
+                        <img src="{{ asset('images/services/interiors.gif') }}" alt="Interiors sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
                     </div>
                     <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
+                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
                         <span
                             class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">03</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Construction</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            We build what we draw. One team takes the project from
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl">Construction</h3>
+                            <p
+                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
+                                We build what we draw. One team takes the project from
                             drawing board to handover.
-                        </p>
+                            </p>
+                        </div>
+                        <img src="{{ asset('images/services/construction.gif') }}" alt="Construction timelapse sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
                     </div>
                 </div>
 

@@ -113,38 +113,55 @@
                 aria-label="Primary">
                 <span
                     class="nav-indicator pointer-events-none absolute left-0 top-0 z-0 size-0 rounded-2xl border border-(--nav-pill-border) bg-(--nav-pill) opacity-0 [transition:transform_.5s_cubic-bezier(.22,1.25,.36,1),width_.5s_cubic-bezier(.22,1.25,.36,1),height_.35s_ease,opacity_.25s_ease,background-color_.25s_ease,border-color_.25s_ease] group-has-[.nav-link:hover]/pill:border-[#4d0e12] group-has-[.nav-link:hover]/pill:bg-[#4d0e12] group-has-[.nav-link:focus-visible]/pill:border-[#4d0e12] group-has-[.nav-link:focus-visible]/pill:bg-[#4d0e12] motion-reduce:transition-none md:rounded-full"
-                    aria-hidden="true"></span>
-                <a class="nav-link group/link pointer-events-auto relative z-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-4.5 py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:delay-[0s,0s,.08s,0s] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:delay-[0s,0s,.08s,0s] [&.active]:border-(--nav-pill-border) [&.active]:bg-(--nav-pill) [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:not-[&:hover]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:not-focus-visible:opacity-50 motion-reduce:transition-none md:min-h-11 md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[75rem]:px-6 {{ request()->routeIs('home') ? 'active' : '' }}"
-                    data-nav="home" @if (request()->routeIs('home')) aria-current="true" @endif
-                    href="{{ route('home') }}#home"><span
-                        class="block h-[1.3em] overflow-hidden"><span
-                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Home</span><span
-                                aria-hidden="true">Home</span></span></span></a>
+                    aria-hidden="true">
+                </span>
                 <a class="nav-link group/link pointer-events-auto relative z-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-4.5 py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:delay-[0s,0s,.08s,0s] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:delay-[0s,0s,.08s,0s] [&.active]:border-(--nav-pill-border) [&.active]:bg-(--nav-pill) [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:not-[&:hover]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:not-focus-visible:opacity-50 motion-reduce:transition-none md:min-h-11 md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[75rem]:px-6"
-                    data-nav="projects" href="{{ route('home') }}#projects"><span class="block h-[1.3em] overflow-hidden"><span
-                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Projects</span><span
-                                aria-hidden="true">Projects</span></span></span></a>
+                    data-nav="projects" href="{{ route('home') }}#projects">
+                    <span class="block h-[1.3em] overflow-hidden">
+                        <span
+                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]">
+                            <span>Projects</span>
+                            <span aria-hidden="true">Projects</span>
+                        </span>
+                    </span>
+                </a>
                 <a class="nav-link group/link pointer-events-auto relative z-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-4.5 py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:delay-[0s,0s,.08s,0s] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:delay-[0s,0s,.08s,0s] [&.active]:border-(--nav-pill-border) [&.active]:bg-(--nav-pill) [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:not-[&:hover]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:not-focus-visible:opacity-50 motion-reduce:transition-none md:min-h-11 md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[75rem]:px-6"
-                    data-nav="services" href="{{ route('home') }}#services"><span class="block h-[1.3em] overflow-hidden"><span
-                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Services</span><span
-                                aria-hidden="true">Services</span></span></span></a>
+                    data-nav="services" href="{{ route('home') }}#services">
+                    <span class="block h-[1.3em] overflow-hidden">
+                        <span
+                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]">
+                            <span>Services</span>
+                            <span aria-hidden="true">Services</span>
+                        </span>
+                    </span>
+                </a>
                 <a class="nav-link group/link pointer-events-auto relative z-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-4.5 py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:delay-[0s,0s,.08s,0s] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:delay-[0s,0s,.08s,0s] [&.active]:border-(--nav-pill-border) [&.active]:bg-(--nav-pill) [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:not-[&:hover]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:not-focus-visible:opacity-50 motion-reduce:transition-none md:min-h-11 md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[75rem]:px-6 {{ request()->routeIs('about') ? 'active' : '' }}"
                     data-nav="about" @if (request()->routeIs('about')) aria-current="true" @endif
-                    href="{{ route('about') }}"><span class="block h-[1.3em] overflow-hidden"><span
-                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>About</span><span
-                                aria-hidden="true">About</span></span></span></a>
+                    href="{{ route('about') }}">
+                    <span class="block h-[1.3em] overflow-hidden">
+                        <span
+                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]">
+                            <span>Studio</span>
+                            <span aria-hidden="true">Studio</span>
+                        </span>
+                    </span>
+                </a>
                 <a class="nav-link group/link pointer-events-auto relative z-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent px-4.5 py-3.5 text-[16px] font-medium leading-none opacity-[.92] [transition:background-color_.25s_ease,border-color_.25s_ease,color_.2s_ease,opacity_.3s_ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white hover:opacity-100 hover:delay-[0s,0s,.08s,0s] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:delay-[0s,0s,.08s,0s] [&.active]:border-(--nav-pill-border) [&.active]:bg-(--nav-pill) [&.active]:font-semibold [&.active]:opacity-100 group-[.nav-enhanced]/nav:hover:border-transparent group-[.nav-enhanced]/nav:hover:bg-transparent group-[.nav-enhanced]/nav:hover:text-white group-[.nav-enhanced]/nav:[&.active]:border-transparent group-[.nav-enhanced]/nav:[&.active]:bg-transparent group-[.nav-enhanced]/nav:focus-visible:text-white [@media(hover:hover)_and_(min-width:768px)]:group-hover/pill:not-[&:hover]:opacity-50 [@media(hover:hover)_and_(min-width:768px)]:group-focus-within/pill:not-focus-visible:opacity-50 motion-reduce:transition-none md:min-h-11 md:w-auto md:justify-center md:rounded-full md:px-3.5 md:py-3 md:text-[14px] lg:px-5 lg:text-[15px] min-[75rem]:px-6"
-                    data-nav="blogs" href="{{ route('home') }}#blogs"><span class="block h-[1.3em] overflow-hidden"><span
-                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]"><span>Blogs</span><span
-                                aria-hidden="true">Blogs</span></span></span></a>
+                    data-nav="blogs" href="{{ route('home') }}#blogs">
+                    <span class="block h-[1.3em] overflow-hidden">
+                        <span
+                            class="flex flex-col transition-transform duration-380 ease-[cubic-bezier(.22,1,.36,1)] group-hover/link:translate-y-[-1.3em] group-focus-visible/link:translate-y-[-1.3em] motion-reduce:transition-none motion-reduce:group-hover/link:translate-none motion-reduce:group-focus-visible/link:translate-none [&>span]:block [&>span]:h-[1.3em] [&>span]:leading-[1.3]">
+                            <span>Blogs</span>
+                            <span aria-hidden="true">Blogs</span>
+                        </span>
+                    </span>
+                </a>
             </nav>
-            <!-- Contact Now: top-right, outside the pill, desktop only, white bg /
-         black text, opens WhatsApp (dummy number). Hidden on mobile.
-         On hover the maroon fill slides up, then the button's own bg turns
-         maroon too, so no white edge shows (same as Chat on WhatsApp). -->
+            <!-- ============ Contact Now Button ============ -->
             <a class="group/contact pointer-events-auto relative isolate hidden h-11 min-h-9 items-center gap-1.5 overflow-hidden whitespace-nowrap rounded-full border border-white bg-white px-5 text-[14px] font-semibold leading-none text-black shadow-[0_8px_24px_rgba(0,0,0,.20)] [transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease] before:absolute before:inset-0 before:z-[-1] before:translate-y-[102%] before:rounded-[inherit] before:bg-[#4d0e12] before:transition-transform before:duration-450 before:ease-[cubic-bezier(.22,1,.36,1)] hover:-translate-y-px hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:[transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease,background-color_0s_linear_.45s] hover:text-white hover:before:translate-y-0 focus-visible:-translate-y-px focus-visible:border-[#4d0e12] focus-visible:bg-[#4d0e12] focus-visible:[transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease,background-color_0s_linear_.45s] focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:before:translate-y-0 group-[.scrolled]/nav:border-black/12 group-[.scrolled]/nav:hover:border-[#4d0e12] group-[.scrolled]/nav:focus-visible:border-[#4d0e12] group-[.scrolled]/nav:shadow-[0_4px_16px_rgba(0,0,0,.10)] motion-reduce:transition-none motion-reduce:before:transition-none motion-reduce:hover:translate-none motion-reduce:hover:transition-none motion-reduce:focus-visible:transition-none md:absolute md:right-8 md:top-6.25 md:inline-flex lg:right-12"
-                href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27d%20like%20to%20discuss%20a%20project."
-                target="_blank" rel="noopener">Contact Now
+                href="{{ route('contact') }}"
+                target="_blank" rel="noopener">
+                Contact Now
                 <svg class="transition-transform duration-350 ease-[cubic-bezier(.22,1,.36,1)] group-hover/contact:translate-x-0.5 group-hover/contact:-translate-y-0.5 group-focus-visible/contact:translate-x-0.5 group-focus-visible/contact:-translate-y-0.5 motion-reduce:transition-none"
                     width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
@@ -169,16 +186,14 @@
             <nav class="flex items-center gap-1" aria-label="Social media">
                 <a href="#" aria-label="Maroon Architects on LinkedIn"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
-                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"
-                        aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22V8.09zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09z" />
                     </svg>
                 </a>
                 <a href="#" aria-label="Maroon Architects on YouTube"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
-                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"
-                        aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z" />
                     </svg>
@@ -194,8 +209,7 @@
                 </a>
                 <a href="#" aria-label="Maroon Architects on Facebook"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
-                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"
-                        aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z" />
                     </svg>
@@ -209,12 +223,12 @@
         target="_blank" rel="noopener" aria-label="Chat with Maroon Architects on WhatsApp"
         class="wa-float fixed right-5 z-50 hidden size-14 min-h-9 animate-pulse-ring place-items-center rounded-full bg-black text-white shadow-xl transition hover:bg-[#4d0e12] motion-reduce:animate-none [&.show]:grid"
         style="
-        bottom: max(
-          1.25rem,
-          calc(env(safe-area-inset-bottom, 0px) + 1rem),
-          calc(var(--bottom-padding, 0px) + 1rem)
-        );
-      ">
+            bottom: max(
+                1.25rem,
+                calc(env(safe-area-inset-bottom, 0px) + 1rem),
+                calc(var(--bottom-padding, 0px) + 1rem)
+            );
+        ">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
                 d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z" />
@@ -248,7 +262,13 @@
         };
 
         const moveNavIndicator = (link) => {
-            if (!link || !navIndicator) {
+            if (!navIndicator) {
+                return;
+            }
+
+            /* The hero has no menu link, so hide the pill there. */
+            if (!link) {
+                navIndicator.style.opacity = "0";
                 return;
             }
 
@@ -269,7 +289,7 @@
         };
 
         const setActiveNav = (id) => {
-            if (id === activeNavId && getActiveNavLink()) {
+            if (id === activeNavId) {
                 return;
             }
 
@@ -423,7 +443,9 @@
             });
         });
 
-        window.addEventListener("scroll", updateNavOnScroll, { passive: true });
+        window.addEventListener("scroll", updateNavOnScroll, {
+            passive: true
+        });
         updateNavOnScroll();
         resetNavIndicator();
 
@@ -437,7 +459,9 @@
             });
         };
 
-        const revealObserver = new IntersectionObserver(revealOnScroll, { threshold: 0.12 });
+        const revealObserver = new IntersectionObserver(revealOnScroll, {
+            threshold: 0.12
+        });
 
         document.querySelectorAll(".reveal").forEach((element) => {
             revealObserver.observe(element);

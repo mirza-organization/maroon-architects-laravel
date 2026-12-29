@@ -5,8 +5,6 @@
         <!-- ============ HERO ============ -->
         <section id="home"
             class="relative flex min-h-svh items-end overflow-hidden bg-black text-white max-md:scroll-mt-21 max-md:items-center">
-            <!-- Hero image: stock photo used as a placeholder (not a Maroon
-         Architects project). Replace with real project photography. -->
             <img src="images/hero-modern-glass-building.webp"
                 alt="Modern building with a sloping glass facade and white tiled, cantilevered volumes against a pale sky"
                 class="absolute inset-0 size-full object-cover max-md:object-[center_56%]" fetchpriority="high" />
@@ -19,7 +17,7 @@
                 </p>
                 <h1
                     class="max-w-232 font-display text-[clamp(36px,11.2vw,52px)] font-medium leading-[1.1] tracking-tight md:text-[3.75rem] md:leading-[1.05] md:tracking-[-.02em] lg:text-[84px]">
-                    Every detail,<br />as you dreamt it.
+                    Every space,<br />leaves a mark.
                 </h1>
                 <p class="mt-5 max-w-[34ch] text-[17px] leading-[1.55] text-white/85 md:mt-6 md:max-w-xl md:text-lg/7">
                     Architecture & interiors, detailed for homeowners and the builders
@@ -40,8 +38,9 @@
                             </svg></span>
                     </a>
                     <a href="#projects"
-                        class="hidden min-h-9 py-3 text-sm font-semibold text-white/90 underline decoration-white/40 underline-offset-8 hover:decoration-white md:inline-block">See
-                        selected works</a>
+                        class="inline-block min-h-9 py-3 text-sm font-semibold text-white/90 underline decoration-white/40 underline-offset-8 hover:decoration-white">
+                        See our projects
+                    </a>
                 </div>
             </div>
         </section>
@@ -95,8 +94,6 @@
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none text-center text-[11px] font-bold tracking-[0.38em] text-neutral-500">
                     OUR LEADING CLIENTS
                 </h2>
-                <!-- Owner-supplied client logos. Add a second unique logo per slot
-     only when more verified assets are available for rotation. -->
                 <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:grid-cols-6 sm:gap-x-4 sm:py-6 sm:max-lg:[&>.logo-slot:nth-child(4):nth-last-child(2)]:col-[2/span_2] lg:max-w-270 lg:grid-cols-5 lg:gap-x-3 lg:gap-y-0 lg:py-8"
                     style="margin-top: 1.5rem">
                     <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
@@ -190,11 +187,16 @@
             </div>
 
             <div class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-10 flex flex-wrap gap-2"
-                role="group" aria-label="Filter projects by type">
+                role="group" aria-label="Filter projects">
                 <button
                     class="filter-btn cursor-pointer active min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
                     data-filter="all">
                     All
+                </button>
+                <button
+                    class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
+                    data-filter="Houses">
+                    Houses
                 </button>
                 <button
                     class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
@@ -203,13 +205,13 @@
                 </button>
                 <button
                     class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="Residential">
-                    Residential
+                    data-filter="InProgress">
+                    InProgress
                 </button>
                 <button
                     class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="Industrial">
-                    Industrial
+                    data-filter="Upcoming">
+                    Upcoming
                 </button>
             </div>
 
@@ -278,7 +280,7 @@
                 </article>
                 <article
                     class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group"
-                    data-type="Residential">
+                    data-type="Houses">
                     <div class="mb-4 flex items-baseline justify-between gap-6">
                         <h3 class="font-serif text-2xl/snug">Sanctuary</h3>
                         <p class="shrink-0 text-sm text-neutral-500">2022</p>
@@ -308,7 +310,7 @@
                 </article>
                 <article
                     class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group sm:mt-16"
-                    data-type="Residential">
+                    data-type="Houses">
                     <div class="mb-4 flex items-baseline justify-between gap-6">
                         <h3 class="font-serif text-2xl/snug">Curve</h3>
                         <p class="shrink-0 text-sm text-neutral-500">2022</p>
@@ -338,7 +340,7 @@
                 </article>
                 <article
                     class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group"
-                    data-type="Residential">
+                    data-type="Houses">
                     <div class="mb-4 flex items-baseline justify-between gap-6">
                         <h3 class="font-serif text-2xl/snug">
                             Mahar's Manzil
@@ -415,7 +417,7 @@
                         </h2>
                         <h3
                             class="mt-4 text-4xl/tight sm:text-5xl lg:text-6xl font-display font-medium tracking-[-.015em] [&_b]:font-bold [&_em]:not-italic [&_em]:font-medium">
-                            <b>What we do,</b><br /><i>end to end.</i>
+                            <b>One studio,</b><br /><i>from first sketch to finished building.</i>
                         </h3>
                     </div>
                     <p class="max-w-lg leading-relaxed text-neutral-600 lg:justify-self-end">
@@ -434,78 +436,42 @@
                         <h3 class="font-serif text-2xl sm:text-3xl">Architecture</h3>
                         <p
                             class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Ground-up commercial and residential design, from feasibility
-                            through construction administration.
+                            Houses and commercial buildings, shaped by their site, their
+                            light and the people who use them.
                         </p>
                     </div>
                     <div
                         class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
                         <span
                             class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">02</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Interior Design</h3>
+                        <h3 class="font-serif text-2xl sm:text-3xl">Interiors</h3>
                         <p
                             class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Interiors conceived alongside the architecture — materials,
-                            light, and detailing as one continuous idea.
+                            Homes, offices and restaurants, designed down to the light,
+                            the joinery and the last material.
                         </p>
                     </div>
                     <div
                         class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
                         <span
                             class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">03</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">
-                            Hospitality Concepts
-                        </h3>
+                        <h3 class="font-serif text-2xl sm:text-3xl">Construction</h3>
                         <p
                             class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Hotels, restaurants and bars designed as complete guest
-                            experiences, brand to banquette.
-                        </p>
-                    </div>
-                    <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">04</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Master Planning</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Phased frameworks for campuses and mixed-use sites that stay
-                            coherent as they grow.
-                        </p>
-                    </div>
-                    <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">05</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Adaptive Reuse</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Giving strong existing structures a second, more useful life
-                            with a light, precise hand.
-                        </p>
-                    </div>
-                    <div
-                        class="group/svc grid gap-2 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_1.2fr] sm:items-baseline sm:gap-6 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">06</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl">Advisory</h3>
-                        <p
-                            class="leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                            Early-stage consulting on program, site and budget before a
-                            single line is drawn.
+                            We build what we draw. One team takes the project from
+                            drawing board to handover.
                         </p>
                     </div>
                 </div>
 
                 <div
-                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-12 flex flex-col items-start justify-between gap-5 rounded-2xl bg-black p-8 text-white sm:flex-row sm:items-center sm:p-10">
+                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-12 flex flex-col items-start justify-between gap-5 rounded-2xl bg-(--standard-black) p-8 text-white sm:flex-row sm:items-center sm:p-10">
                     <div>
                         <h3 class="font-serif text-2xl sm:text-3xl">
-                            Have a plot, a home, or a business to build?
+                            Already have a contractor?
                         </h3>
                         <p class="mt-2 text-white/70">
-                            Tell us about it on WhatsApp — we reply with honest next
-                            steps.
+                            We design, draw and supervise while they build.
                         </p>
                     </div>
                     <a href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27m%20interested%20in%20your%20architecture%20%2F%20interior%20design%20services."
@@ -517,7 +483,7 @@
         </section>
 
         <!-- ============ FAQ ============ -->
-        <section id="faqs" class="border-t border-black/10 bg-[#F0EFEB] max-md:scroll-mt-21">
+        <section id="faqs" class="border-t border-black/10 max-md:scroll-mt-21">
             <div
                 class="mx-auto grid max-w-346 gap-10 px-6 py-20 sm:py-28 md:px-16 lg:grid-cols-[1fr_1.6fr] lg:gap-20 xl:px-20">
                 <div

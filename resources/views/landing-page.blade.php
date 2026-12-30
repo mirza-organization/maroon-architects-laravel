@@ -94,7 +94,7 @@
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none text-center text-[11px] font-bold tracking-[0.38em] text-neutral-500">
                     OUR LEADING CLIENTS
                 </h2>
-                <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:grid-cols-6 sm:gap-x-4 sm:py-6 sm:max-lg:[&>.logo-slot:nth-child(4):nth-last-child(2)]:col-[2/span_2] lg:max-w-270 lg:grid-cols-5 lg:gap-x-3 lg:gap-y-0 lg:py-8"
+                <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:gap-x-4 sm:py-6 lg:max-w-270 lg:gap-x-3 lg:gap-y-0 lg:py-8"
                     style="margin-top: 1.5rem">
                     <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
                         <div
@@ -129,19 +129,6 @@
                                 <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
                                     src="images/clients/ppmc.webp" alt="Power Planning and Monitoring Company (PPMC)"
                                     width="228" height="200" decoding="async" loading="lazy" />
-                            </span>
-                        </div>
-                    </div>
-                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
-                        <div
-                            class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
-                            <span
-                                class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
-                                style="--logo-height: 25px">
-                                <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/nucleus.webp"
-                                    alt="Nucleus — Real Estate Consultancy & Investment" width="420"
-                                    height="84" decoding="async" loading="lazy" />
                             </span>
                         </div>
                     </div>

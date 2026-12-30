@@ -1,5 +1,8 @@
 <?php
 
+/* Also the WhatsApp number: whatsapp_url below is built from it. */
+$mobile = '+92 344 8840011';
+
 return [
 
     /*
@@ -16,14 +19,13 @@ return [
     |--------------------------------------------------------------------------
     */
 
-    'mobile' => '+92 306 5158732',
-    'landline' => '+92 344 8840011',
+    'mobile' => $mobile,
     'email' => 'maroonarchitects@gmail.com',
-    'whatsapp_url' => '#', // TODO: confirm WhatsApp number with Abdullah Bhai
+    'whatsapp_url' => 'https://wa.me/'.preg_replace('/\D/', '', $mobile),
     'address' => 'Office 01, First Floor, Plaza B-42, DHA 1, Sector F, Rawalpindi / Islamabad',
-    'map_url' => '#', // TODO: confirm Google Maps pin link with Abdullah Bhai
-    'working_days' => '', // TODO: not in brief - confirm or remove from view
-    'closed_days' => '', // TODO: not in brief - confirm or remove from view
+    'map_url' => 'https://www.google.com/maps/place/Maroon+Architects+Pvt+Ltd/data=!4m2!3m1!1s0x0:0x594abde705b23d78?sa=X&ved=1t:2428&ictx=111',
+    'working_days' => 'Mon–Sat: 9AM–5:30PM',
+    'closed_days' => 'Sunday: Closed',
 
     'social' => [
         'facebook' => '#', // TODO: not in brief

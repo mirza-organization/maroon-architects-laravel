@@ -19,9 +19,9 @@
     ];
 @endphp
 
-<x-layout
-    title="Contact Us - Docs&Biz | Typing Services in Abu Dhabi, UAE"
-    description="Visit the Docs&Biz office in Mohamed Bin Zayed City, Abu Dhabi, call us, or send us a message on WhatsApp."
+<x-marc-layout
+    pageTitle="Contact Us"
+    description="Contact Maroon Architects for your Construction, Interior Design, and Architecture works."
 >
     <main>
         <!-- ============ CONTACT INTRO ============ -->
@@ -56,7 +56,6 @@
                             <dt class="text-sm font-bold">Call Us</dt>
                             <dd class="leading-relaxed">
                                 <a href="tel:{{ str_replace(' ', '', config('sitedetails.mobile')) }}" class="underline decoration-black/30 underline-offset-4 hover:text-(--standard-royal-purple) hover:decoration-(--standard-royal-purple)">{{ config('sitedetails.mobile') }}</a> (Mobile)<br>
-                                <a href="tel:{{ str_replace(' ', '', config('sitedetails.landline')) }}" class="underline decoration-black/30 underline-offset-4 hover:text-(--standard-royal-purple) hover:decoration-(--standard-royal-purple)">{{ config('sitedetails.landline') }}</a> (Landline)
                             </dd>
                         </div>
                         <div class="grid grid-cols-1 gap-1 border-b border-black/15 py-4 sm:grid-cols-[140px_minmax(0,1fr)] sm:gap-4">
@@ -135,4 +134,4 @@
             contactForm.addEventListener('submit', sendContactForm);
         </script>
     @endpush
-</x-layout>
+</x-marc-layout>

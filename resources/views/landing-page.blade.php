@@ -1,5 +1,186 @@
+@php
+    /* The About page repeats some of these figures: update both together. */
+    $stats = [
+        ['value' => 7, 'suffix' => '', 'label' => 'YEARS IN PRACTICE'],
+        ['value' => 100, 'suffix' => '+', 'label' => 'PROJECTS DELIVERED'],
+        ['value' => 95, 'suffix' => '%', 'label' => 'REPEAT & REFERRAL CLIENTS'],
+        ['value' => 6, 'suffix' => '', 'label' => 'CITIES'],
+    ];
+
+    /* 'display_height' balances the logos visually; 'width' and 'height' are the real image size. */
+    $clientLogos = [
+        [
+            'name' => 'House of Chicken',
+            'image' => 'images/clients/house-of-chicken.webp',
+            'width' => 420,
+            'height' => 192,
+            'display_height' => '42px',
+        ],
+        [
+            'name' => 'Rehaish',
+            'image' => 'images/clients/rehaish.webp',
+            'width' => 209,
+            'height' => 200,
+            'display_height' => '38px',
+        ],
+        [
+            'name' => 'Power Planning and Monitoring Company (PPMC)',
+            'image' => 'images/clients/ppmc.webp',
+            'width' => 228,
+            'height' => 200,
+            'display_height' => '42px',
+        ],
+        [
+            'name' => 'Black and gold client brand mark',
+            'image' => 'images/clients/black-gold-brand-mark.webp',
+            'width' => 218,
+            'height' => 200,
+            'display_height' => '38px',
+        ],
+    ];
+
+    /* Filter value => button label. A project whose 'filter' is not listed here only shows under "All". */
+    $projectFilters = [
+        'all' => 'All',
+        'Houses' => 'Houses',
+        'Commercial' => 'Commercial',
+        'InProgress' => 'InProgress',
+        'Upcoming' => 'Upcoming',
+    ];
+
+    $projects = [
+        [
+            'name' => 'Folds',
+            'year' => 2022,
+            'filter' => 'Commercial',
+            'type_of_work' => 'Commercial',
+            'location' => 'DHA 2, Islamabad',
+            'description' =>
+                'A commercial building shaped by folded planes and deep shade, giving the street a bold, sculptural presence.',
+            'image' => 'images/projects/folds.webp',
+            'image_alt' => 'Folds — commercial building by Maroon Architects in DHA 2, Islamabad',
+        ],
+        [
+            'name' => 'Yad 38',
+            'year' => 2022,
+            'filter' => 'Commercial',
+            'type_of_work' => 'Commercial',
+            'location' => 'Gulberg Greens, Islamabad',
+            'description' =>
+                'A contemporary commercial project planned around a clear frontage, flexible floors and everyday ease for visitors and tenants.',
+            'image' => 'images/projects/yad-38.webp',
+            'image_alt' => 'Yad 38 — commercial project by Maroon Architects in Gulberg Greens, Islamabad',
+            'image_position' => '70% 20%',
+            'image_scale' => 'scale-110',
+        ],
+        [
+            'name' => 'Sanctuary',
+            'year' => 2022,
+            'filter' => 'Houses',
+            'type_of_work' => 'Residential',
+            'location' => 'Naval Farms, Islamabad',
+            'description' =>
+                'A calm family home designed as a private retreat, with generous light and a quiet connection to its landscape.',
+            'image' => 'images/projects/sanctuary.webp',
+            'image_alt' => 'Sanctuary — residential home by Maroon Architects in Naval Farms, Islamabad',
+        ],
+        [
+            'name' => 'Curve',
+            'year' => 2022,
+            'filter' => 'Houses',
+            'type_of_work' => 'Residential',
+            'location' => 'Garden City, Islamabad',
+            'description' =>
+                'A residence softened by curved forms, balancing privacy, daylight and a gentle sense of movement.',
+            'image' => 'images/projects/curve.webp',
+            'image_alt' => 'Curve — residential home by Maroon Architects in Garden City, Islamabad',
+            'image_position' => '30% 60%',
+        ],
+        [
+            'name' => "Mahar's Manzil",
+            'year' => 2022,
+            'filter' => 'Houses',
+            'type_of_work' => 'Residential',
+            'location' => 'Garden City, Islamabad',
+            'description' =>
+                'A warm residential interior where crafted details and layered materials create a sense of occasion at home.',
+            'image' => 'images/projects/mahars-manzil.webp',
+            'image_alt' => "Mahar's Manzil — residential interior by Maroon Architects in Garden City, Islamabad",
+        ],
+        [
+            'name' => 'Q&B Head Office',
+            'year' => 2022,
+            'filter' => 'Industrial',
+            'type_of_work' => 'Industrial',
+            'location' => 'Rashakai, KPK',
+            'description' =>
+                'A head office and industrial workplace planned for clarity, durability and efficient day-to-day operations.',
+            'image' => 'images/projects/qb-head-office.webp',
+            'image_alt' => 'Q and B Head Office — industrial project by Maroon Architects in Rashakai, KPK',
+            'image_position' => '20% 80%',
+            'image_scale' => 'scale-125',
+        ],
+    ];
+
+    $services = [
+        [
+            'name' => 'Architecture',
+            'description' =>
+                'Houses and commercial buildings, shaped by their site, their light and the people who use them.',
+            'image' => 'images/services/architecture.gif',
+            'image_alt' => 'Architecture sketch animation',
+        ],
+        [
+            'name' => 'Interiors',
+            'description' =>
+                'Homes, offices and restaurants, designed down to the light, the joinery and the last material.',
+            'image' => 'images/services/interiors.gif',
+            'image_alt' => 'Interiors sketch animation',
+        ],
+        [
+            'name' => 'Construction',
+            'description' => 'We build what we draw. One team takes the project from drawing board to handover.',
+            'image' => 'images/services/construction.gif',
+            'image_alt' => 'Construction timelapse sketch animation',
+        ],
+    ];
+
+    $faqs = [
+        [
+            'question' => 'How much does it cost to hire Maroon Architects?',
+            'answer' =>
+                'Fees are priced per project, based on its area, scope and complexity — there is no single flat rate. After a short conversation about your plot, programme and budget, we give you a clear written fee proposal before any work begins, so there are no surprises later.',
+        ],
+        [
+            'question' => 'How long does the design process take?',
+            'answer' =>
+                'It depends on the size and type of project. A home typically moves from first concept to construction drawings over a few months, including your review rounds at each stage. We agree a stage-by-stage timeline with you at the start and keep you updated as each drawing set is issued.',
+        ],
+        [
+            'question' => 'Which cities do you work in?',
+            'answer' =>
+                'We are based in Islamabad and have delivered 100+ projects across 6 cities in 7 years in practice, including work in DHA, Gulberg Greens, Naval Farms and Garden City in Islamabad, and Rashakai in KPK. If your project is elsewhere, ask us — we regularly travel for the right commission.',
+        ],
+        [
+            'question' => 'Can I hire you for interior design only?',
+            'answer' =>
+                'Yes. We take interior-only commissions for homes, offices, restaurants and hotels. Interiors are conceived as one continuous idea — materials, light and detailing — whether or not we designed the building itself.',
+        ],
+        [
+            'question' => 'What information do you need to start my project?',
+            'answer' =>
+                'To begin we need your plot or property details (size and location), what you want to build or renovate, your approximate budget, and any references you love. Send these on WhatsApp and we will reply with next steps and a fee proposal.',
+        ],
+        [
+            'question' => 'Do you help during construction?',
+            'answer' =>
+                'Yes. Our architecture service runs from feasibility through construction administration, so we stay involved while your project is built — answering site queries, reviewing work against the drawings, and protecting the design intent until handover.',
+        ],
+    ];
+@endphp
+
 <x-marc-layout pageTitle="Architecture & Interior Design Studio in Islamabad"
-    description="Maroon Architects is an architecture and interior design studio in Islamabad with 7+ years in practice and 100+ projects delivered across 6 cities. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
+    description="Maroon Architects is an architecture and interior design studio in Islamabad with 7+ years in practice. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
 
     <main>
         <!-- ============ HERO ============ -->
@@ -24,7 +205,7 @@
                     who bring them to life.
                 </p>
                 <div class="mt-8 flex flex-col items-start gap-4 md:mt-9 md:flex-row md:items-center">
-                    <a href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27d%20like%20to%20start%20my%20project.%20Here%20are%20my%20details%3A"
+                    <a href="{{ config('sitedetails.whatsapp_url') }}?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27d%20like%20to%20start%20my%20project.%20Here%20are%20my%20details%3A"
                         target="_blank" rel="noopener"
                         class="group/start inline-flex min-h-9 items-center gap-3.5 whitespace-nowrap rounded-full border border-white bg-white py-1.75 pl-5 pr-1.75 text-[15px] font-medium leading-none tracking-[-.01em] text-black shadow-[0_8px_24px_rgba(0,0,0,.22)] [transition:background-color_.25s_ease,color_.25s_ease,border-color_.25s_ease,box-shadow_.3s_ease,translate_.3s_ease] hover:shadow-[0_14px_36px_rgba(0,0,0,.35)] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-white motion-reduce:transition-none max-md:min-h-14 max-md:max-w-full max-md:gap-4 max-md:py-2 max-md:pl-6 max-md:pr-2 max-md:text-[17px]">
                         <span>Start Your Project</span>
@@ -48,42 +229,21 @@
         <!-- ============ STATS ============ -->
         <section aria-label="Maroon Architects in numbers" class="border-b border-black/15">
             <div class="mx-auto grid max-w-346 grid-cols-2 px-6 md:px-16 lg:grid-cols-4 xl:px-20">
-                <div
-                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none border-r border-black/10 px-6 py-10 text-center sm:py-14">
-                    <p class="font-serif text-4xl">
-                        <span class="counter" data-target="7">7</span>
-                    </p>
-                    <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
-                        YEARS IN PRACTICE
-                    </p>
-                </div>
-                <div
-                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none px-6 py-10 text-center sm:py-14 lg:border-r lg:border-black/10">
-                    <p class="font-serif text-4xl">
-                        <span class="counter" data-target="100">100</span>+
-                    </p>
-                    <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
-                        PROJECTS DELIVERED
-                    </p>
-                </div>
-                <div
-                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none border-r border-t border-black/10 px-6 py-10 text-center sm:py-14 lg:border-t-0">
-                    <p class="font-serif text-4xl">
-                        <span class="counter" data-target="95">95</span>%
-                    </p>
-                    <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
-                        REPEAT & REFERRAL CLIENTS
-                    </p>
-                </div>
-                <div
-                    class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none border-t border-black/10 px-6 py-10 text-center sm:py-14 lg:border-t-0">
-                    <p class="font-serif text-4xl">
-                        <span class="counter" data-target="6">6</span>
-                    </p>
-                    <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
-                        CITIES
-                    </p>
-                </div>
+                @foreach ($stats as $stat)
+                    <div @class([
+                        'reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none border-black/10 px-6 py-10 text-center sm:py-14',
+                        'border-r' => $loop->odd,
+                        'lg:border-r' => $loop->iteration === 2,
+                        'border-t lg:border-t-0' => $loop->iteration > 2,
+                    ])>
+                        <p class="font-serif text-4xl">
+                            <span class="counter" data-target="{{ $stat['value'] }}">{{ $stat['value'] }}</span>{{ $stat['suffix'] }}
+                        </p>
+                        <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
+                            {{ $stat['label'] }}
+                        </p>
+                    </div>
+                @endforeach
             </div>
         </section>
 
@@ -96,55 +256,20 @@
                 </h2>
                 <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:gap-x-4 sm:py-6 lg:max-w-270 lg:gap-x-3 lg:gap-y-0 lg:py-8"
                     style="margin-top: 1.5rem">
-                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
-                        <div
-                            class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
-                            <span
-                                class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
-                                style="--logo-height: 42px">
-                                <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/house-of-chicken.webp" alt="House of Chicken" width="420"
-                                    height="192" decoding="async" loading="lazy" />
-                            </span>
+                    @foreach ($clientLogos as $clientLogo)
+                        <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
+                            <div
+                                class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
+                                <span
+                                    class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
+                                    style="--logo-height: {{ $clientLogo['display_height'] }}">
+                                    <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
+                                        src="{{ asset($clientLogo['image']) }}" alt="{{ $clientLogo['name'] }}"
+                                        width="{{ $clientLogo['width'] }}" height="{{ $clientLogo['height'] }}" decoding="async" loading="lazy" />
+                                </span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
-                        <div
-                            class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
-                            <span
-                                class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
-                                style="--logo-height: 38px">
-                                <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/rehaish.webp" alt="Rehaish" width="209" height="200"
-                                    decoding="async" loading="lazy" />
-                            </span>
-                        </div>
-                    </div>
-                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
-                        <div
-                            class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
-                            <span
-                                class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
-                                style="--logo-height: 42px">
-                                <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/ppmc.webp" alt="Power Planning and Monitoring Company (PPMC)"
-                                    width="228" height="200" decoding="async" loading="lazy" />
-                            </span>
-                        </div>
-                    </div>
-                    <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
-                        <div
-                            class="client-logo active group/logo pointer-events-none absolute inset-0 flex translate-y-2.5 items-center justify-center opacity-0 transition-[opacity,translate] duration-600 ease-[ease] motion-reduce:translate-none motion-reduce:transition-none [&.active]:pointer-events-auto [&.active]:translate-y-0 [&.active]:opacity-100 [&.leaving]:-translate-y-2.5 [&.leaving]:opacity-0 [&.resetting]:transition-none">
-                            <span
-                                class="inline-flex w-full min-w-0 items-center justify-center px-2 opacity-[.72] grayscale transition-[filter,opacity] duration-200 ease-[ease-out] group-[.active:hover]/logo:opacity-100 group-[.active:hover]/logo:grayscale-0 motion-reduce:transition-none"
-                                style="--logo-height: 38px">
-                                <img class="h-[calc(var(--logo-height,36px)*var(--logo-scale))] max-h-full w-auto object-contain"
-                                    src="images/clients/black-gold-brand-mark.webp"
-                                    alt="Black and gold client brand mark" width="218" height="200"
-                                    decoding="async" loading="lazy" />
-                            </span>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
             </div>
         </section>
@@ -175,218 +300,44 @@
 
             <div class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-10 flex flex-wrap gap-2"
                 role="group" aria-label="Filter projects">
-                <button
-                    class="filter-btn cursor-pointer active min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="all">
-                    All
-                </button>
-                <button
-                    class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="Houses">
-                    Houses
-                </button>
-                <button
-                    class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="Commercial">
-                    Commercial
-                </button>
-                <button
-                    class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="InProgress">
-                    InProgress
-                </button>
-                <button
-                    class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white"
-                    data-filter="Upcoming">
-                    Upcoming
-                </button>
+                @foreach ($projectFilters as $filter => $label)
+                    <button
+                        class="filter-btn cursor-pointer min-h-9 rounded-full border border-black/25 px-5 py-2.5 text-sm font-semibold transition-colors duration-250 ease-[ease] hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white [&.active]:border-[#4d0e12] [&.active]:bg-[#4d0e12] [&.active]:text-white {{ $loop->first ? 'active' : '' }}"
+                        data-filter="{{ $filter }}">
+                        {{ $label }}
+                    </button>
+                @endforeach
             </div>
 
             <!-- Project images are placeholders — replace with real project photography. -->
             <div id="projectGrid" class="mt-10 grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:gap-x-12">
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group"
-                    data-type="Commercial">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">Folds</h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/folds.webp"
-                            alt="Folds — commercial building by Maroon Architects in DHA 2, Islamabad"
-                            class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A commercial building shaped by folded planes and deep shade,
-                        giving the street a bold, sculptural presence.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">
-                                DHA 2, Islamabad
-                            </dd>
+                @foreach ($projects as $project)
+                    <article
+                        class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group {{ $loop->even ? 'sm:mt-16' : '' }}"
+                        data-type="{{ $project['filter'] }}">
+                        <div class="mb-4 flex items-baseline justify-between gap-6">
+                            <h3 class="font-serif text-2xl/snug">{{ $project['name'] }}</h3>
+                            <p class="shrink-0 text-sm text-neutral-500">{{ $project['year'] }}</p>
                         </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Commercial</dd>
+                        <div class="overflow-hidden rounded-2xl bg-neutral-100">
+                            <img src="{{ asset($project['image']) }}" alt="{{ $project['image_alt'] }}"
+                                @isset($project['image_position']) style="object-position: {{ $project['image_position'] }}" @endisset
+                                class="aspect-square w-full {{ $project['image_scale'] ?? '' }} object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
+                                loading="lazy" />
                         </div>
-                    </dl>
-                </article>
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group sm:mt-16"
-                    data-type="Commercial">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">Yad 38</h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/yad-38.webp" style="object-position: 70% 20%"
-                            alt="Yad 38 — commercial project by Maroon Architects in Gulberg Greens, Islamabad"
-                            class="aspect-square w-full scale-110 object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A contemporary commercial project planned around a clear
-                        frontage, flexible floors and everyday ease for visitors and
-                        tenants.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">
-                                Gulberg Greens, Islamabad
-                            </dd>
-                        </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Commercial</dd>
-                        </div>
-                    </dl>
-                </article>
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group"
-                    data-type="Houses">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">Sanctuary</h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/sanctuary.webp"
-                            alt="Sanctuary — residential home by Maroon Architects in Naval Farms, Islamabad"
-                            class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A calm family home designed as a private retreat, with generous
-                        light and a quiet connection to its landscape.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">
-                                Naval Farms, Islamabad
-                            </dd>
-                        </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Residential</dd>
-                        </div>
-                    </dl>
-                </article>
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group sm:mt-16"
-                    data-type="Houses">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">Curve</h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/curve.webp" style="object-position: 30% 60%"
-                            alt="Curve — residential home by Maroon Architects in Garden City, Islamabad"
-                            class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A residence softened by curved forms, balancing privacy,
-                        daylight and a gentle sense of movement.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">
-                                Garden City, Islamabad
-                            </dd>
-                        </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Residential</dd>
-                        </div>
-                    </dl>
-                </article>
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group"
-                    data-type="Houses">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">
-                            Mahar's Manzil
-                        </h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/mahars-manzil.webp"
-                            alt="Mahar's Manzil — residential interior by Maroon Architects in Garden City, Islamabad"
-                            class="aspect-square w-full object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A warm residential interior where crafted details and layered
-                        materials create a sense of occasion at home.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">
-                                Garden City, Islamabad
-                            </dd>
-                        </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Residential</dd>
-                        </div>
-                    </dl>
-                </article>
-                <article
-                    class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group sm:mt-16"
-                    data-type="Industrial">
-                    <div class="mb-4 flex items-baseline justify-between gap-6">
-                        <h3 class="font-serif text-2xl/snug">
-                            Q&B Head Office
-                        </h3>
-                        <p class="shrink-0 text-sm text-neutral-500">2022</p>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl bg-neutral-100">
-                        <img src="images/projects/qb-head-office.webp" style="object-position: 20% 80%"
-                            alt="Q and B Head Office — industrial project by Maroon Architects in Rashakai, KPK"
-                            class="aspect-square w-full scale-125 object-cover transition-transform duration-800 ease-[cubic-bezier(.2,.6,.2,1)] group-hover:scale-105"
-                            loading="lazy" />
-                    </div>
-                    <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
-                        A head office and industrial workplace planned for clarity,
-                        durability and efficient day-to-day operations.
-                    </p>
-                    <dl class="mt-8 grid gap-y-7">
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Location:</dt>
-                            <dd class="text-right text-sm sm:text-base">Rashakai, KPK</dd>
-                        </div>
-                        <div class="flex items-baseline justify-between gap-x-4">
-                            <dt class="text-sm text-neutral-500">Type of work:</dt>
-                            <dd class="text-right text-sm sm:text-base">Industrial</dd>
-                        </div>
-                    </dl>
-                </article>
+                        <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
+                            {{ $project['description'] }}
+                        </p>
+                        <dl class="mt-8 grid gap-y-7">
+                            @foreach (['Location' => $project['location'], 'Type of work' => $project['type_of_work']] as $term => $detail)
+                                <div class="flex items-baseline justify-between gap-x-4">
+                                    <dt class="text-sm text-neutral-500">{{ $term }}:</dt>
+                                    <dd class="text-right text-sm sm:text-base">{{ $detail }}</dd>
+                                </div>
+                            @endforeach
+                        </dl>
+                    </article>
+                @endforeach
             </div>
             <p id="noProjects" class="hidden py-10 text-center text-neutral-500">
                 No projects in this category yet.
@@ -416,48 +367,23 @@
 
                 <div
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mt-14 border-t border-black/15">
-                    <div
-                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">01</span>
-                        <div>
-                            <h3 class="font-serif text-2xl sm:text-3xl">Architecture</h3>
-                            <p
-                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                                Houses and commercial buildings, shaped by their site, their
-                            light and the people who use them.
-                            </p>
+                    @foreach ($services as $service)
+                        <div
+                            class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
+                            <span
+                                class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                            <div>
+                                <h3 class="font-serif text-2xl sm:text-3xl">{{ $service['name'] }}</h3>
+                                <p
+                                    class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
+                                    {{ $service['description'] }}
+                                </p>
+                            </div>
+                            <img src="{{ asset($service['image']) }}" alt="{{ $service['image_alt'] }}" width="800"
+                                height="800" loading="lazy" decoding="async"
+                                class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
                         </div>
-                        <img src="{{ asset('images/services/architecture.gif') }}" alt="Architecture sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
-                    </div>
-                    <div
-                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">02</span>
-                        <div>
-                            <h3 class="font-serif text-2xl sm:text-3xl">Interiors</h3>
-                            <p
-                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                                Homes, offices and restaurants, designed down to the light,
-                            the joinery and the last material.
-                            </p>
-                        </div>
-                        <img src="{{ asset('images/services/interiors.gif') }}" alt="Interiors sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
-                    </div>
-                    <div
-                        class="group/svc grid gap-4 border-b border-black/15 px-6 py-7 transition-colors duration-300 ease-[ease] hover:bg-[#4d0e12] hover:text-white active:bg-[#4d0e12] active:text-white sm:grid-cols-[70px_1fr_320px] sm:items-center sm:gap-8 sm:px-8">
-                        <span
-                            class="text-sm font-bold text-[#6b6b6b] group-hover/svc:text-white/45 group-active/svc:text-white/45">03</span>
-                        <div>
-                            <h3 class="font-serif text-2xl sm:text-3xl">Construction</h3>
-                            <p
-                                class="mt-3 max-w-md leading-relaxed text-neutral-600 group-hover/svc:text-white/72 group-active/svc:text-white/72">
-                                We build what we draw. One team takes the project from
-                            drawing board to handover.
-                            </p>
-                        </div>
-                        <img src="{{ asset('images/services/construction.gif') }}" alt="Construction timelapse sketch animation" width="800" height="800" loading="lazy" decoding="async" class="aspect-square w-full max-w-80 justify-self-start object-contain transition duration-300 group-hover/svc:brightness-0 group-hover/svc:invert group-active/svc:brightness-0 group-active/svc:invert sm:justify-self-end" />
-                    </div>
+                    @endforeach
                 </div>
 
                 <div
@@ -470,7 +396,7 @@
                             We design, draw and supervise while they build.
                         </p>
                     </div>
-                    <a href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27m%20interested%20in%20your%20architecture%20%2F%20interior%20design%20services."
+                    <a href="{{ config('sitedetails.whatsapp_url') }}?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27m%20interested%20in%20your%20architecture%20%2F%20interior%20design%20services."
                         target="_blank" rel="noopener"
                         class="min-h-9 shrink-0 rounded-full border border-white bg-black px-7 py-3.5 text-sm font-bold text-white transition hover:border-[#4d0e12] hover:bg-[#4d0e12]">Chat
                         on WhatsApp</a>
@@ -495,131 +421,30 @@
                         Anything else on your mind? Ask us directly — no obligation, no
                         sales script.
                     </p>
-                    <a href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%20have%20a%20question%20about%20my%20project."
+                    <a href="{{ config('sitedetails.whatsapp_url') }}?text=Assalamualaikum%20Maroon%20Architects%2C%20I%20have%20a%20question%20about%20my%20project."
                         target="_blank" rel="noopener"
                         class="mt-7 inline-flex min-h-9 items-center gap-2 rounded-full bg-black px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#4d0e12]">Ask
                         on WhatsApp</a>
                 </div>
                 <div class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none"
                     id="faqList">
-                    <div class="faq-item group/faq border-b border-black/15">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">How much does it cost to hire Maroon
-                                Architects?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                Fees are priced per project, based on its area, scope and
-                                complexity — there is no single flat rate. After a short
-                                conversation about your plot, programme and budget, we give
-                                you a clear written fee proposal before any work begins, so
-                                there are no surprises later.
-                            </p>
+                    @foreach ($faqs as $faq)
+                        <div class="faq-item group/faq {{ $loop->last ? '' : 'border-b border-black/15' }}">
+                            <button
+                                class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
+                                aria-expanded="false">
+                                <span class="font-serif text-lg sm:text-xl">{{ $faq['question'] }}</span>
+                                <span
+                                    class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
+                                    aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
+                                <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
+                                    {{ $faq['answer'] }}
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="faq-item group/faq border-b border-black/15">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">How long does the design process
-                                take?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                It depends on the size and type of project. A home typically
-                                moves from first concept to construction drawings over a few
-                                months, including your review rounds at each stage. We agree
-                                a stage-by-stage timeline with you at the start and keep you
-                                updated as each drawing set is issued.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="faq-item group/faq border-b border-black/15">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">Which cities do you work in?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                We are based in Islamabad and have delivered 100+ projects
-                                across 6 cities in 7 years in practice, including work in
-                                DHA, Gulberg Greens, Naval Farms and Garden City in
-                                Islamabad, and Rashakai in KPK. If your project is
-                                elsewhere, ask us — we regularly travel for the right
-                                commission.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="faq-item group/faq border-b border-black/15">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">Can I hire you for interior design
-                                only?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                Yes. We take interior-only commissions for homes, offices,
-                                restaurants and hotels. Interiors are conceived as one
-                                continuous idea — materials, light and detailing — whether
-                                or not we designed the building itself.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="faq-item group/faq border-b border-black/15">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">What information do you need to start my
-                                project?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                To begin we need your plot or property details (size and
-                                location), what you want to build or renovate, your
-                                approximate budget, and any references you love. Send these
-                                on WhatsApp and we will reply with next steps and a fee
-                                proposal.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="faq-item group/faq">
-                        <button
-                            class="faq-btn cursor-pointer flex min-h-9 w-full items-center justify-between gap-6 px-4 py-6 text-left transition-colors duration-250 ease-[ease] hover:bg-[#4d0e12] hover:text-white"
-                            aria-expanded="false">
-                            <span class="font-serif text-lg sm:text-xl">Do you help during construction?</span>
-                            <span
-                                class="shrink-0 text-2xl font-light leading-none transition-transform duration-350 ease-[ease] group-[.open]/faq:rotate-45"
-                                aria-hidden="true">+</span>
-                        </button>
-                        <div class="faq-body max-h-0 overflow-hidden transition-[max-height] duration-450 ease-[ease]">
-                            <p class="max-w-2xl px-4 pb-7 leading-relaxed text-neutral-600">
-                                Yes. Our architecture service runs from feasibility through
-                                construction administration, so we stay involved while your
-                                project is built — answering site queries, reviewing work
-                                against the drawings, and protecting the design intent until
-                                handover.
-                            </p>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
             </div>
         </section>

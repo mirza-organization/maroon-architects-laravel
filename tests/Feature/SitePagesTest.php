@@ -87,4 +87,26 @@ class SitePagesTest extends TestCase
             ->assertSee(config('sitedetails.landline'))
             ->assertSee('mailto:'.config('sitedetails.email'), false);
     }
+
+    public function test_the_whatsapp_buttons_open_a_chat_with_the_business_number(): void
+    {
+        foreach (['home', 'about', 'contact'] as $page) {
+            $this->get(route($page))
+                ->assertOk()
+                ->assertSee('href="https://wa.me/923448840011?text=', false)
+                ->assertDontSee('wa.me/923000000000', false);
+        }
+
+        $this->get(route('contact'))
+            ->assertSee('data-whatsapp-url="https://wa.me/923448840011"', false);
+    }
+
+    public function test_the_contact_page_shows_the_map_link_and_business_hours(): void
+    {
+        $this->get(route('contact'))
+            ->assertOk()
+            ->assertSee('https://www.google.com/maps/place/Maroon+Architects+Pvt+Ltd/data=!4m2!3m1!1s0x0:0x594abde705b23d78?sa=X&ved=1t:2428&ictx=111')
+            ->assertSee(config('sitedetails.working_days'))
+            ->assertSee(config('sitedetails.closed_days'));
+    }
 }

@@ -76,21 +76,22 @@
 </head>
 
 <body
-    class="overflow-x-clip overscroll-y-none bg-white text-black antialiased selection:bg-black selection:text-white {{ request()->routeIs('about') ? 'about-open' : '' }}">
+    class="overflow-x-clip overscroll-y-none bg-white text-black antialiased selection:bg-black selection:text-white {{ request()->is('/') ? '' : 'no-hero' }}">
+    {{-- Only the landing page has a dark hero. "no-hero" gives every other page the dark-on-white navbar from the start. --}}
     <!-- ============ NAV ============ -->
     <header id="nav"
-        class="group/nav pointer-events-none fixed inset-x-0 top-0 z-50 text-(--nav-text) max-md:transition-[background-color,box-shadow] max-md:duration-350 max-md:ease-[ease] max-md:[&.scrolled]:pointer-events-auto max-md:[&.scrolled]:bg-white max-md:[&.scrolled]:shadow-[0_1px_0_rgba(0,0,0,.08)] max-md:in-[.about-open]:pointer-events-auto max-md:in-[.about-open]:bg-white max-md:in-[.about-open]:shadow-[0_1px_0_rgba(0,0,0,.08)] max-md:motion-reduce:transition-none">
+        class="group/nav pointer-events-none fixed inset-x-0 top-0 z-50 text-(--nav-text) max-md:transition-[background-color,box-shadow] max-md:duration-350 max-md:ease-[ease] max-md:[&.scrolled]:pointer-events-auto max-md:[&.scrolled]:bg-white max-md:[&.scrolled]:shadow-[0_1px_0_rgba(0,0,0,.08)] max-md:in-[.no-hero]:pointer-events-auto max-md:in-[.no-hero]:bg-white max-md:in-[.no-hero]:shadow-[0_1px_0_rgba(0,0,0,.08)] max-md:motion-reduce:transition-none">
         <div
             class="relative mx-auto flex max-w-350 flex-wrap items-center justify-between px-4 pt-3 max-md:pb-3 md:block md:px-8 md:pt-4.5 lg:px-12">
             <a href="{{ route('home') }}#home"
-                class="pointer-events-auto relative isolate flex min-h-11 w-43 max-w-[calc(100%-72px)] shrink-0 items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-reduce:transition-none md:absolute md:left-8 md:top-5.75 md:w-37.5 lg:left-12 lg:w-47.5"
+                class="pointer-events-auto relative isolate flex min-h-11 w-43 max-w-[calc(100%-72px)] shrink-0 items-center before:pointer-events-none before:absolute before:left-[calc(20.6%-24px)] before:right-[calc(20.6%-24px)] before:top-1/2 before:z-[-1] before:hidden before:h-12 before:-translate-y-1/2 before:rounded-full before:bg-white before:opacity-0 before:transition-opacity before:duration-200 before:ease-[ease-out] group-[.scrolled]/nav:before:opacity-100 motion-reduce:before:transition-none md:before:block in-[.no-hero]:before:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-reduce:transition-none md:absolute md:left-8 md:top-5.75 md:w-37.5 lg:left-12 lg:w-47.5"
                 aria-label="Maroon Architects - home">
                 <span class="relative block aspect-760/136 w-full" aria-hidden="true">
-                    <img class="absolute inset-0 block size-full object-contain max-md:object-left transition-opacity duration-200 ease-[ease-out] group-[.scrolled]/nav:opacity-0 motion-reduce:transition-none in-[.about-open]:opacity-0"
+                    <img class="absolute inset-0 block size-full object-contain max-md:object-left transition-opacity duration-200 ease-[ease-out] group-[.scrolled]/nav:opacity-0 motion-reduce:transition-none in-[.no-hero]:opacity-0"
                         src="{{ asset('logos/marc-logo-white.webp') }}" alt="Maroon Architects logo" width="760"
                         height="136" />
-                    <img class="absolute inset-0 block size-full object-contain max-md:object-left opacity-0 transition-opacity duration-200 ease-[ease-out] group-[.scrolled]/nav:opacity-100 motion-reduce:transition-none in-[.about-open]:opacity-100"
-                        src="{{ asset('logos/marc-logo-maroon.webp') }}" alt="Maroon Architects logo" width="760"
+                    <img class="absolute inset-0 block size-full object-contain max-md:object-left opacity-0 transition-opacity duration-200 ease-[ease-out] group-[.scrolled]/nav:opacity-100 motion-reduce:transition-none in-[.no-hero]:opacity-100"
+                        src="{{ asset('logos/marc-mark-only-maroon.webp') }}" alt="Maroon Architects logo" width="760"
                         height="136" />
                 </span>
             </a>
@@ -183,25 +184,24 @@
             <div class="inline-flex flex-wrap items-center gap-2.5">
                 <img class="w-36 shrink-0" src="{{ asset('logos/marc-logo-maroon.webp') }}" alt="Maroon Architects"
                     width="4426" height="860" decoding="async" />
-                <p class="text-sm font-semibold">@ 2026</p>
             </div>
             <!-- Replace href="#" with real social profile URLs before going live. -->
             <nav class="flex items-center gap-1" aria-label="Social media">
-                <a href="#" aria-label="Maroon Architects on LinkedIn"
+                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on LinkedIn"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22V8.09zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09z" />
                     </svg>
                 </a>
-                <a href="#" aria-label="Maroon Architects on YouTube"
+                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on YouTube"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z" />
                     </svg>
                 </a>
-                <a href="#" aria-label="Maroon Architects on Instagram"
+                <a href="{{ config('sitedetails.social.instagram') }}" target="_blank" rel="noopener" aria-label="Maroon Architects on Instagram"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2" aria-hidden="true">
@@ -210,7 +210,7 @@
                         <circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none" />
                     </svg>
                 </a>
-                <a href="#" aria-label="Maroon Architects on Facebook"
+                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on Facebook"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
@@ -222,7 +222,7 @@
     </footer>
 
     <!-- Floating WhatsApp -->
-    <a href="https://wa.me/923000000000?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27d%20like%20to%20discuss%20a%20project."
+    <a href="{{ config('sitedetails.whatsapp_url') }}?text=Assalamualaikum%20Maroon%20Architects%2C%20I%27d%20like%20to%20discuss%20a%20project."
         target="_blank" rel="noopener" aria-label="Chat with Maroon Architects on WhatsApp"
         class="wa-float fixed right-5 z-50 hidden size-14 min-h-9 animate-pulse-ring place-items-center rounded-full bg-black text-white shadow-xl transition hover:bg-[#4d0e12] motion-reduce:animate-none [&.show]:grid"
         style="
@@ -249,8 +249,8 @@
         const navLinks = document.querySelectorAll("[data-nav]");
         const navMenu = document.getElementById("primary-menu");
         const navIndicator = navMenu.querySelector(".nav-indicator");
-        const isAboutPage = document.body.classList.contains("about-open");
-        let activeNavId = isAboutPage ? "about" : "home";
+        const hasNoHero = document.body.classList.contains("no-hero");
+        let activeNavId = nav.querySelector("[data-nav].active")?.dataset.nav ?? "home";
         let navHoverLink = null;
 
         const navSections = ["home", "projects", "services"].map((id) => {
@@ -369,7 +369,7 @@
         };
 
         const updateNavOnScroll = () => {
-            if (isAboutPage) {
+            if (hasNoHero) {
                 nav.classList.add("scrolled");
                 waFloat.classList.toggle("show", window.scrollY > 240);
                 return;

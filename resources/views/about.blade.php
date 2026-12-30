@@ -36,8 +36,7 @@
                         </p>
                     </div>
                     <figure
-                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none relative aspect-4/3 overflow-hidden rounded-[20px] lg:aspect-auto lg:self-stretch bg-[#F0EFEB] after:absolute after:inset-0 after:bg-[linear-gradient(to_top,rgba(0,0,0,.55),transparent_55%)]">
-                        <!-- One founder photo only: replace this placeholder with Haroon Sultan Khan's real photograph. -->
+                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none relative aspect-3/4 overflow-hidden rounded-[20px] md:aspect-4/3 lg:aspect-auto lg:self-stretch bg-[#F0EFEB] after:absolute after:inset-0 after:bg-[linear-gradient(to_top,rgba(0,0,0,.55),transparent_55%)]">
                         <div class="absolute inset-0 grid place-content-center justify-items-center gap-4 bg-[linear-gradient(160deg,#F0EFEB,#e3ddd2)] text-[#4d0e12]"
                             role="img" aria-label="Founder photo of Haroon Sultan Khan to be added">
                             <svg width="92" height="92" viewBox="0 0 24 24" fill="none"

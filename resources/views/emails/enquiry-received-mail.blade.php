@@ -17,7 +17,7 @@
     </tr>
     <tr>
         <th align="left">Project type</th>
-        <td>{{ $enquiry->project_type }}</td>
+        <td>{{ $enquiry->project_type->value }}</td>
     </tr>
     <tr>
         <th align="left">Place</th>

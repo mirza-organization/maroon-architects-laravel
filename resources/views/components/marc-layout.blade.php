@@ -158,13 +158,13 @@
                     </span>
                 </a>
                 <a class="pointer-events-auto relative z-1 mt-1 inline-flex min-h-13 w-full items-center justify-start whitespace-nowrap rounded-2xl border border-transparent bg-transparent px-4.5 py-3.5 text-left text-[16px] font-semibold leading-none text-current transition-colors duration-300 hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:text-white active:border-[#4d0e12] active:bg-[#4d0e12] active:text-white md:hidden"
-                    href="{{ route('contact') }}">
+                    href="{{ route('contact.us') }}">
                     Contact Now
                 </a>
             </nav>
             <!-- ============ Contact Now Button ============ -->
             <a class="group/contact pointer-events-auto relative isolate hidden h-11 min-h-9 items-center gap-1.5 overflow-hidden whitespace-nowrap rounded-full border border-white bg-white px-5 text-[14px] font-semibold leading-none text-black shadow-[0_8px_24px_rgba(0,0,0,.20)] [transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease] before:absolute before:inset-0 before:z-[-1] before:translate-y-[102%] before:rounded-[inherit] before:bg-[#4d0e12] before:transition-transform before:duration-450 before:ease-[cubic-bezier(.22,1,.36,1)] hover:-translate-y-px hover:border-[#4d0e12] hover:bg-[#4d0e12] hover:[transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease,background-color_0s_linear_.45s] hover:text-white hover:before:translate-y-0 focus-visible:-translate-y-px focus-visible:border-[#4d0e12] focus-visible:bg-[#4d0e12] focus-visible:[transition:color_.25s_ease_.1s,border-color_.35s_ease,box-shadow_.35s_ease,translate_.25s_ease,background-color_0s_linear_.45s] focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:before:translate-y-0 group-[.scrolled]/nav:border-black/12 group-[.scrolled]/nav:hover:border-[#4d0e12] group-[.scrolled]/nav:focus-visible:border-[#4d0e12] group-[.scrolled]/nav:shadow-[0_4px_16px_rgba(0,0,0,.10)] motion-reduce:transition-none motion-reduce:before:transition-none motion-reduce:hover:translate-none motion-reduce:hover:transition-none motion-reduce:focus-visible:transition-none md:absolute md:right-8 md:top-6.25 md:inline-flex lg:right-12"
-                href="{{ route('contact') }}">
+                href="{{ route('contact.us') }}">
                 Contact Now
                 <svg class="transition-transform duration-350 ease-[cubic-bezier(.22,1,.36,1)] group-hover/contact:translate-x-0.5 group-hover/contact:-translate-y-0.5 group-focus-visible/contact:translate-x-0.5 group-focus-visible/contact:-translate-y-0.5 motion-reduce:transition-none"
                     width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">

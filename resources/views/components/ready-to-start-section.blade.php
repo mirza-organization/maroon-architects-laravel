@@ -11,7 +11,7 @@
         <p class="mx-auto mt-5 max-w-lg leading-relaxed text-white/80 md:mx-0">
             Share your plot, your brief and your timeline.
         </p>
-        <a href="{{ route('contact') }}"
+        <a href="{{ route('contact.us') }}"
             target="_blank" rel="noopener"
             class="group/start inline-flex min-h-9 items-center gap-3.5 whitespace-nowrap rounded-full border border-white bg-white py-1.75 pl-5 pr-1.75 text-[15px] font-medium leading-none tracking-[-.01em] text-black shadow-[0_8px_24px_rgba(0,0,0,.22)] [transition:background-color_.25s_ease,color_.25s_ease,border-color_.25s_ease,box-shadow_.3s_ease,translate_.3s_ease] hover:shadow-[0_14px_36px_rgba(0,0,0,.35)] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-white motion-reduce:transition-none mt-9">
             <span>Contact Us</span>

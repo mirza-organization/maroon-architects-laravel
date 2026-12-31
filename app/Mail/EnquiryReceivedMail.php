@@ -8,11 +8,9 @@ use Illuminate\Mail\Mailables\Address;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 
-class EnquiryReceived extends Mailable
+class EnquiryReceivedMail extends Mailable
 {
-    public function __construct(public Enquiry $enquiry)
-    {
-    }
+    public function __construct(public Enquiry $enquiry) {}
 
     public function envelope(): Envelope
     {
@@ -30,7 +28,7 @@ class EnquiryReceived extends Mailable
     public function content(): Content
     {
         return new Content(
-            view: 'emails.enquiry-received',
+            view: 'emails.enquiry-received-mail',
         );
     }
 }

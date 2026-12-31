@@ -13,11 +13,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('phone');
             $table->string('email')->nullable();
-            $table->string('project_type');
+            $table->string('project_type')->comment('Only ProjectTypesEnum values are allowed');
             $table->string('place');
             $table->string('size')->nullable();
-            $table->text('message')->nullable();
-            $table->boolean('agreement')->default(false);
+            $table->longText('message')->nullable();
             $table->timestamps();
         });
     }

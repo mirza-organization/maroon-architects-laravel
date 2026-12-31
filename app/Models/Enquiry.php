@@ -2,25 +2,19 @@
 
 namespace App\Models;
 
+use App\Enums\ProjectTypesEnum;
 use Illuminate\Database\Eloquent\Model;
 
 class Enquiry extends Model
 {
-    protected $fillable = [
-        'name',
-        'phone',
-        'email',
-        'project_type',
-        'place',
-        'size',
-        'message',
-        'agreement',
+    protected $guarded = [
+        'id',
     ];
 
     protected function casts(): array
     {
         return [
-            'agreement' => 'boolean',
+            'project_type' => ProjectTypesEnum::class,
         ];
     }
 }

@@ -7,49 +7,25 @@
             <div class="mx-auto w-[calc(100%-48px)] max-w-306 md:w-[calc(100%-128px)] xl:w-[calc(100%-160px)]">
                 <div class="grid items-center gap-10 max-md:gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-28">
                     <div
-                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none max-w-184">
+                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none @container max-w-184">
                         <h1
-                            class="mb-8 font-display text-[clamp(2.2rem,4vw,3.2rem)] font-medium leading-[1.15] tracking-[-.015em]">
+                            class="mb-8 whitespace-nowrap font-display text-[min(7.8cqw,3.2rem)] font-medium leading-[1.15] tracking-[-.015em]">
                             A message from our founder
                         </h1>
                         <p
                             class="max-w-176 font-serif text-[clamp(1.35rem,2.4vw,1.8rem)] leading-[1.45] text-[#4d0e12]">
-                            &ldquo;At the end, two things matter: that the building is well
-                            made, and that its owner feels it belongs to them.&rdquo;
+                            Every space leaves a mark.
                         </p>
                         <p class="mt-[1.4rem] max-w-2xl leading-[1.85] text-[#525252]">
-                            The studio was founded and is led by Haroon Sultan Khan, and works
-                            from Islamabad on houses, offices and commercial buildings.
-                            Architects, draftsmen, a visualizer and a site supervisor work as
-                            one team.
-                        </p>
-                        <p class="mt-[1.4rem] max-w-2xl leading-[1.85] text-[#525252]">
-                            We study building traditions from many places and take from them
-                            what suits the project in hand. Every decision is tested against
-                            the brief, the site, the by-laws and the way the building will
-                            actually be built.
-                        </p>
-                        <p class="mt-[1.4rem] max-w-2xl leading-[1.85] text-[#525252]">
-                            From the first sketch to handover, our aim stays the same: clarity
-                            in design, craft in execution, and a quiet confidence in the
-                            finished space.
+                            I ask two questions of every building we finish. Is it well made? Does it feel like it belongs to its owner? Everything we do at MARC is there to make both answers yes.
                         </p>
                     </div>
                     <figure
-                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none relative aspect-3/4 overflow-hidden rounded-[20px] md:aspect-4/3 lg:aspect-auto lg:self-stretch bg-[#F0EFEB] after:absolute after:inset-0 after:bg-[linear-gradient(to_top,rgba(0,0,0,.55),transparent_55%)]">
-                        <div class="absolute inset-0 grid place-content-center justify-items-center gap-4 bg-[linear-gradient(160deg,#F0EFEB,#e3ddd2)] text-[#4d0e12]"
-                            role="img" aria-label="Founder photo of Haroon Sultan Khan to be added">
-                            <svg width="92" height="92" viewBox="0 0 24 24" fill="none"
-                                aria-hidden="true">
-                                <circle cx="12" cy="8" r="4" stroke="currentColor"
-                                    stroke-width="1.4" />
-                                <path d="M4.5 20c1.4-3.6 4.1-5.4 7.5-5.4s6.1 1.8 7.5 5.4" stroke="currentColor"
-                                    stroke-width="1.4" stroke-linecap="round" />
-                            </svg>
-                            <p class="text-[.78rem] font-extrabold uppercase tracking-[.28em]">
-                                CEO photo
-                            </p>
-                        </div>
+                        class="reveal transition-transform duration-700 ease-[ease] motion-reduce:transition-none relative aspect-3/4 overflow-hidden max-lg:order-first rounded-[20px] md:aspect-4/3 lg:aspect-11/12 bg-[#F0EFEB] after:absolute after:inset-0 after:bg-[linear-gradient(to_top,rgba(0,0,0,.55),transparent_55%)]">
+                        <img class="absolute inset-0 size-full object-cover object-[70%_0%]"
+                            src="{{ asset('images/about/haroon-sultan-khan-ceo.webp') }}"
+                            alt="Haroon Sultan Khan, Principal Architect and CEO of Maroon Architects" width="1440"
+                            height="1440" decoding="async" fetchpriority="high" />
                         <figcaption class="absolute inset-x-6 bottom-6 z-2 text-white">
                             <p class="font-serif text-[1.7rem]">Haroon Sultan Khan</p>
                             <p class="mt-[.35rem] text-[.78rem] font-bold uppercase tracking-[.22em] text-white/82">
@@ -75,9 +51,9 @@
                     </div>
                     <figcaption class="mt-6">
                         <p class="font-serif text-[1.3rem] leading-[1.35]">
-                            <span class="text-(--standard-maroon)">7</span> Years in Practice
+                            <span class="text-(--standard-maroon)">{{ config('sitedetails.stats.years_in_practice') }}</span> Years in Practice
                         </p>
-                        <p class="mt-2 text-[.76rem] font-semibold leading-normal">100+ projects delivered</p>
+                        <p class="mt-2 text-[.76rem] font-semibold leading-normal">{{ config('sitedetails.stats.projects_delivered') }} projects delivered</p>
                     </figcaption>
                 </figure>
                 <div
@@ -88,23 +64,31 @@
                         <span class="text-(--standard-maroon)">MARC,</span> shapes spaces with clarity, craft and a quiet confidence.
                     </h2>
                     <p class="mb-6 font-serif text-[clamp(1.25rem,1.8vw,1.55rem)] leading-normal">
-                        Since 2019, we have shaped houses, offices and commercial buildings in Islamabad.
+                        MARC, Maroon Architects, was founded by Haroon Sultan Khan.
                     </p>
                     <p class="max-w-[62ch] text-base leading-[1.75]">
-                        Our architecture and interiors are detailed for homeowners and for the builders who
-                        bring them to life.
+                        Our work ranges from family houses to offices, a restaurant and commercial buildings.
+                        Some projects start with an empty plot. Others start with an existing building that
+                        needs a new life.
                     </p>
                     <p class="mt-4 max-w-[62ch] text-base leading-[1.75]">
-                        Homes, commercial buildings, hospitality and interiors: every detail, as you dreamt it.
+                        We study building traditions from many places and take from them what suits the project
+                        in hand. That is why our projects don't all look alike: one house is wrapped in
+                        terracotta, another turns inward to a court, and another is built around rough grey
+                        stone.
                     </p>
-                    <!-- Studio figures: keep in step with the numbers on the landing page. -->
+                    <p class="mt-4 max-w-[62ch] text-base leading-[1.75]">
+                        Today, architects, draftsmen, a visualizer and a site supervisor work as one team, from
+                        the first sketch to the finished building.
+                    </p>
+                    {{-- These figures come from config/sitedetails.php. --}}
                     <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                         <div>
-                            <p class="font-serif text-[1.3rem] leading-[1.35]">95%</p>
+                            <p class="font-serif text-[1.3rem] leading-[1.35]">{{ config('sitedetails.stats.repeat_clients') }}</p>
                             <p class="mt-2 text-[.76rem] font-semibold leading-normal">Repeat & referral clients</p>
                         </div>
                         <div>
-                            <p class="font-serif text-[1.3rem] leading-[1.35]">6 Cities</p>
+                            <p class="font-serif text-[1.3rem] leading-[1.35]">{{ config('sitedetails.stats.cities') }} Cities</p>
                             <p class="mt-2 text-[.76rem] font-semibold leading-normal">Where we have delivered projects</p>
                         </div>
                     </div>

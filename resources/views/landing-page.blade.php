@@ -1,11 +1,11 @@
 @php
-    /* The About page repeats some of these figures: update both together. */
-    /* Numeric values count up on scroll; text values are shown as they are. */
+    /* The figures come from config/sitedetails.php. */
+    /* Values that start with a number count up on scroll; text values are shown as they are. */
     $stats = [
-        ['value' => 7, 'suffix' => '+', 'label' => 'YEARS IN PRACTICE'],
-        ['value' => 80, 'suffix' => '+', 'label' => 'PROJECTS DELIVERED'],
-        ['value' => 95, 'suffix' => '%', 'label' => 'REPEAT & REFERRAL CLIENTS'],
-        ['value' => 'Across', 'suffix' => '', 'label' => 'PAKISTAN'],
+        ['value' => config('sitedetails.stats.years_in_practice'), 'label' => 'YEARS IN PRACTICE'],
+        ['value' => config('sitedetails.stats.projects_delivered'), 'label' => 'PROJECTS DELIVERED'],
+        ['value' => config('sitedetails.stats.repeat_clients'), 'label' => 'REPEAT & REFERRAL CLIENTS'],
+        ['value' => 'Across', 'label' => 'PAKISTAN'],
     ];
 
     /* 'display_height' balances the logos visually; 'width' and 'height' are the real image size. */
@@ -162,7 +162,7 @@
         [
             'question' => 'Which cities do you work in?',
             'answer' =>
-                'We are based in Islamabad and have delivered 100+ projects across 6 cities in 7 years in practice, including work in DHA, Gulberg Greens, Naval Farms and Garden City in Islamabad, and Rashakai in KPK. If your project is elsewhere, ask us — we regularly travel for the right commission.',
+                'We are based in Islamabad and have delivered '.config('sitedetails.stats.projects_delivered').' projects across '.config('sitedetails.stats.cities').' cities in '.config('sitedetails.stats.years_in_practice').' years in practice, including work in DHA, Gulberg Greens, Naval Farms and Garden City in Islamabad, and Rashakai in KPK. If your project is elsewhere, ask us — we regularly travel for the right commission.',
         ],
         [
             'question' => 'Can I hire you for interior design only?',
@@ -183,13 +183,13 @@
 @endphp
 
 <x-marc-layout pageTitle="Architecture & Interior Design Studio"
-    description="Maroon Architects is an architecture and interior design studio in Islamabad with 10+ years in practice. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
+    description="Maroon Architects is an architecture and interior design studio in Islamabad with {{ config('sitedetails.stats.years_in_practice') }} years in practice. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
 
     <main>
         <!-- ============ HERO ============ -->
         <section id="home"
             class="relative flex min-h-svh items-end overflow-hidden bg-black text-white max-md:scroll-mt-21 max-md:items-center">
-            <img src="images/hero-modern-glass-building.webp"
+            <img src="images/hero-modern-glass-building.png"
                 alt="Modern building with a sloping glass facade and white tiled, cantilevered volumes against a pale sky"
                 class="absolute inset-0 size-full object-cover max-md:object-[center_56%]" fetchpriority="high" />
             <div class="absolute inset-0 bg-linear-to-t from-black/85 via-black/35 to-black/45" aria-hidden="true"></div>
@@ -240,7 +240,7 @@
                         'border-t lg:border-t-0' => $loop->iteration > 2,
                     ])>
                         <p class="font-serif text-4xl">
-                            <span @if (is_numeric($stat['value'])) class="counter" data-target="{{ $stat['value'] }}" @endif>{{ $stat['value'] }}</span>{{ $stat['suffix'] }}
+                            <span @class(['counter' => ctype_digit($stat['value'][0])])>{{ $stat['value'] }}</span>
                         </p>
                         <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
                             {{ $stat['label'] }}
@@ -454,7 +454,9 @@
             const counterDuration = 1400;
 
             const animateCounter = (counter) => {
-                const target = Number(counter.dataset.target);
+                /* Split "80+" into the number to count to and the sign that follows it. */
+                const [, number, suffix] = counter.textContent.trim().match(/^(\d+)(.*)$/);
+                const target = Number(number);
                 let startTime = null;
 
                 const updateCounter = (currentTime) => {
@@ -464,7 +466,7 @@
 
                     const progress = Math.min((currentTime - startTime) / counterDuration, 1);
                     const easedProgress = 1 - Math.pow(1 - progress, 3);
-                    counter.textContent = Math.round(target * easedProgress);
+                    counter.textContent = `${Math.round(target * easedProgress)}${suffix}`;
 
                     if (progress < 1) {
                         requestAnimationFrame(updateCounter);

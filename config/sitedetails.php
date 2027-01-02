@@ -26,6 +26,29 @@ return [
     'working_days' => 'Mon-Sat: 9AM-5:30PM',
     'closed_days' => 'Sunday: Closed',
 
+    /*
+    |--------------------------------------------------------------------------
+    | Studio Figures
+    |--------------------------------------------------------------------------
+    |
+    | Shown on the landing and About pages. Change a figure here and it updates
+    | everywhere. Write each one as it should appear, such as '80+' or '95%'.
+    |
+    */
+
+    'stats' => [
+        'years_in_practice' => '7+',
+        'projects_delivered' => '80+',
+        'repeat_clients' => '95%',
+        'cities' => '6',
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Social Links
+    |--------------------------------------------------------------------------
+    */
+
     'social' => [
         'facebook' => 'https://web.facebook.com/MaroonArchitects',
         'youtube' => 'https://youtube.com/@maroon_architects',

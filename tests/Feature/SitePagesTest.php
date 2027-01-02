@@ -78,6 +78,28 @@ class SitePagesTest extends TestCase
             ->assertSee('href="'.route('home').'#services"', false);
     }
 
+    public function test_the_landing_and_about_pages_show_the_configured_studio_figures(): void
+    {
+        config(['sitedetails.stats' => [
+            'years_in_practice' => '41+',
+            'projects_delivered' => '642+',
+            'repeat_clients' => '73%',
+            'cities' => '29',
+        ]]);
+
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('<span class="counter">41+</span>', false)
+            ->assertSee('<span class="counter">642+</span>', false)
+            ->assertSee('<span class="counter">73%</span>', false)
+            ->assertSee('with 41+ years in practice')
+            ->assertSee('642+ projects across 29 cities in 41+ years in practice');
+
+        $this->get(route('about'))
+            ->assertOk()
+            ->assertSeeInOrder(['41+', 'Years in Practice', '642+ projects delivered', '73%', '29 Cities']);
+    }
+
     public function test_the_contact_page_shows_the_business_details(): void
     {
         $this->get('/contact-us')

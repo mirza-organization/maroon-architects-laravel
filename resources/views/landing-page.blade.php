@@ -2,7 +2,7 @@
     /* The About page repeats some of these figures: update both together. */
     /* Numeric values count up on scroll; text values are shown as they are. */
     $stats = [
-        ['value' => 10, 'suffix' => '', 'label' => 'YEARS IN PRACTICE'],
+        ['value' => 7, 'suffix' => '+', 'label' => 'YEARS IN PRACTICE'],
         ['value' => 80, 'suffix' => '+', 'label' => 'PROJECTS DELIVERED'],
         ['value' => 95, 'suffix' => '%', 'label' => 'REPEAT & REFERRAL CLIENTS'],
         ['value' => 'Across', 'suffix' => '', 'label' => 'PAKISTAN'],
@@ -59,6 +59,7 @@
         'all' => 'All',
         'Residential' => 'Residential',
         'Commercial' => 'Commercial',
+        'Renovation' => 'Renovation',
         'InProgress' => 'InProgress',
     ];
 

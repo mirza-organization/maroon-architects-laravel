@@ -27,8 +27,9 @@ return [
     'closed_days' => 'Sunday: Closed',
 
     'social' => [
-        'facebook' => '#', // TODO: not in brief
+        'facebook' => 'https://web.facebook.com/MaroonArchitects',
+        'youtube' => 'https://youtube.com/@maroon_architects',
         'instagram' => 'https://www.instagram.com/maroon.architects',
-        'tiktok' => '#',
+        'linkedin' => 'https://www.linkedin.com/company/maroonarchitects-pvt-ltd',
     ],
 ];

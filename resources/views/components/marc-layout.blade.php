@@ -185,16 +185,15 @@
                 <img class="w-36 shrink-0" src="{{ asset('logos/marc-logo-maroon.webp') }}" alt="Maroon Architects"
                     width="4426" height="860" decoding="async" />
             </div>
-            <!-- Replace href="#" with real social profile URLs before going live. -->
-            <nav class="flex items-center gap-1" aria-label="Social media">
-                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on LinkedIn"
+            <div class="flex items-center gap-1" aria-label="Social media">
+                <a href="{{ config('sitedetails.social.linkedin') }}" target="_blank" rel="noopener" aria-label="Maroon Architects on LinkedIn"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22V8.09zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09z" />
                     </svg>
                 </a>
-                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on YouTube"
+                <a href="{{ config('sitedetails.social.youtube') }}" target="_blank" rel="noopener" aria-label="Maroon Architects on YouTube"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
@@ -210,14 +209,14 @@
                         <circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none" />
                     </svg>
                 </a>
-                <a href="#" target="_blank" rel="noopener" aria-label="Maroon Architects on Facebook"
+                <a href="{{ config('sitedetails.social.facebook') }}" target="_blank" rel="noopener" aria-label="Maroon Architects on Facebook"
                     class="grid size-10 min-h-9 place-items-center rounded-full text-black transition hover:bg-[#4d0e12] hover:text-white">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path
                             d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z" />
                     </svg>
                 </a>
-            </nav>
+            </div>
         </div>
     </footer>
 

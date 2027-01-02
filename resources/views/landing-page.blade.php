@@ -1,10 +1,11 @@
 @php
     /* The About page repeats some of these figures: update both together. */
+    /* Numeric values count up on scroll; text values are shown as they are. */
     $stats = [
-        ['value' => 7, 'suffix' => '', 'label' => 'YEARS IN PRACTICE'],
-        ['value' => 100, 'suffix' => '+', 'label' => 'PROJECTS DELIVERED'],
+        ['value' => 10, 'suffix' => '', 'label' => 'YEARS IN PRACTICE'],
+        ['value' => 80, 'suffix' => '+', 'label' => 'PROJECTS DELIVERED'],
         ['value' => 95, 'suffix' => '%', 'label' => 'REPEAT & REFERRAL CLIENTS'],
-        ['value' => 6, 'suffix' => '', 'label' => 'CITIES'],
+        ['value' => 'Across', 'suffix' => '', 'label' => 'PAKISTAN'],
     ];
 
     /* 'display_height' balances the logos visually; 'width' and 'height' are the real image size. */
@@ -42,10 +43,9 @@
     /* Filter value => button label. A project whose 'filter' is not listed here only shows under "All". */
     $projectFilters = [
         'all' => 'All',
-        'Houses' => 'Houses',
+        'Residential' => 'Residential',
         'Commercial' => 'Commercial',
         'InProgress' => 'InProgress',
-        'Upcoming' => 'Upcoming',
     ];
 
     $projects = [
@@ -53,8 +53,6 @@
             'name' => 'Folds',
             'year' => 2022,
             'filter' => 'Commercial',
-            'type_of_work' => 'Commercial',
-            'location' => 'DHA 2, Islamabad',
             'description' =>
                 'A commercial building shaped by folded planes and deep shade, giving the street a bold, sculptural presence.',
             'image' => 'images/projects/folds.webp',
@@ -64,8 +62,6 @@
             'name' => 'Yad 38',
             'year' => 2022,
             'filter' => 'Commercial',
-            'type_of_work' => 'Commercial',
-            'location' => 'Gulberg Greens, Islamabad',
             'description' =>
                 'A contemporary commercial project planned around a clear frontage, flexible floors and everyday ease for visitors and tenants.',
             'image' => 'images/projects/yad-38.webp',
@@ -76,9 +72,7 @@
         [
             'name' => 'Sanctuary',
             'year' => 2022,
-            'filter' => 'Houses',
-            'type_of_work' => 'Residential',
-            'location' => 'Naval Farms, Islamabad',
+            'filter' => 'Residential',
             'description' =>
                 'A calm family home designed as a private retreat, with generous light and a quiet connection to its landscape.',
             'image' => 'images/projects/sanctuary.webp',
@@ -87,9 +81,7 @@
         [
             'name' => 'Curve',
             'year' => 2022,
-            'filter' => 'Houses',
-            'type_of_work' => 'Residential',
-            'location' => 'Garden City, Islamabad',
+            'filter' => 'Residential',
             'description' =>
                 'A residence softened by curved forms, balancing privacy, daylight and a gentle sense of movement.',
             'image' => 'images/projects/curve.webp',
@@ -99,9 +91,7 @@
         [
             'name' => "Mahar's Manzil",
             'year' => 2022,
-            'filter' => 'Houses',
-            'type_of_work' => 'Residential',
-            'location' => 'Garden City, Islamabad',
+            'filter' => 'Residential',
             'description' =>
                 'A warm residential interior where crafted details and layered materials create a sense of occasion at home.',
             'image' => 'images/projects/mahars-manzil.webp',
@@ -111,8 +101,6 @@
             'name' => 'Q&B Head Office',
             'year' => 2022,
             'filter' => 'Industrial',
-            'type_of_work' => 'Industrial',
-            'location' => 'Rashakai, KPK',
             'description' =>
                 'A head office and industrial workplace planned for clarity, durability and efficient day-to-day operations.',
             'image' => 'images/projects/qb-head-office.webp',
@@ -179,8 +167,8 @@
     ];
 @endphp
 
-<x-marc-layout pageTitle="Architecture & Interior Design Studio in Islamabad"
-    description="Maroon Architects is an architecture and interior design studio in Islamabad with 7+ years in practice. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
+<x-marc-layout pageTitle="Architecture & Interior Design Studio"
+    description="Maroon Architects is an architecture and interior design studio in Islamabad with 10+ years in practice. Homes, commercial buildings, hospitality and interiors — Every detail, as you dreamt it.">
 
     <main>
         <!-- ============ HERO ============ -->
@@ -194,7 +182,7 @@
                 class="relative mx-auto w-full max-w-346 px-6 pb-[max(40px,calc(env(safe-area-inset-bottom,0px)+24px))] pt-[max(88px,calc(env(safe-area-inset-top,0px)+72px))] text-left max-md:[@media(max-height:440px)]:pb-7 max-md:[@media(max-height:440px)]:pt-20 md:px-16 md:pb-20 md:pt-36 xl:px-20">
                 <p
                     class="mb-5 text-[11px] font-bold tracking-[0.38em] text-white/80 max-md:mb-4 max-md:max-w-[34ch] max-md:text-[12px] max-md:leading-[1.6] max-md:tracking-[.18em]">
-                    ARCHITECTURE & INTERIOR DESIGN — ISLAMABAD
+                    ARCHITECTURE & INTERIOR DESIGN
                 </p>
                 <h1
                     class="max-w-232 font-display text-[clamp(36px,11.2vw,52px)] font-medium leading-[1.1] tracking-tight md:text-[3.75rem] md:leading-[1.05] md:tracking-[-.02em] lg:text-[84px]">
@@ -237,7 +225,7 @@
                         'border-t lg:border-t-0' => $loop->iteration > 2,
                     ])>
                         <p class="font-serif text-4xl">
-                            <span class="counter" data-target="{{ $stat['value'] }}">{{ $stat['value'] }}</span>{{ $stat['suffix'] }}
+                            <span @if (is_numeric($stat['value'])) class="counter" data-target="{{ $stat['value'] }}" @endif>{{ $stat['value'] }}</span>{{ $stat['suffix'] }}
                         </p>
                         <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-[#5c5c5c]">
                             {{ $stat['label'] }}
@@ -292,7 +280,7 @@
                 <div class="max-w-md md:pt-[2.55rem]">
                     <p class="leading-relaxed text-neutral-600">
                         We don't hand you a house. We hand you the life you
-                        pictured — drawn down to the last detail, and built to outlast
+                        pictured, drawn down to the last detail, and built to outlast
                         the dream.
                     </p>
                 </div>
@@ -328,14 +316,6 @@
                         <p class="mt-6 max-w-xl leading-relaxed text-neutral-600">
                             {{ $project['description'] }}
                         </p>
-                        <dl class="mt-8 grid gap-y-7">
-                            @foreach (['Location' => $project['location'], 'Type of work' => $project['type_of_work']] as $term => $detail)
-                                <div class="flex items-baseline justify-between gap-x-4">
-                                    <dt class="text-sm text-neutral-500">{{ $term }}:</dt>
-                                    <dd class="text-right text-sm sm:text-base">{{ $detail }}</dd>
-                                </div>
-                            @endforeach
-                        </dl>
                     </article>
                 @endforeach
             </div>
@@ -360,8 +340,8 @@
                     </div>
                     <p class="max-w-lg leading-relaxed text-neutral-600 lg:justify-self-end">
                         Maroon Architects is a studio of architects and designers who
-                        treat every commission as a promise. We listen longer, draw
-                        sharper — from the first sketch to the last detail on site.
+                        treat every project as a promise. We listen longer, draw
+                        sharper, from the first sketch to the last detail on site.
                     </p>
                 </div>
 

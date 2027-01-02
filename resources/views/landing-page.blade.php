@@ -11,13 +11,6 @@
     /* 'display_height' balances the logos visually; 'width' and 'height' are the real image size. */
     $clientLogos = [
         [
-            'name' => 'House of Chicken',
-            'image' => 'images/clients/house-of-chicken.webp',
-            'width' => 420,
-            'height' => 192,
-            'display_height' => '42px',
-        ],
-        [
             'name' => 'Rehaish',
             'image' => 'images/clients/rehaish.webp',
             'width' => 209,
@@ -37,6 +30,27 @@
             'width' => 218,
             'height' => 200,
             'display_height' => '38px',
+        ],
+        [
+            'name' => 'House of Chicken',
+            'image' => 'images/clients/house-of-chicken.webp',
+            'width' => 420,
+            'height' => 192,
+            'display_height' => '42px',
+        ],
+        [
+            'name' => 'Amigos Group',
+            'image' => 'images/clients/amigos-group-logo.webp',
+            'width' => 754,
+            'height' => 200,
+            'display_height' => '30px',
+        ],
+        [
+            'name' => 'Sehgal Motors',
+            'image' => 'images/clients/sehgal-motors.webp',
+            'width' => 580,
+            'height' => 200,
+            'display_height' => '42px',
         ],
     ];
 
@@ -242,7 +256,7 @@
                     class="reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none text-center text-[11px] font-bold tracking-[0.38em] text-neutral-500">
                     OUR LEADING CLIENTS
                 </h2>
-                <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:gap-x-4 sm:py-6 lg:max-w-270 lg:gap-x-3 lg:gap-y-0 lg:py-8"
+                <div class="client-logo-grid reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none mx-auto grid max-w-306 grid-cols-4 items-center gap-x-3 gap-y-2 py-3 max-sm:[&>.logo-slot:last-child:nth-child(odd)]:col-[2/span_2] sm:max-w-155 sm:gap-x-4 sm:py-6 lg:max-w-270 lg:grid-cols-6 lg:gap-x-3 lg:gap-y-0 lg:py-8"
                     style="margin-top: 1.5rem">
                     @foreach ($clientLogos as $clientLogo)
                         <div class="logo-slot relative col-span-2 h-17 min-w-0 overflow-hidden sm:h-21 lg:col-span-1">
@@ -298,10 +312,10 @@
             </div>
 
             <!-- Project images are placeholders — replace with real project photography. -->
-            <div id="projectGrid" class="mt-10 grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:gap-x-12">
+            <div id="projectGrid" class="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:gap-x-12">
                 @foreach ($projects as $project)
                     <article
-                        class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group {{ $loop->even ? 'sm:mt-16' : '' }}"
+                        class="project-card reveal translate-y-2.5 transition-transform duration-700 ease-[ease] [&.in]:translate-none motion-reduce:translate-none motion-reduce:transition-none group {{ $loop->even ? 'sm:mt-6' : '' }}"
                         data-type="{{ $project['filter'] }}">
                         <div class="mb-4 flex items-baseline justify-between gap-6">
                             <h3 class="font-serif text-2xl/snug">{{ $project['name'] }}</h3>
